@@ -11,7 +11,7 @@
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import path from "node:path";
 
-const UA = "WonderLearnImageFetcher/0.1 (educational quiz app for kids; contact: dev@example.com)";
+const UA = "KidsQuizImageFetcher/0.1 (educational quiz app for kids; contact: dev@example.com)";
 const API = "https://commons.wikimedia.org/w/api.php";
 const args = process.argv.slice(2);
 const refresh = args.includes("--refresh");

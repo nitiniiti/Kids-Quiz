@@ -1,4 +1,4 @@
-// WonderLearn service worker.
+// Kids Quiz service worker.
 // It does one job: show a friendly page when the phone is offline. Quizzes, answers and
 // progress always come from the server, so nothing else is cached.
 const CACHE = "wonderlearn-offline-v1";

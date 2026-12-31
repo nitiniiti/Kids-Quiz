@@ -2,14 +2,14 @@ import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import "./globals.css";
 import { getCurrentKid } from "@/lib/auth";
-import SignOutButton from "@/components/SignOutButton";
+import NavLinks from "@/components/NavLinks";
 import PwaSetup from "@/components/PwaSetup";
 
 export const metadata: Metadata = {
-  title: "WonderLearn",
+  title: "Kids Quiz",
   description: "Fun quizzes for curious kids aged 3 to 12.",
-  applicationName: "WonderLearn",
-  appleWebApp: { capable: true, title: "WonderLearn", statusBarStyle: "default" },
+  applicationName: "Kids Quiz",
+  appleWebApp: { capable: true, title: "Kids Quiz", statusBarStyle: "default" },
   formatDetection: { telephone: false },
 };
 
@@ -24,27 +24,15 @@ export default async function RootLayout({ children }: { children: React.ReactNo
   return (
     <html lang="en">
       <body>
-        <header className="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-x-3 gap-y-1 px-4 py-3 sm:py-4">
-          <Link href={kid ? "/subjects" : "/"} className="whitespace-nowrap text-xl font-black text-indigo-700 sm:text-2xl">
-            🌟 WonderLearn
+        <header className="mx-auto flex max-w-4xl flex-wrap items-center justify-between gap-x-3 gap-y-1 px-3 py-1.5 sm:px-4 sm:py-4">
+          <Link href={kid ? "/subjects" : "/"} className="tap whitespace-nowrap text-lg font-black text-indigo-700 sm:text-2xl">
+            🌟 Kids Quiz
           </Link>
-          {kid && (
-            <nav className="flex w-full items-center justify-between gap-1 text-sm font-bold sm:w-auto sm:justify-end sm:gap-3 sm:text-base">
-              <Link href="/subjects" className="whitespace-nowrap rounded-full px-2 py-1 hover:bg-white sm:px-3">Quizzes</Link>
-              <Link href="/progress" className="whitespace-nowrap rounded-full px-2 py-1 hover:bg-white sm:px-3">My Progress</Link>
-              <span className="whitespace-nowrap rounded-full bg-amber-100 px-2 py-1 sm:px-3" title="Hints you can use in quizzes">
-                💡 {kid.hints}<span className="hidden sm:inline"> {kid.hints === 1 ? "hint" : "hints"}</span>
-              </span>
-              <span className="hidden whitespace-nowrap rounded-full bg-white px-3 py-1 md:inline" title={`@${kid.username}`}>
-                {kid.avatar} {kid.name}
-              </span>
-              <SignOutButton />
-            </nav>
-          )}
+          {kid && <NavLinks hints={kid.hints} name={kid.name} avatar={kid.avatar} username={kid.username} />}
         </header>
-        <main className="mx-auto max-w-4xl px-4 pb-16">{children}</main>
-        <footer className="mx-auto max-w-4xl px-4 pb-6 text-center text-xs text-indigo-900/50">
-          <Link href="/credits" className="underline">Photo credits</Link>
+        <main className="mx-auto max-w-4xl px-3 pb-4 sm:px-4 sm:pb-16">{children}</main>
+        <footer className="mx-auto max-w-4xl px-4 pb-4 text-center text-[11px] sm:pb-6 sm:text-xs text-indigo-900/50">
+          <Link href="/credits" className="tap inline-block px-2 underline">Photo credits</Link>
         </footer>
         <PwaSetup />
       </body>

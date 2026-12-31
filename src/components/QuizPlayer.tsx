@@ -102,32 +102,32 @@ export default function QuizPlayer({ quiz, hintsAvailable }: { quiz: QuizView; h
   }
 
   return (
-    <div className="mx-auto flex max-w-2xl flex-col gap-4">
+    <div className="mx-auto flex max-w-2xl flex-col gap-2 sm:gap-4">
       <div>
-        <div className="mb-1 flex flex-wrap items-center justify-between gap-x-3 text-sm font-bold sm:text-base">
+        <div className="mb-1 flex flex-wrap items-center justify-between gap-x-3 text-xs font-bold sm:text-base">
           <span>
             {quiz.subject.emoji} {quiz.subject.name} · {DIFFICULTY_ICON[quiz.difficulty]} {DIFFICULTY_LABEL[quiz.difficulty]}
           </span>
           <span>Question {index + 1} of {total}</span>
         </div>
-        <div className="h-4 overflow-hidden rounded-full bg-white" role="progressbar" aria-label="Questions answered"
+        <div className="h-2.5 overflow-hidden rounded-full bg-white sm:h-4" role="progressbar" aria-label="Questions answered"
           aria-valuemin={0} aria-valuemax={total} aria-valuenow={answeredCount}>
           <div className="h-full rounded-full bg-gradient-to-r from-indigo-500 to-pink-500 transition-all"
             style={{ width: `${(answeredCount / total) * 100}%` }} />
         </div>
 
         {/* Jump to any question. Green is correct, red is wrong, white is not answered yet. */}
-        <nav aria-label="Questions" className="mt-3 flex flex-wrap justify-center gap-1.5">
+        <nav aria-label="Questions" className="mt-2 flex flex-wrap justify-center gap-1 sm:mt-3 sm:gap-1.5">
           {quiz.questions.map((x, i) => {
             const a = answers[x.questionId];
             const state = !a ? "not answered" : a.isCorrect ? "correct" : "wrong";
             return (
               <button key={x.questionId} onClick={() => go(i)} aria-label={`Question ${i + 1}, ${state}`}
                 aria-current={i === index ? "step" : undefined}
-                className={`h-9 w-9 rounded-full border-2 text-sm font-black ${!a ? "border-indigo-200 bg-white text-indigo-700"
+                className={`tap h-8 w-8 rounded-full border-2 text-xs font-black sm:h-9 sm:w-9 sm:text-sm ${!a ? "border-indigo-200 bg-white text-indigo-700"
                     : a.isCorrect ? "border-emerald-500 bg-emerald-100 text-emerald-800"
                       : "border-rose-400 bg-rose-100 text-rose-800"
-                  } ${i === index ? "ring-4 ring-indigo-300" : ""}`}>
+                  } ${i === index ? "ring-2 ring-indigo-300 sm:ring-4" : ""}`}>
                 {i + 1}
               </button>
             );
@@ -135,38 +135,38 @@ export default function QuizPlayer({ quiz, hintsAvailable }: { quiz: QuizView; h
         </nav>
       </div>
 
-      <div className="card flex flex-col gap-4 p-4 sm:gap-5 sm:p-6">
+      <div className="card flex flex-col gap-2.5 p-3 sm:gap-5 sm:p-6">
         {q.backdrop && (
-          <div className="relative -mx-4 -mt-4 h-28 overflow-hidden rounded-t-3xl bg-indigo-100 sm:-mx-6 sm:-mt-6 sm:h-40">
+          <div className="relative -mx-3 -mt-3 h-16 overflow-hidden rounded-t-[1.1rem] bg-indigo-100 sm:-mx-6 sm:-mt-6 sm:h-40 sm:rounded-t-3xl">
             {/* Decorative topic photo. It is hidden from screen readers. */}
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img key={q.backdrop.path} src={q.backdrop.path} alt="" className="h-full w-full object-cover object-[50%_30%]" decoding="async" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/5 to-transparent" />
-            <p className="absolute bottom-2 left-4 right-24 truncate text-base font-black text-white drop-shadow sm:bottom-3 sm:left-6 sm:text-xl">
+            <p className="absolute bottom-1 left-3 right-24 truncate text-sm font-black text-white drop-shadow sm:bottom-3 sm:left-6 sm:text-xl">
               {q.topicName}
             </p>
             <PhotoCreditLink photo={q.backdrop} className="absolute bottom-1.5 right-2 max-w-[45%] truncate rounded bg-black/40 px-1.5 py-0.5 text-[10px] text-white/90" />
           </div>
         )}
         <div className="flex items-start gap-3">
-          {q.emoji && <span className="text-4xl sm:text-5xl" aria-hidden>{q.emoji}</span>}
+          {q.emoji && <span className="text-3xl sm:text-5xl" aria-hidden>{q.emoji}</span>}
           <div>
-            <p className="text-sm font-bold uppercase tracking-wide text-indigo-600">{q.topicName}</p>
-            <h1 className="text-xl font-black leading-snug sm:text-2xl">{q.text}</h1>
+            <p className="text-[11px] font-bold uppercase tracking-wide text-indigo-600 sm:text-sm">{q.topicName}</p>
+            <h1 className="text-lg font-black leading-snug sm:text-2xl">{q.text}</h1>
           </div>
         </div>
 
         {q.image && (
           <figure>
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img key={q.image.path} src={q.image.path} alt={q.image.alt} className="max-h-56 w-full rounded-2xl object-cover" decoding="async" />
+            <img key={q.image.path} src={q.image.path} alt={q.image.alt} className="max-h-32 w-full rounded-xl object-cover sm:max-h-56 sm:rounded-2xl" decoding="async" />
             <figcaption className="mt-1 text-[11px] text-indigo-900/50">
               <PhotoCreditLink photo={q.image} />
             </figcaption>
           </figure>
         )}
 
-        <div className="grid gap-3" role="group" aria-label="Answer choices">
+        <div className="grid gap-1.5 sm:gap-3" role="group" aria-label="Answer choices">
           {q.options.map((opt, i) => {
             const picked = feedback?.selectedIndex === i;
             const isRight = feedback?.correctIndex === i;
@@ -178,8 +178,8 @@ export default function QuizPlayer({ quiz, hintsAvailable }: { quiz: QuizView; h
             }
             return (
               <button key={i} onClick={() => choose(i)} disabled={!!feedback || busy}
-                className={`flex items-center gap-3 rounded-2xl border-2 p-3 text-left text-base font-bold transition sm:p-4 sm:text-lg ${style}`}>
-                <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-indigo-100 text-indigo-700">
+                className={`flex items-center gap-2 rounded-xl border-2 px-2 py-1.5 text-left text-base font-bold transition sm:gap-3 sm:rounded-2xl sm:p-4 sm:text-lg ${style}`}>
+                <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-indigo-100 text-sm text-indigo-700 sm:h-9 sm:w-9 sm:text-base">
                   {String.fromCharCode(65 + i)}
                 </span>
                 <span className="flex-1">{opt}</span>
@@ -191,11 +191,11 @@ export default function QuizPlayer({ quiz, hintsAvailable }: { quiz: QuizView; h
         </div>
 
         {!feedback && (
-          <div>
+          <div className="mt-2 sm:mt-1">
             {hintText[q.questionId] ? (
-              <p className="rounded-xl bg-amber-50 p-3 font-semibold text-amber-900">💡 Hint: {hintText[q.questionId]}</p>
+              <p className="rounded-xl bg-amber-50 p-2 text-sm font-semibold text-amber-900 sm:p-3 sm:text-base">💡 Hint: {hintText[q.questionId]}</p>
             ) : hints > 0 ? (
-              <button className="font-bold text-indigo-700 underline" onClick={askHint} disabled={busy}>
+              <button className="tap -mx-1 inline-block px-1 py-1 font-bold text-indigo-700 underline" onClick={askHint} disabled={busy}>
                 💡 Use a hint ({hints} left)
               </button>
             ) : (
@@ -207,9 +207,9 @@ export default function QuizPlayer({ quiz, hintsAvailable }: { quiz: QuizView; h
         )}
 
         {feedback && (
-          <div role="status" className={`rounded-2xl p-4 ${feedback.isCorrect ? "bg-emerald-50" : "bg-rose-50"}`}>
-            <p className="text-xl font-black">{feedback.isCorrect ? "🎉 Correct! Well done!" : "Not quite. Here's why:"}</p>
-            <p className="mt-1 text-lg">{feedback.explanation}</p>
+          <div role="status" className={`rounded-xl p-2.5 sm:rounded-2xl sm:p-4 ${feedback.isCorrect ? "bg-emerald-50" : "bg-rose-50"}`}>
+            <p className="text-base font-black sm:text-xl">{feedback.isCorrect ? "🎉 Correct! Well done!" : "Not quite. Here's why:"}</p>
+            <p className="mt-0.5 text-sm sm:mt-1 sm:text-lg">{feedback.explanation}</p>
           </div>
         )}
 
@@ -246,7 +246,7 @@ export default function QuizPlayer({ quiz, hintsAvailable }: { quiz: QuizView; h
           </div>
         </div>
       </div>
-      <p className="text-center font-bold text-indigo-900/60">
+      <p className="hidden text-center font-bold text-indigo-900/60 sm:block sm:text-base">
         Correct so far: {correctSoFar} · Answered: {answeredCount} of {total}
       </p>
     </div>

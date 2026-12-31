@@ -6,7 +6,7 @@ export default function SignOutButton() {
   const router = useRouter();
   return (
     <button
-      className="whitespace-nowrap rounded-full px-2 py-1 hover:bg-white sm:px-3"
+      className="tap whitespace-nowrap rounded-full px-3 py-1 hover:bg-white"
       onClick={async () => {
         await fetch("/api/session", { method: "DELETE" });
         router.push("/");

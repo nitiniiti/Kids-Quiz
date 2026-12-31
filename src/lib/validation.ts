@@ -49,7 +49,7 @@ export const createProfileSchema = z
       ctx.addIssue({
         code: "custom",
         path: [val.dateOfBirth ? "dateOfBirth" : "age"],
-        message: `WonderLearn is for ages ${MIN_AGE} to ${MAX_AGE} for now`,
+        message: `Kids Quiz is for ages ${MIN_AGE} to ${MAX_AGE} for now`,
       });
     }
   });

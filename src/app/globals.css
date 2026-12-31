@@ -9,10 +9,35 @@ body {
   overflow-wrap: break-word;
 }
 
-/* Phones: slightly smaller buttons so they fit narrow screens. */
+/* Phones: shrink everything a little (all sizes are in rem) so a quiz question fits on one screen. */
 @media (max-width: 480px) {
-  .btn { padding: 0.65rem 1.1rem; font-size: 1rem; }
+  html { font-size: 14px; }
+  /* iPhone zooms the page when a text box is smaller than 16px. */
+  .input { font-size: 16px; }
+  .btn { min-height: 44px; }
+  .btn { padding: 0.5rem 1rem; font-size: 0.95rem; box-shadow: 0 3px 0 #3730a3; }
+  .btn-ghost { box-shadow: 0 3px 0 #c7d2fe; }
+  /* Touch: no double-tap zoom or 300 ms delay, no grey flash, and no text selection when pressing buttons. */
+html { -webkit-tap-highlight-color: transparent; }
+a, button, input, select, textarea, [role="tab"] { touch-action: manipulation; }
+button, [role="tab"], .btn { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+/* Makes the tappable area taller than the drawn shape without changing the layout. */
+.tap { position: relative; }
+.tap::after { content: ""; position: absolute; inset: -0.5rem 0; }
+
+.card { border-radius: 1.1rem; box-shadow: 0 4px 0 rgba(79, 70, 229, 0.12), 0 8px 20px rgba(30, 27, 75, 0.08); }
 }
+@media (max-width: 360px) {
+  html { font-size: 13px; }
+}
+
+/* Touch: no double-tap zoom or 300 ms delay, no grey flash, and no text selection when pressing buttons. */
+html { -webkit-tap-highlight-color: transparent; }
+a, button, input, select, textarea, [role="tab"] { touch-action: manipulation; }
+button, [role="tab"], .btn { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
+/* Makes the tappable area taller than the drawn shape without changing the layout. */
+.tap { position: relative; }
+.tap::after { content: ""; position: absolute; inset: -0.5rem 0; }
 
 .card {
   background: white;

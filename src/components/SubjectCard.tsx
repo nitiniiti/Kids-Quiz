@@ -41,7 +41,7 @@ export default function SubjectCard({
             return (
               <button key={d} type="button" onClick={() => setLevel(d)} aria-pressed={selected}
                 aria-label={`${DIFFICULTY_LABEL[d]} level${done ? `, already taken${medal !== "none" ? `, ${MEDAL_LABEL[medal]}` : ""}` : ""}`}
-                className={`flex min-w-0 flex-1 basis-0 items-center justify-center gap-1 whitespace-nowrap rounded-full border-2 px-1 py-2 text-xs font-bold sm:px-2 sm:text-sm ${selected ? "border-indigo-600 bg-indigo-600 text-white" : "border-indigo-100 bg-white"
+                className={`flex min-w-0 flex-1 basis-0 items-center justify-center gap-1 whitespace-nowrap rounded-full border-2 px-1 py-2.5 text-xs font-bold sm:px-2 sm:text-sm ${selected ? "border-indigo-600 bg-indigo-600 text-white" : "border-indigo-100 bg-white"
                   }`}>
                 <span>{DIFFICULTY_ICON[d]} {DIFFICULTY_LABEL[d]}</span>
                 {done && (

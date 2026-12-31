@@ -1,5 +1,6 @@
 "use client";
 
+import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 
 type InstallPrompt = Event & { prompt: () => Promise<void>; userChoice: Promise<{ outcome: string }> };
@@ -10,6 +11,7 @@ const DISMISSED_KEY = "wl_install_dismissed";
 export default function PwaSetup() {
   const [prompt, setPrompt] = useState<InstallPrompt | null>(null);
   const [showIosHint, setShowIosHint] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
     if ("serviceWorker" in navigator) {
@@ -52,17 +54,19 @@ export default function PwaSetup() {
     setPrompt(null);
   }
 
+  // Never cover the answers while a child is taking a quiz.
+  if (pathname?.startsWith("/quiz/")) return null;
   if (!prompt && !showIosHint) return null;
 
   return (
-    <div role="region" aria-label="Install WonderLearn"
-      className="fixed inset-x-3 bottom-3 z-50 mx-auto flex max-w-md items-center gap-3 rounded-2xl bg-white p-3 shadow-xl ring-2 ring-indigo-200">
-      <span className="text-3xl" aria-hidden>🌟</span>
+    <div role="region" aria-label="Install Kids Quiz"
+      className="fixed inset-x-2 bottom-2 z-50 mx-auto flex max-w-md items-center gap-2 rounded-2xl bg-white p-2 shadow-xl ring-2 ring-indigo-200 sm:inset-x-3 sm:bottom-3 sm:gap-3 sm:p-3">
+      <span className="text-2xl sm:text-3xl" aria-hidden>🌟</span>
       <p className="flex-1 text-sm font-bold">
-        {prompt ? "Add WonderLearn to your home screen!" : "Add WonderLearn to your home screen: tap Share, then “Add to Home Screen”."}
+        {prompt ? "Add Kids Quiz to your home screen!" : "Add Kids Quiz to your home screen: tap Share, then “Add to Home Screen”."}
       </p>
       {prompt && <button className="btn px-4 py-2 text-sm" onClick={install}>Install</button>}
-      <button className="px-2 text-2xl leading-none text-indigo-900/50" onClick={dismiss} aria-label="Not now">×</button>
+      <button className="tap px-3 py-2 text-2xl leading-none text-indigo-900/50" onClick={dismiss} aria-label="Not now">×</button>
     </div>
   );
 }

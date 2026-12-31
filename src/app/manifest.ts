@@ -2,8 +2,8 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "WonderLearn",
-    short_name: "WonderLearn",
+    name: "Kids Quiz",
+    short_name: "Kids Quiz",
     description: "Fun quizzes for curious kids aged 3 to 12.",
     start_url: "/",
     scope: "/",

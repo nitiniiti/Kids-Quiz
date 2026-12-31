@@ -1,4 +1,4 @@
-# WonderLearn MVP: Product Requirements
+# Kids Quiz MVP: Product Requirements
 
 ## 1. Goal
 
@@ -102,7 +102,7 @@ AI-assisted question drafting with human approval, more subjects and ages, multi
 ## 10. Open decisions
 
 - Content for ages 3 to 7. Profiles can be created from age 3, but every question is written for ages 8 to 12 and needs reading skills. Younger children need their own simpler questions (picture-based, fewer words, read-aloud) before this is useful to them.
-- Final product name (WonderLearn is a working name).
+- Product name: Kids Quiz (renamed from the working name WonderLearn).
 - Whether hints should have a maximum balance.
 - Image assets for questions (emoji only for now).
 - Fact-check of the question bank by a reviewer before real use.

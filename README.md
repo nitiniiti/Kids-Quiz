@@ -1,4 +1,4 @@
-# WonderLearn: Kids Quiz & Learning Platform
+# Kids Quiz: a learning platform for children
 
 A web quiz app for children aged 3 to 12. A child creates a profile, picks a subject and a level, answers a 10-question quiz with instant explanations, earns a medal, and sees a report on what they know and what to improve. Every result is saved, and the next quiz in a subject leans towards the topics the child finds hard.
 
@@ -44,7 +44,7 @@ The questions were drafted by the development assistant and need an independent 
 
 ## Install on a phone (PWA)
 
-WonderLearn is an installable web app. Once installed it opens from a home-screen icon in full screen, with no browser address bar.
+Kids Quiz is an installable web app. Once installed it opens from a home-screen icon in full screen, with no browser address bar.
 
 - **Android (Chrome):** open the site and tap **Install** in the banner, or use the menu and choose **Install app**.
 - **iPhone / iPad (Safari):** tap **Share**, then **Add to Home Screen**. A banner explains this.

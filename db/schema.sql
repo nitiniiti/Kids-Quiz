@@ -1,4 +1,4 @@
-﻿-- WonderLearn MVP schema. Idempotent: safe to run repeatedly.
+﻿-- Kids Quiz MVP schema. Idempotent: safe to run repeatedly.
 CREATE EXTENSION IF NOT EXISTS pgcrypto;
 
 CREATE TABLE IF NOT EXISTS subject (

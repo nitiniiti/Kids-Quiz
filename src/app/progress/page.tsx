@@ -36,8 +36,10 @@ export default async function ProgressPage() {
               <div className="text-4xl font-black text-indigo-700">{p.overallAccuracy}%</div>Overall accuracy
             </div>
             <div className="card p-5 text-center">
-              <div className="text-2xl font-black text-indigo-700 sm:text-3xl">
-                🥇 {p.medals.gold} · 🥈 {p.medals.silver} · 🥉 {p.medals.bronze}
+              <div className="flex flex-wrap items-center justify-center gap-x-3 text-xl font-black text-indigo-700 sm:text-2xl">
+                <span>🥇 {p.medals.gold}</span>
+                <span>🥈 {p.medals.silver}</span>
+                <span>🥉 {p.medals.bronze}</span>
               </div>
               Medals won
             </div>
@@ -46,7 +48,7 @@ export default async function ProgressPage() {
             </div>
           </div>
 
-          <section className="card p-5">
+          <section className="card mt-3 p-5 sm:mt-4">
             <h2 className="mb-3 text-xl font-black">Recent quizzes</h2>
             <ul className="divide-y divide-indigo-50">
               {p.history.map((h) => (

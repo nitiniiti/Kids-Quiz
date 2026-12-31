@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { listPhotoCredits } from "@/lib/quiz-service";
 
-export const metadata: Metadata = { title: "Photo credits · WonderLearn" };
+export const metadata: Metadata = { title: "Photo credits · Kids Quiz" };
 export const dynamic = "force-dynamic";
 
 export default async function CreditsPage() {
