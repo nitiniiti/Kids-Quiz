@@ -1,5 +1,7 @@
 # Deploying to Vercel (Hobby) with a Neon database
 
+This guide covers Vercel. To use Render instead, see [DEPLOYMENT-RENDER.md](DEPLOYMENT-RENDER.md). The Neon database steps below apply to both.
+
 Both services have a free plan. You need three accounts: GitHub (already done), Neon and Vercel.
 
 Repository: https://github.com/nitiniiti/Kids-Quiz

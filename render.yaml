@@ -1,0 +1,23 @@
+# Render Blueprint: describes the web service so Render can create it from this repository.
+# Free plan. The database lives on Neon, so only the web service is listed here.
+services:
+  - type: web
+    name: wonderlearn
+    runtime: node
+    plan: free
+    region: singapore
+    # devDependencies (TypeScript, Tailwind) are needed to build the app.
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: npm run start
+    healthCheckPath: /api/health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 22
+      - key: DB_POOL_MAX
+        value: 5
+      - key: SESSION_SECRET
+        generateValue: true
+      # Paste the pooled Neon connection string in the Render dashboard. It is a secret, so it is not stored here.
+      - key: DATABASE_URL
+        sync: false
