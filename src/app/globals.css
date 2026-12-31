@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+body {
+  background: linear-gradient(180deg, #eef2ff 0%, #fdf4ff 100%);
+  background-attachment: fixed;
+  color: #1e1b4b;
+  font-family: ui-rounded, "Nunito", "Segoe UI", system-ui, sans-serif;
+  min-height: 100vh;
+  overflow-wrap: break-word;
+}
+
+/* Phones: slightly smaller buttons so they fit narrow screens. */
+@media (max-width: 480px) {
+  .btn { padding: 0.65rem 1.1rem; font-size: 1rem; }
+}
+
+.card {
+  background: white;
+  border-radius: 1.5rem;
+  box-shadow: 0 6px 0 rgba(79, 70, 229, 0.12), 0 12px 30px rgba(30, 27, 75, 0.08);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  padding: 0.75rem 1.5rem;
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: white;
+  background: #4f46e5;
+  box-shadow: 0 4px 0 #3730a3;
+  transition: transform 0.08s, box-shadow 0.08s;
+  cursor: pointer;
+}
+.btn:hover { background: #4338ca; }
+.btn:active { transform: translateY(3px); box-shadow: 0 1px 0 #3730a3; }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn-ghost { background: white; color: #4f46e5; box-shadow: 0 4px 0 #c7d2fe; border: 2px solid #c7d2fe; }
+.btn-ghost:hover { background: #eef2ff; }
+
+.input {
+  width: 100%;
+  border-radius: 1rem;
+  border: 2px solid #c7d2fe;
+  padding: 0.7rem 1rem;
+  font-size: 1.05rem;
+  background: white;
+}
+.input:focus { outline: 3px solid #a5b4fc; border-color: #6366f1; }

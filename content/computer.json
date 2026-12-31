@@ -1,0 +1,90 @@
+{
+  "subject": { "slug": "computer", "name": "Computer", "emoji": "💻", "blurb": "Computers, coding and technology", "category": "learn", "order": 1 },
+  "topics": [
+    {
+      "slug": "computer-basics", "name": "Computer Basics",
+      "questions": [
+        { "code": "com-bas-01", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🖱️",
+          "text": "Which of these is an input device?", "options": ["Monitor", "Printer", "Keyboard", "Speaker"], "answer": 2,
+          "explanation": "Input devices send information into the computer. A keyboard does that, while monitors, printers and speakers show or play results.", "hint": "You type with it." },
+        { "code": "com-bas-02", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🖥️",
+          "text": "Which of these is an output device?", "options": ["Mouse", "Monitor", "Scanner", "Microphone"], "answer": 1,
+          "explanation": "A monitor shows the computer's output. Mouse, scanner and microphone send input to the computer.", "hint": "It shows you pictures and text." },
+        { "code": "com-bas-03", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🧠",
+          "text": "Which part is called the 'brain' of the computer?", "options": ["RAM", "CPU", "Hard disk", "Keyboard"], "answer": 1,
+          "explanation": "The CPU (Central Processing Unit) follows instructions and does the calculations.", "hint": "Its short name has three letters and starts with C." },
+        { "code": "com-bas-04", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "💾",
+          "text": "What is the main difference between RAM and a hard disk?", "options": ["RAM is permanent storage; the disk is short-term", "RAM is short-term working memory; the disk stores files permanently", "They are the same", "RAM is only for pictures"], "answer": 1,
+          "explanation": "RAM holds what the computer is using right now and is cleared when it is switched off. The hard disk keeps your files.", "hint": "Which one keeps files when the power is off?" }
+      ]
+    },
+    {
+      "slug": "internet-safety", "name": "Internet and Safety",
+      "questions": [
+        { "code": "com-int-01", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🔒",
+          "text": "Which is the strongest password?", "options": ["12345", "password", "myname", "T!ger7$River"], "answer": 3,
+          "explanation": "Strong passwords are long and mix letters, numbers and symbols, and they aren't easy to guess.", "hint": "Look for the mix of capitals, numbers and symbols." },
+        { "code": "com-int-02", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "true_false", "emoji": "🙅",
+          "text": "It is safe to share your password with online friends.", "options": ["True", "False"], "answer": 1,
+          "explanation": "Never share your password with anyone except a parent or guardian. Others could misuse your account.", "hint": "A password is a secret." },
+        { "code": "com-int-03", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🌐",
+          "text": "What is a web browser?", "options": ["A search engine", "A program used to visit websites", "A kind of virus", "A type of keyboard"], "answer": 1,
+          "explanation": "A browser such as Chrome, Edge or Firefox opens and displays websites. Google is a search engine you use inside a browser.", "hint": "Chrome and Firefox are examples." },
+        { "code": "com-int-04", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🎣",
+          "text": "You get a message saying 'You won a prize! Click this link and enter your details.' What should you do?", "options": ["Click quickly", "Share it with friends", "Not click, and tell a trusted adult", "Reply with your address"], "answer": 2,
+          "explanation": "This is a phishing trick to steal information. Don't click and tell a trusted adult.", "hint": "Prizes you did not enter for are a warning sign." }
+      ]
+    },
+    {
+      "slug": "coding-logic", "name": "Coding and Logic",
+      "questions": [
+        { "code": "com-cod-01", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "📋",
+          "text": "A step-by-step set of instructions to solve a problem is called an...", "options": ["Algorithm", "Application", "Icon", "Address"], "answer": 0,
+          "explanation": "An algorithm is a clear list of steps, such as a recipe for making tea.", "hint": "A recipe is a simple example." },
+        { "code": "com-cod-02", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🔁",
+          "text": "In coding, what is a loop?", "options": ["A mistake in the code", "Repeating some instructions", "A picture", "A type of computer"], "answer": 1,
+          "explanation": "A loop repeats instructions, such as 'repeat 10 times: jump'. It saves writing the same step again and again.", "hint": "It does something again and again." },
+        { "code": "com-cod-03", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🐞",
+          "text": "What is 'debugging'?", "options": ["Cleaning the keyboard", "Finding and fixing errors in a program", "Deleting a program", "Drawing pictures"], "answer": 1,
+          "explanation": "A bug is a mistake in a program. Debugging means finding it and fixing it.", "hint": "A bug is an error." },
+        { "code": "com-cod-04", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🤔",
+          "text": "In code: 'if score > 10 then say Great!'. What happens when score is 7?", "options": ["It says Great!", "It says nothing", "It crashes", "It adds 3 to the score"], "answer": 1,
+          "explanation": "The condition 'score > 10' is false for 7, so the instruction after 'then' does not run.", "hint": "Is 7 greater than 10?" }
+      ]
+    },
+    {
+      "slug": "software-os", "name": "Software and Files",
+      "questions": [
+        { "code": "com-sof-01", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🗂️",
+          "text": "What is a folder used for on a computer?", "options": ["To print pages", "To keep files organised", "To connect to the internet", "To make the computer faster"], "answer": 1,
+          "explanation": "Folders group related files together, like drawers in a cupboard.", "hint": "Think of a real folder for papers." },
+        { "code": "com-sof-02", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🪟",
+          "text": "Which of these is an operating system?", "options": ["Windows", "Chrome", "Paint", "Word"], "answer": 0,
+          "explanation": "An operating system runs the computer and the other programs. Windows, macOS, Linux and Android are examples.", "hint": "It is made by Microsoft." },
+        { "code": "com-sof-03", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "⌨️",
+          "text": "What does Ctrl + C do on most computers?", "options": ["Cut", "Copy", "Close", "Create"], "answer": 1,
+          "explanation": "Ctrl + C copies the selected item. Ctrl + V pastes it.", "hint": "C is the first letter of the action." },
+        { "code": "com-sof-04", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "📄",
+          "text": "Which file ending usually means a picture?", "options": [".docx", ".mp3", ".jpg", ".exe"], "answer": 2,
+          "explanation": ".jpg is a picture format. .docx is a document, .mp3 is audio and .exe is a program.", "hint": "Photos from a camera often use this." }
+      ]
+    },
+    {
+      "slug": "ai-tech", "name": "AI and Technology",
+      "questions": [
+        { "code": "com-ai-01", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🤖",
+          "text": "What does 'AI' stand for?", "options": ["Automatic Internet", "Artificial Intelligence", "Advanced Input", "Applied Icons"], "answer": 1,
+          "explanation": "Artificial Intelligence means computers that can do tasks that usually need human thinking, like recognising pictures.", "hint": "Intelligence made by people, not nature." },
+        { "code": "com-ai-02", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "true_false", "emoji": "📱",
+          "text": "A smartphone is a small computer.", "options": ["True", "False"], "answer": 0,
+          "explanation": "A smartphone has a processor, memory, storage and an operating system, just like a computer.", "hint": "It runs apps." },
+        { "code": "com-ai-03", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🔢",
+          "text": "Computers store all information using which two digits?", "options": ["1 and 2", "0 and 1", "5 and 10", "A and B"], "answer": 1,
+          "explanation": "Computers use binary, which has only 0 and 1. Everything, from pictures to music, is stored as strings of 0s and 1s.", "hint": "These are the smallest two digits." },
+        { "code": "com-ai-04", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "⚠️",
+          "text": "Which is true about AI tools?", "options": ["They are always right", "They can make mistakes, so check important facts", "They never need data", "They think exactly like humans"], "answer": 1,
+          "explanation": "AI learns from data and can give wrong answers, so check important things with trusted sources.", "hint": "Should you trust any one source blindly?" }
+      ]
+    }
+  ]
+}

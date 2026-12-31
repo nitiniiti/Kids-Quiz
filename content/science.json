@@ -1,0 +1,90 @@
+{
+  "subject": { "slug": "science", "name": "Science", "emoji": "🔬", "blurb": "Space, physics, biology and nature", "category": "learn", "order": 3 },
+  "topics": [
+    {
+      "slug": "solar-system", "name": "Solar System",
+      "questions": [
+        { "code": "sci-sol-01", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🚀",
+          "text": "Which planet is known as the Red Planet?", "options": ["Venus", "Mars", "Jupiter", "Mercury"], "answer": 1,
+          "explanation": "Mars looks red because its soil is rich in iron oxide, which is the same stuff as rust.", "hint": "Think of rust, which is reddish-brown." },
+        { "code": "sci-sol-02", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "true_false", "emoji": "☀️",
+          "text": "The Earth moves around the Sun.", "options": ["True", "False"], "answer": 0,
+          "explanation": "Earth travels around the Sun in a path called an orbit. One trip takes about 365 days, which is one year.", "hint": "One trip around makes one year." },
+        { "code": "sci-sol-03", "hideBackdrop": true, "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🪐",
+          "text": "Which is the largest planet in our Solar System?", "options": ["Earth", "Saturn", "Jupiter", "Neptune"], "answer": 2,
+          "explanation": "Jupiter is so big that more than 1,000 Earths could fit inside it.", "hint": "It is a gas giant named after the king of the Roman gods." },
+        { "code": "sci-sol-04", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🌙",
+          "text": "What causes day and night on Earth?", "options": ["Earth going around the Sun", "Earth spinning on its axis", "The Moon blocking the Sun", "The Sun turning off"], "answer": 1,
+          "explanation": "Earth rotates once about every 24 hours. The side facing the Sun has day, and the side facing away has night.", "hint": "It happens once every 24 hours." }
+      ]
+    },
+    {
+      "slug": "human-body", "name": "Human Body",
+      "questions": [
+        { "code": "sci-body-01", "hideBackdrop": true, "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "❤️",
+          "text": "Which organ pumps blood around your body?", "options": ["Lungs", "Stomach", "Heart", "Brain"], "answer": 2,
+          "explanation": "The heart is a strong muscle that pushes blood through tubes called blood vessels.", "hint": "You can feel it beating in your chest." },
+        { "code": "sci-body-02", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🫁",
+          "text": "Which part of the body helps you breathe?", "options": ["Lungs", "Kidneys", "Liver", "Skin only"], "answer": 0,
+          "explanation": "Lungs take in oxygen from the air and let carbon dioxide out.", "hint": "You have two of them in your chest." },
+        { "code": "sci-body-03", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🦴",
+          "text": "About how many bones does an adult human have?", "options": ["106", "206", "306", "406"], "answer": 1,
+          "explanation": "Adults have 206 bones. Babies are born with more, around 270, and some fuse together as they grow.", "hint": "It is a little over 200." },
+        { "code": "sci-body-04", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🩸",
+          "text": "Which blood cells carry oxygen around the body?", "options": ["White blood cells", "Platelets", "Red blood cells", "Plasma"], "answer": 2,
+          "explanation": "Red blood cells contain haemoglobin, which holds oxygen and gives blood its red colour.", "hint": "Their colour matches the colour of blood." }
+      ]
+    },
+    {
+      "slug": "plants-animals", "name": "Plants and Animals",
+      "questions": [
+        { "code": "sci-pa-01", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🌱",
+          "text": "What do plants need to make their own food?", "options": ["Sunlight, water and air", "Only soil", "Only milk", "Darkness"], "answer": 0,
+          "explanation": "Plants use sunlight, water and carbon dioxide from the air to make food. This is called photosynthesis.", "hint": "Plants grow better on a sunny windowsill." },
+        { "code": "sci-pa-02", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "true_false", "emoji": "🐋",
+          "text": "A whale is a fish.", "options": ["True", "False"], "answer": 1,
+          "explanation": "Whales are mammals. They breathe air with lungs, are warm-blooded and feed milk to their babies.", "hint": "Whales come up to the surface to breathe." },
+        { "code": "sci-pa-03", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🥕",
+          "text": "An animal that eats only plants is called a...", "options": ["Carnivore", "Omnivore", "Herbivore", "Insectivore"], "answer": 2,
+          "explanation": "Herbivores such as cows and elephants eat only plants. Carnivores eat meat, and omnivores eat both.", "hint": "Think of the word 'herb'." },
+        { "code": "sci-pa-04", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🍃",
+          "text": "Which gas do plants release during photosynthesis?", "options": ["Carbon dioxide", "Nitrogen", "Oxygen", "Hydrogen"], "answer": 2,
+          "explanation": "Plants take in carbon dioxide and release oxygen, which animals and humans breathe.", "hint": "It is the gas we need to breathe in." }
+      ]
+    },
+    {
+      "slug": "physics", "name": "Physics",
+      "questions": [
+        { "code": "sci-phy-01", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🍎",
+          "text": "What force pulls objects towards the Earth?", "options": ["Magnetism", "Gravity", "Friction", "Wind"], "answer": 1,
+          "explanation": "Gravity pulls things towards the centre of the Earth. That is why a dropped ball falls down.", "hint": "It is why things fall when you drop them." },
+        { "code": "sci-phy-02", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "true_false", "emoji": "🧲",
+          "text": "A magnet can attract an iron nail.", "options": ["True", "False"], "answer": 0,
+          "explanation": "Magnets attract iron, nickel and cobalt. A nail is made of iron, so it sticks.", "hint": "Nails are made of iron." },
+        { "code": "sci-phy-03", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "💡",
+          "text": "Which material is a good conductor of electricity?", "options": ["Rubber", "Plastic", "Copper", "Wood"], "answer": 2,
+          "explanation": "Metals like copper let electricity flow easily, which is why wires are made from them. Rubber and plastic stop the flow.", "hint": "Electric wires have metal inside." },
+        { "code": "sci-phy-04", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🔊",
+          "text": "Sound cannot travel through...", "options": ["Water", "Air", "Steel", "A vacuum (empty space)"], "answer": 3,
+          "explanation": "Sound needs particles to vibrate and pass it along. Space has almost none, so sound cannot travel there.", "hint": "Space is silent." }
+      ]
+    },
+    {
+      "slug": "everyday-science", "name": "Everyday Science",
+      "questions": [
+        { "code": "sci-eve-01", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🧊",
+          "text": "What happens to ice when it is heated?", "options": ["It melts into water", "It turns into a rock", "It becomes heavier", "Nothing"], "answer": 0,
+          "explanation": "Heat gives the ice particles energy so they move more freely, and the solid becomes a liquid.", "hint": "Think of ice cream on a hot day." },
+        { "code": "sci-eve-02", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🌈",
+          "text": "A rainbow appears when sunlight passes through...", "options": ["Wind", "Water droplets", "Clouds of smoke", "Sand"], "answer": 1,
+          "explanation": "Water droplets bend and split sunlight into its colours.", "hint": "You often see it after rain." },
+        { "code": "sci-eve-03", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🌫️",
+          "text": "What do we call water turning into water vapour?", "options": ["Condensation", "Evaporation", "Freezing", "Melting"], "answer": 1,
+          "explanation": "Evaporation is when liquid water warms up and becomes a gas called water vapour. Wet clothes dry this way.", "hint": "It is how wet clothes dry in the sun." },
+        { "code": "sci-eve-04", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🌤️",
+          "text": "Why does the sky look blue during the day?", "options": ["It reflects the ocean", "Air scatters blue light the most", "The Sun is blue", "Clouds are blue"], "answer": 1,
+          "explanation": "Sunlight has many colours. Tiny air particles scatter blue light in every direction more than other colours, so we see a blue sky.", "hint": "It is about how air scatters sunlight." }
+      ]
+    }
+  ]
+}

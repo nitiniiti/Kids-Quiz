@@ -1,0 +1,939 @@
+{
+  "subject": {
+    "slug": "movies",
+    "name": "Movies",
+    "emoji": "🎬",
+    "blurb": "Cartoons, Bollywood and Hollywood fun", "category": "fun", "order": 1 },
+  "topics": [
+    {
+      "slug": "disney-pixar",
+      "name": "Disney and Pixar",
+      "questions": [
+        {
+          "code": "mov-dis-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⛄",
+          "text": "Which Disney movie has a funny snowman named Olaf?",
+          "options": [
+            "Moana",
+            "Frozen",
+            "Cars",
+            "Tangled"
+          ],
+          "answer": 1,
+          "explanation": "Olaf is the snowman who loves warm hugs in Frozen. He was built by sisters Elsa and Anna.",
+          "hint": "Elsa sings 'Let It Go' in it."
+        },
+        {
+          "code": "mov-dis-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🤠",
+          "text": "In Toy Story, what kind of toy is Woody?",
+          "options": [
+            "A space ranger",
+            "A cowboy",
+            "A dinosaur",
+            "A robot"
+          ],
+          "answer": 1,
+          "explanation": "Woody is a pull-string cowboy doll. Buzz Lightyear is the space ranger.",
+          "hint": "He wears a hat and boots."
+        },
+        {
+          "code": "mov-dis-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐠",
+          "text": "Which little clownfish gets lost in the ocean in a famous Pixar movie?",
+          "options": [
+            "Dory",
+            "Nemo",
+            "Bruce",
+            "Gill"
+          ],
+          "answer": 1,
+          "explanation": "Nemo is the clownfish. His dad Marlin and a fish called Dory search for him in Finding Nemo.",
+          "hint": "The movie is named after him."
+        },
+        {
+          "code": "mov-dis-04",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🦁",
+          "text": "What is the name of the lion cub who grows up to be king in The Lion King?",
+          "options": [
+            "Mufasa",
+            "Simba",
+            "Scar",
+            "Timon"
+          ],
+          "answer": 1,
+          "explanation": "Simba is the son of King Mufasa. He becomes king after defeating his uncle Scar.",
+          "hint": "Mufasa is his dad."
+        },
+        {
+          "code": "mov-dis-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐻",
+          "text": "What kind of animal is Baloo in The Jungle Book?",
+          "options": [
+            "Tiger",
+            "Bear",
+            "Panther",
+            "Monkey"
+          ],
+          "answer": 1,
+          "explanation": "Baloo is a lazy, fun-loving bear who teaches Mowgli the song 'The Bare Necessities'.",
+          "hint": "He loves honey."
+        },
+        {
+          "code": "mov-dis-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💙",
+          "text": "What kind of fish is Dory in Finding Nemo?",
+          "options": [
+            "Goldfish",
+            "Blue tang",
+            "Shark",
+            "Clownfish"
+          ],
+          "answer": 1,
+          "explanation": "Dory is a blue tang. She is friendly but has a very short memory.",
+          "hint": "She is blue."
+        },
+        {
+          "code": "mov-dis-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐀",
+          "text": "Which Pixar movie is about a rat who dreams of being a chef in Paris?",
+          "options": [
+            "Ratatouille",
+            "Up",
+            "Brave",
+            "Coco"
+          ],
+          "answer": 0,
+          "explanation": "Ratatouille is about Remy, a rat with a great sense of taste who cooks with the help of a young man called Linguini.",
+          "hint": "It is named after a French vegetable dish."
+        },
+        {
+          "code": "mov-dis-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎞️",
+          "text": "Which 1995 movie was the first full-length film made entirely with computer animation?",
+          "options": [
+            "A Bug's Life",
+            "Toy Story",
+            "Shrek",
+            "Finding Nemo"
+          ],
+          "answer": 1,
+          "explanation": "Toy Story, made by Pixar, was the first feature-length computer-animated film.",
+          "hint": "Woody and Buzz are in it."
+        },
+        {
+          "code": "mov-dis-09",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💀",
+          "text": "The Pixar film Coco is based on which Mexican celebration?",
+          "options": [
+            "Christmas",
+            "Day of the Dead",
+            "Holi",
+            "Carnival"
+          ],
+          "answer": 1,
+          "explanation": "Coco shows Día de los Muertos, when Mexican families remember and celebrate loved ones who have died.",
+          "hint": "The film is full of colourful skeletons."
+        },
+        {
+          "code": "mov-dis-10",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧞",
+          "text": "Who is the villain who wants Aladdin's magic lamp?",
+          "options": [
+            "Gaston",
+            "Jafar",
+            "Scar",
+            "Ursula"
+          ],
+          "answer": 1,
+          "explanation": "Jafar is the evil royal advisor who wants the genie's lamp to rule Agrabah.",
+          "hint": "He has a parrot called Iago."
+        }
+      ]
+    },
+    {
+      "slug": "bollywood-favourites",
+      "name": "Bollywood Favourites",
+      "questions": [
+        {
+          "code": "mov-bol-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👽",
+          "text": "In the film Koi... Mil Gaya, which friendly alien visits Earth?",
+          "options": [
+            "Jadoo",
+            "Ra.One",
+            "Mr. India",
+            "Shaktimaan"
+          ],
+          "answer": 0,
+          "explanation": "Jadoo is a kind alien who becomes friends with Rohit, a boy with a special mind. Hrithik Roshan plays Rohit.",
+          "hint": "His name means 'magic'."
+        },
+        {
+          "code": "mov-bol-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🚂",
+          "text": "In the film Chennai Express, what is the 'Chennai Express'?",
+          "options": [
+            "A bus",
+            "A train",
+            "An aeroplane",
+            "A ship"
+          ],
+          "answer": 1,
+          "explanation": "The Chennai Express is a train. The story begins with a funny journey on it.",
+          "hint": "It runs on railway tracks."
+        },
+        {
+          "code": "mov-bol-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👻",
+          "text": "In the film Bhoothnath, a boy named Amku becomes best friends with a friendly...",
+          "options": [
+            "Dragon",
+            "Ghost",
+            "Robot",
+            "Alien"
+          ],
+          "answer": 1,
+          "explanation": "Bhoothnath is a comedy about a boy and a kind ghost, played by Amitabh Bachchan.",
+          "hint": "The word 'bhoot' means this in Hindi."
+        },
+        {
+          "code": "mov-bol-04",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎨",
+          "text": "In Taare Zameen Par, young Ishaan finds reading hard but loves doing what?",
+          "options": [
+            "Painting and drawing",
+            "Playing cricket",
+            "Singing",
+            "Cooking"
+          ],
+          "answer": 0,
+          "explanation": "Ishaan is a wonderful artist. His art teacher helps everyone understand that he has dyslexia and needs a different way of learning.",
+          "hint": "He loves colours."
+        },
+        {
+          "code": "mov-bol-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌟",
+          "text": "Who played the art teacher in Taare Zameen Par and also directed the film?",
+          "options": [
+            "Aamir Khan",
+            "Salman Khan",
+            "Akshay Kumar",
+            "Ranbir Kapoor"
+          ],
+          "answer": 0,
+          "explanation": "Aamir Khan directed the film and played the teacher, Ram Shankar Nikumbh.",
+          "hint": "He also starred in 3 Idiots and Dangal."
+        },
+        {
+          "code": "mov-bol-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💬",
+          "text": "In 3 Idiots, what words does Rancho say to calm his heart when he is scared?",
+          "options": [
+            "Be happy",
+            "All is well",
+            "Keep going",
+            "Never give up"
+          ],
+          "answer": 1,
+          "explanation": "'Aal izz well' (all is well) is the phrase Rancho uses to stay calm and positive.",
+          "hint": "It sounds like 'Aal izz...'."
+        },
+        {
+          "code": "mov-bol-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🤼",
+          "text": "Dangal tells the story of a father who trains his daughters in which sport?",
+          "options": [
+            "Cricket",
+            "Hockey",
+            "Wrestling",
+            "Badminton"
+          ],
+          "answer": 2,
+          "explanation": "Dangal is based on Mahavir Singh Phogat, who trained his daughters Geeta and Babita to become wrestlers.",
+          "hint": "It is a sport done on a mat."
+        },
+        {
+          "code": "mov-bol-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⚔️",
+          "text": "Who directed the Baahubali movies?",
+          "options": [
+            "Rohit Shetty",
+            "S. S. Rajamouli",
+            "Karan Johar",
+            "Sanjay Leela Bhansali"
+          ],
+          "answer": 1,
+          "explanation": "S. S. Rajamouli directed Baahubali: The Beginning (2015) and Baahubali 2: The Conclusion (2017).",
+          "hint": "He also directed RRR."
+        },
+        {
+          "code": "mov-bol-09",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏆",
+          "text": "Which Indian film was the first to be nominated for the Oscar for Best Foreign Language Film?",
+          "options": [
+            "Mother India",
+            "Sholay",
+            "Lagaan",
+            "Dangal"
+          ],
+          "answer": 0,
+          "explanation": "Mother India (1957) was nominated for the Oscar in 1958. Lagaan (2001) was nominated later, in 2002.",
+          "hint": "It is a black-and-white classic from the 1950s."
+        },
+        {
+          "code": "mov-bol-10",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👑",
+          "text": "Which actor is often called the 'Badshah of Bollywood'?",
+          "options": [
+            "Amitabh Bachchan",
+            "Shah Rukh Khan",
+            "Hrithik Roshan",
+            "Ranveer Singh"
+          ],
+          "answer": 1,
+          "explanation": "Shah Rukh Khan has this nickname. 'Badshah' means king.",
+          "hint": "He starred in Chennai Express."
+        }
+      ]
+    },
+    {
+      "slug": "hollywood-family",
+      "name": "Hollywood Family Films",
+      "questions": [
+        {
+          "code": "mov-hol-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐼",
+          "text": "In the movie Kung Fu Panda, what is the name of the panda hero?",
+          "options": [
+            "Po",
+            "Tai Lung",
+            "Shifu",
+            "Oogway"
+          ],
+          "answer": 0,
+          "explanation": "Po is a clumsy panda who loves noodles and becomes the Dragon Warrior.",
+          "hint": "He loves dumplings."
+        },
+        {
+          "code": "mov-hol-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🟡",
+          "text": "Which small yellow helpers wear goggles and appear in Despicable Me?",
+          "options": [
+            "Smurfs",
+            "Minions",
+            "Pikachus",
+            "Gnomes"
+          ],
+          "answer": 1,
+          "explanation": "Minions are small yellow creatures who love to help Gru.",
+          "hint": "They say 'Banana!'."
+        },
+        {
+          "code": "mov-hol-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧙",
+          "text": "What is the name of the wizard school that Harry Potter attends?",
+          "options": [
+            "Hogwarts",
+            "Narnia",
+            "Atlantis",
+            "Gotham Academy"
+          ],
+          "answer": 0,
+          "explanation": "Harry learns magic at Hogwarts School of Witchcraft and Wizardry.",
+          "hint": "It starts with 'Hog'."
+        },
+        {
+          "code": "mov-hol-04",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🟢",
+          "text": "What colour is Shrek?",
+          "options": [
+            "Blue",
+            "Green",
+            "Orange",
+            "Purple"
+          ],
+          "answer": 1,
+          "explanation": "Shrek is a big green ogre who lives in a swamp.",
+          "hint": "Think of frogs and grass."
+        },
+        {
+          "code": "mov-hol-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🦁",
+          "text": "In Madagascar, what kind of animal is Alex?",
+          "options": [
+            "Zebra",
+            "Lion",
+            "Giraffe",
+            "Hippo"
+          ],
+          "answer": 1,
+          "explanation": "Alex is a lion who lives in a New York zoo. Marty is the zebra, Melman the giraffe and Gloria the hippo.",
+          "hint": "He is the king of the jungle."
+        },
+        {
+          "code": "mov-hol-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧥",
+          "text": "Which bear wears a blue coat and a red hat and loves marmalade sandwiches?",
+          "options": [
+            "Winnie the Pooh",
+            "Paddington",
+            "Baloo",
+            "Yogi"
+          ],
+          "answer": 1,
+          "explanation": "Paddington is a polite bear from Peru who lives with the Brown family in London.",
+          "hint": "He came to London from Peru."
+        },
+        {
+          "code": "mov-hol-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐉",
+          "text": "In How to Train Your Dragon, what is the name of the dragon who becomes Hiccup's best friend?",
+          "options": [
+            "Smaug",
+            "Toothless",
+            "Spyro",
+            "Drogon"
+          ],
+          "answer": 1,
+          "explanation": "Toothless is a rare black dragon called a Night Fury.",
+          "hint": "His name says something about his mouth."
+        },
+        {
+          "code": "mov-hol-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📚",
+          "text": "Who wrote the Harry Potter books?",
+          "options": [
+            "Roald Dahl",
+            "J. K. Rowling",
+            "C. S. Lewis",
+            "Enid Blyton"
+          ],
+          "answer": 1,
+          "explanation": "J. K. Rowling wrote the seven Harry Potter books. The first, 'Harry Potter and the Philosopher's Stone', came out in 1997.",
+          "hint": "Her initials are J. K."
+        },
+        {
+          "code": "mov-hol-09",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍫",
+          "text": "Who owns the amazing chocolate factory in Charlie and the Chocolate Factory?",
+          "options": [
+            "Willy Wonka",
+            "Oompa Loompa",
+            "Augustus Gloop",
+            "Mr. Bucket"
+          ],
+          "answer": 0,
+          "explanation": "Willy Wonka owns the factory. He gives Charlie a golden ticket to visit it.",
+          "hint": "He wears a purple coat and a top hat."
+        },
+        {
+          "code": "mov-hol-10",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🦖",
+          "text": "Which famous director made the 1993 film Jurassic Park?",
+          "options": [
+            "James Cameron",
+            "Steven Spielberg",
+            "George Lucas",
+            "Tim Burton"
+          ],
+          "answer": 1,
+          "explanation": "Steven Spielberg directed Jurassic Park, which used computer effects to make dinosaurs look real.",
+          "hint": "He also directed E.T."
+        }
+      ]
+    },
+    {
+      "slug": "characters-songs",
+      "name": "Characters and Songs",
+      "questions": [
+        {
+          "code": "mov-son-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "❄️",
+          "text": "Which character sings 'Let It Go' in Frozen?",
+          "options": [
+            "Anna",
+            "Elsa",
+            "Olaf",
+            "Belle"
+          ],
+          "answer": 1,
+          "explanation": "Elsa sings 'Let It Go' when she decides to stop hiding her ice powers.",
+          "hint": "She is the Snow Queen."
+        },
+        {
+          "code": "mov-son-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌴",
+          "text": "In The Lion King, what does 'Hakuna Matata' mean?",
+          "options": [
+            "No worries",
+            "Good night",
+            "Run fast",
+            "Be brave"
+          ],
+          "answer": 0,
+          "explanation": "'Hakuna Matata' is a Swahili phrase that means 'no worries'.",
+          "hint": "Timon and Pumbaa sing it."
+        },
+        {
+          "code": "mov-son-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐭",
+          "text": "Which famous mouse is the mascot of Disney?",
+          "options": [
+            "Stuart Little",
+            "Mickey Mouse",
+            "Jerry",
+            "Speedy"
+          ],
+          "answer": 1,
+          "explanation": "Mickey Mouse first appeared in 1928 and is the best-known Disney character.",
+          "hint": "He has big round ears and a friend named Minnie."
+        },
+        {
+          "code": "mov-son-04",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧜",
+          "text": "Who is the young mermaid in Disney's The Little Mermaid?",
+          "options": [
+            "Ariel",
+            "Jasmine",
+            "Mulan",
+            "Rapunzel"
+          ],
+          "answer": 0,
+          "explanation": "Ariel is a mermaid princess with red hair who dreams of life on land.",
+          "hint": "Her best friend is a fish called Flounder."
+        },
+        {
+          "code": "mov-son-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧞",
+          "text": "In which film do two characters sing 'A Whole New World' on a magic carpet?",
+          "options": [
+            "Aladdin",
+            "Cinderella",
+            "Moana",
+            "Tangled"
+          ],
+          "answer": 0,
+          "explanation": "Aladdin and Princess Jasmine sing 'A Whole New World' as they fly on a magic carpet.",
+          "hint": "A genie lives in a lamp in this movie."
+        },
+        {
+          "code": "mov-son-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🦀",
+          "text": "Which sea creature sings 'Under the Sea' in The Little Mermaid?",
+          "options": [
+            "Sebastian the crab",
+            "Flounder the fish",
+            "Ursula the octopus",
+            "A starfish"
+          ],
+          "answer": 0,
+          "explanation": "Sebastian the crab sings 'Under the Sea' to convince Ariel that life in the ocean is great.",
+          "hint": "It has claws and is red."
+        },
+        {
+          "code": "mov-son-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌅",
+          "text": "Which Disney film opens with the song 'Circle of Life'?",
+          "options": [
+            "The Jungle Book",
+            "The Lion King",
+            "Bambi",
+            "Zootopia"
+          ],
+          "answer": 1,
+          "explanation": "'Circle of Life' plays as the animals gather to see baby Simba at the start of The Lion King.",
+          "hint": "Animals bow to a baby lion on Pride Rock."
+        },
+        {
+          "code": "mov-son-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎼",
+          "text": "Which Indian composer won two Oscars in 2009 for Slumdog Millionaire, including for the song 'Jai Ho'?",
+          "options": [
+            "A. R. Rahman",
+            "Pritam",
+            "Shankar Mahadevan",
+            "Vishal Bhardwaj"
+          ],
+          "answer": 0,
+          "explanation": "A. R. Rahman won the Oscars for Best Original Score and Best Original Song for Slumdog Millionaire.",
+          "hint": "His initials are A. R."
+        },
+        {
+          "code": "mov-son-09",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌊",
+          "text": "Moana sings which song about her wish to explore the ocean?",
+          "options": [
+            "How Far I'll Go",
+            "Let It Go",
+            "Remember Me",
+            "Colors of the Wind"
+          ],
+          "answer": 0,
+          "explanation": "'How Far I'll Go' is Moana's song about her longing to go beyond the reef.",
+          "hint": "It asks a question about distance."
+        },
+        {
+          "code": "mov-son-10",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏅",
+          "text": "Who composed the song 'Naatu Naatu' from RRR, which won an Oscar in 2023?",
+          "options": [
+            "M. M. Keeravani",
+            "A. R. Rahman",
+            "Anirudh",
+            "Amit Trivedi"
+          ],
+          "answer": 0,
+          "explanation": "M. M. Keeravani composed 'Naatu Naatu', which won the Oscar for Best Original Song in 2023.",
+          "hint": "His initials are M. M."
+        }
+      ]
+    },
+    {
+      "slug": "movie-magic",
+      "name": "Movie Magic",
+      "questions": [
+        {
+          "code": "mov-mag-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎥",
+          "text": "Who is in charge of telling the actors and crew what to do when making a movie?",
+          "options": [
+            "Director",
+            "Audience",
+            "Critic",
+            "Ticket seller"
+          ],
+          "answer": 0,
+          "explanation": "The director leads the making of a movie. They decide how the story is shown on screen.",
+          "hint": "They call out 'Action!'."
+        },
+        {
+          "code": "mov-mag-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍿",
+          "text": "What is a movie trailer?",
+          "options": [
+            "A short preview of a movie",
+            "A vehicle on set",
+            "The end credits",
+            "A kind of snack"
+          ],
+          "answer": 0,
+          "explanation": "A trailer is a short video that shows highlights of a film to make you want to watch it.",
+          "hint": "You see it before the movie begins."
+        },
+        {
+          "code": "mov-mag-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📜",
+          "text": "What do we call the written words and actions that actors follow in a film?",
+          "options": [
+            "Script",
+            "Poster",
+            "Soundtrack",
+            "Ticket"
+          ],
+          "answer": 0,
+          "explanation": "A script has all the dialogue and the directions for the story.",
+          "hint": "Actors read it to learn their lines."
+        },
+        {
+          "code": "mov-mag-04",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "✏️",
+          "text": "What do we call a movie made from drawings or computer models instead of real actors?",
+          "options": [
+            "Animated film",
+            "Documentary",
+            "News",
+            "Live show"
+          ],
+          "answer": 0,
+          "explanation": "Animated films use drawings, models or computer graphics to create moving characters.",
+          "hint": "Toy Story is one."
+        },
+        {
+          "code": "mov-mag-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💻",
+          "text": "What does CGI stand for in movies?",
+          "options": [
+            "Computer-Generated Imagery",
+            "Camera Group Inside",
+            "Colourful Graphic Item",
+            "Central Gallery Image"
+          ],
+          "answer": 0,
+          "explanation": "CGI means pictures and effects made by computers, such as dragons and spaceships.",
+          "hint": "The first word is 'Computer'."
+        },
+        {
+          "code": "mov-mag-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏆",
+          "text": "What are the famous golden statue awards for movies called?",
+          "options": [
+            "Oscars",
+            "Grammys",
+            "Olympics",
+            "Nobel Prizes"
+          ],
+          "answer": 0,
+          "explanation": "The Academy Awards, known as the Oscars, honour the best work in films each year.",
+          "hint": "The name starts with O."
+        },
+        {
+          "code": "mov-mag-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏙️",
+          "text": "The name 'Bollywood' is a mix of 'Bombay' and which other word?",
+          "options": [
+            "Hollywood",
+            "Wood",
+            "Bolly",
+            "Studio"
+          ],
+          "answer": 0,
+          "explanation": "Bollywood combines Bombay (now Mumbai) and Hollywood, the American film industry.",
+          "hint": "It is the famous film area in California."
+        },
+        {
+          "code": "mov-mag-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🤸",
+          "text": "What is a stunt double?",
+          "options": [
+            "A person who performs dangerous scenes in place of an actor",
+            "An actor who plays two roles",
+            "A twin brother of the director",
+            "A camera"
+          ],
+          "answer": 0,
+          "explanation": "A stunt double is trained to do risky actions such as jumps or falls safely, so the main actor doesn't have to.",
+          "hint": "They do the risky parts."
+        },
+        {
+          "code": "mov-mag-09",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💡",
+          "text": "Which studio made Toy Story, Up and Inside Out?",
+          "options": [
+            "Pixar",
+            "DreamWorks",
+            "Illumination",
+            "Marvel Studios"
+          ],
+          "answer": 0,
+          "explanation": "Pixar Animation Studios, now owned by Disney, made these films.",
+          "hint": "Its logo has a hopping desk lamp."
+        },
+        {
+          "code": "mov-mag-10",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⏪",
+          "text": "What is a 'prequel'?",
+          "options": [
+            "A movie that tells what happened before an earlier film",
+            "A movie that continues the story after",
+            "A movie with no sound",
+            "A short advert"
+          ],
+          "answer": 0,
+          "explanation": "A prequel is set earlier in time than the original story. A sequel comes after it.",
+          "hint": "'Pre' means before."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,942 @@
+{
+  "subject": {
+    "slug": "logical-reasoning",
+    "name": "Logical Reasoning",
+    "emoji": "🧩",
+    "blurb": "Patterns, puzzles and riddles",
+    "category": "think",
+    "order": 1
+  },
+  "topics": [
+    {
+      "slug": "number-patterns",
+      "name": "Number Patterns",
+      "questions": [
+        {
+          "code": "log-num-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔢",
+          "text": "What comes next? 2, 4, 6, 8, ...",
+          "options": [
+            "10",
+            "9",
+            "12",
+            "11"
+          ],
+          "answer": 0,
+          "explanation": "The numbers go up by 2 each time, so after 8 comes 10.",
+          "hint": "Count in twos."
+        },
+        {
+          "code": "log-num-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⬇️",
+          "text": "What comes next? 100, 90, 80, 70, ...",
+          "options": [
+            "60",
+            "65",
+            "50",
+            "75"
+          ],
+          "answer": 0,
+          "explanation": "The numbers go down by 10 each time, so after 70 comes 60.",
+          "hint": "Count backwards in tens."
+        },
+        {
+          "code": "log-num-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "3️⃣",
+          "text": "What comes next? 3, 6, 9, 12, ...",
+          "options": [
+            "15",
+            "14",
+            "16",
+            "18"
+          ],
+          "answer": 0,
+          "explanation": "The numbers go up by 3 each time, so after 12 comes 15.",
+          "hint": "Count in threes."
+        },
+        {
+          "code": "log-num-04",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "1️⃣",
+          "text": "What comes next? 11, 22, 33, ...",
+          "options": [
+            "44",
+            "43",
+            "55",
+            "34"
+          ],
+          "answer": 0,
+          "explanation": "Each number repeats its digit: 11, 22, 33, 44.",
+          "hint": "Look at the repeating digits."
+        },
+        {
+          "code": "log-num-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "✖️",
+          "text": "What comes next? 1, 2, 4, 8, 16, ...",
+          "options": [
+            "32",
+            "24",
+            "20",
+            "30"
+          ],
+          "answer": 0,
+          "explanation": "Each number is double the one before. 16 x 2 = 32.",
+          "hint": "Try doubling."
+        },
+        {
+          "code": "log-num-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "➕",
+          "text": "What comes next? 2, 5, 8, 11, ...",
+          "options": [
+            "14",
+            "13",
+            "15",
+            "12"
+          ],
+          "answer": 0,
+          "explanation": "The numbers go up by 3 each time. 11 + 3 = 14.",
+          "hint": "Find the gap between numbers."
+        },
+        {
+          "code": "log-num-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "➗",
+          "text": "What comes next? 64, 32, 16, 8, ...",
+          "options": [
+            "4",
+            "6",
+            "2",
+            "0"
+          ],
+          "answer": 0,
+          "explanation": "Each number is half of the one before. Half of 8 is 4.",
+          "hint": "Try halving."
+        },
+        {
+          "code": "log-num-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔺",
+          "text": "What comes next? 1, 3, 6, 10, 15, ...",
+          "options": [
+            "21",
+            "20",
+            "25",
+            "18"
+          ],
+          "answer": 0,
+          "explanation": "The gaps grow by one each time: +2, +3, +4, +5, and then +6. 15 + 6 = 21.",
+          "hint": "Look at the gaps between numbers."
+        },
+        {
+          "code": "log-num-09",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧮",
+          "text": "What comes next? 2, 3, 5, 7, 11, ...",
+          "options": [
+            "13",
+            "12",
+            "15",
+            "14"
+          ],
+          "answer": 0,
+          "explanation": "These are prime numbers, which can only be divided by 1 and themselves. The next prime is 13.",
+          "hint": "None of these can be divided evenly except by 1 and itself."
+        },
+        {
+          "code": "log-num-10",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐚",
+          "text": "What comes next? 1, 1, 2, 3, 5, 8, ...",
+          "options": [
+            "13",
+            "11",
+            "12",
+            "10"
+          ],
+          "answer": 0,
+          "explanation": "Each number is the sum of the two before it (the Fibonacci sequence). 5 + 8 = 13.",
+          "hint": "Add the last two numbers."
+        }
+      ]
+    },
+    {
+      "slug": "visual-patterns",
+      "name": "Shapes and Visual Patterns",
+      "questions": [
+        {
+          "code": "log-vis-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔴",
+          "text": "What comes next? 🔴 🔵 🔴 🔵 🔴 ...",
+          "options": [
+            "🔵",
+            "🔴",
+            "🟢",
+            "🟡"
+          ],
+          "answer": 0,
+          "explanation": "The pattern is red, blue, red, blue. After red comes blue.",
+          "hint": "The colours take turns."
+        },
+        {
+          "code": "log-vis-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⭐",
+          "text": "What comes next? ⭐ ⭐ 🌙 ⭐ ⭐ 🌙 ⭐ ⭐ ...",
+          "options": [
+            "🌙",
+            "⭐",
+            "☀️",
+            "☁️"
+          ],
+          "answer": 0,
+          "explanation": "Two stars, then a moon, again and again. After two stars comes a moon.",
+          "hint": "Count the stars before each moon."
+        },
+        {
+          "code": "log-vis-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔺",
+          "text": "What comes next? 🔺 🟦 🔺 🟦 🔺 ...",
+          "options": [
+            "🟦",
+            "🔺",
+            "⭕",
+            "⭐"
+          ],
+          "answer": 0,
+          "explanation": "A triangle and a square take turns. After a triangle comes a square.",
+          "hint": "Two shapes take turns."
+        },
+        {
+          "code": "log-vis-04",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⚫",
+          "text": "What comes next? ⚪ 🔺 🟥 ⚪ 🔺 ...",
+          "options": [
+            "🟥",
+            "⚪",
+            "🔺",
+            "⭐"
+          ],
+          "answer": 0,
+          "explanation": "The pattern is circle, triangle, square, then it repeats. After the triangle comes the square.",
+          "hint": "Three shapes repeat in order."
+        },
+        {
+          "code": "log-vis-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔤",
+          "text": "What comes next? AB, BC, CD, ...",
+          "options": [
+            "DE",
+            "CE",
+            "DC",
+            "EF"
+          ],
+          "answer": 0,
+          "explanation": "Each pair moves one letter forward: AB, BC, CD, DE.",
+          "hint": "Move one letter ahead each time."
+        },
+        {
+          "code": "log-vis-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔡",
+          "text": "What comes next? Z, X, V, T, ...",
+          "options": [
+            "R",
+            "S",
+            "Q",
+            "U"
+          ],
+          "answer": 0,
+          "explanation": "The letters skip one letter backwards each time: Z, (Y), X, (W), V, (U), T, (S), R.",
+          "hint": "Skip one letter each time, going backwards."
+        },
+        {
+          "code": "log-vis-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🅰️",
+          "text": "What comes next? A1, B2, C3, ...",
+          "options": [
+            "D4",
+            "D3",
+            "C4",
+            "E4"
+          ],
+          "answer": 0,
+          "explanation": "The letter and number both go up by one each time: D4.",
+          "hint": "Both the letter and the number move on."
+        },
+        {
+          "code": "log-vis-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⬆️",
+          "text": "An arrow points up. You turn it a quarter turn (90 degrees) clockwise. Where does it point now?",
+          "options": [
+            "Right",
+            "Left",
+            "Down",
+            "Up"
+          ],
+          "answer": 0,
+          "explanation": "Clockwise goes the way a clock's hands move: up turns to right.",
+          "hint": "Imagine the hand of a clock moving from 12 to 3."
+        },
+        {
+          "code": "log-vis-09",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🪞",
+          "text": "You hold a mirror at the right-hand side of the small letter 'b'. What do you see in the mirror?",
+          "options": [
+            "d",
+            "b",
+            "p",
+            "q"
+          ],
+          "answer": 0,
+          "explanation": "A side mirror flips left and right, so 'b' looks like 'd'.",
+          "hint": "Left and right swap places."
+        },
+        {
+          "code": "log-vis-10",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🕒",
+          "text": "At 3 o'clock, what is the angle between the hour hand and the minute hand?",
+          "options": [
+            "90 degrees",
+            "30 degrees",
+            "180 degrees",
+            "60 degrees"
+          ],
+          "answer": 0,
+          "explanation": "At 3 o'clock one hand points to 12 and the other to 3. That is a quarter of a full circle, which is 90 degrees.",
+          "hint": "It makes the corner of a square."
+        }
+      ]
+    },
+    {
+      "slug": "riddles",
+      "name": "Riddles",
+      "questions": [
+        {
+          "code": "log-rid-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⏰",
+          "text": "What has hands but cannot clap?",
+          "options": [
+            "A clock",
+            "A monkey",
+            "A glove",
+            "A tree"
+          ],
+          "answer": 0,
+          "explanation": "A clock has an hour hand and a minute hand, but it cannot clap.",
+          "hint": "It tells the time."
+        },
+        {
+          "code": "log-rid-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧖",
+          "text": "What gets wetter the more it dries?",
+          "options": [
+            "A towel",
+            "A sponge",
+            "A cloud",
+            "A pond"
+          ],
+          "answer": 0,
+          "explanation": "A towel dries you, so it gets wetter as it dries.",
+          "hint": "You use it after a bath."
+        },
+        {
+          "code": "log-rid-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎹",
+          "text": "What has keys but cannot open any locks?",
+          "options": [
+            "A piano",
+            "A door",
+            "A box",
+            "A car"
+          ],
+          "answer": 0,
+          "explanation": "A piano has keys that you press to play music. A keyboard also fits.",
+          "hint": "You can play music with it."
+        },
+        {
+          "code": "log-rid-04",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🪑",
+          "text": "I have four legs but cannot walk. What am I?",
+          "options": [
+            "A table",
+            "A dog",
+            "A bird",
+            "A fish"
+          ],
+          "answer": 0,
+          "explanation": "A table has four legs but doesn't walk.",
+          "hint": "You eat on it."
+        },
+        {
+          "code": "log-rid-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🤧",
+          "text": "What can you catch but not throw?",
+          "options": [
+            "A cold",
+            "A ball",
+            "A fish",
+            "A bus"
+          ],
+          "answer": 0,
+          "explanation": "You can catch a cold, but you can't throw it.",
+          "hint": "It makes you sneeze."
+        },
+        {
+          "code": "log-rid-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎂",
+          "text": "What goes up but never comes down?",
+          "options": [
+            "Your age",
+            "A balloon",
+            "A kite",
+            "A rocket"
+          ],
+          "answer": 0,
+          "explanation": "Your age only goes up every year.",
+          "hint": "It grows with every birthday."
+        },
+        {
+          "code": "log-rid-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍾",
+          "text": "What has a neck but no head?",
+          "options": [
+            "A bottle",
+            "A giraffe",
+            "A shirt",
+            "A tree"
+          ],
+          "answer": 0,
+          "explanation": "A bottle has a neck at its top but no head.",
+          "hint": "You drink from it."
+        },
+        {
+          "code": "log-rid-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👣",
+          "text": "The more you take, the more you leave behind. What are they?",
+          "options": [
+            "Footsteps",
+            "Photos",
+            "Sweets",
+            "Money"
+          ],
+          "answer": 0,
+          "explanation": "The more steps you take, the more footsteps you leave behind.",
+          "hint": "Think about walking on sand."
+        },
+        {
+          "code": "log-rid-09",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💇",
+          "text": "What has many teeth but cannot bite?",
+          "options": [
+            "A comb",
+            "A fish",
+            "A pencil",
+            "A dog"
+          ],
+          "answer": 0,
+          "explanation": "A comb has many teeth for brushing hair, but it cannot bite.",
+          "hint": "You use it on your hair."
+        },
+        {
+          "code": "log-rid-10",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🕯️",
+          "text": "I am tall when I am young and short when I am old. What am I?",
+          "options": [
+            "A candle",
+            "A tree",
+            "A boy",
+            "A pencil case"
+          ],
+          "answer": 0,
+          "explanation": "A candle gets shorter as it burns.",
+          "hint": "It gives light and melts."
+        }
+      ]
+    },
+    {
+      "slug": "logic-puzzles",
+      "name": "Logic Puzzles",
+      "questions": [
+        {
+          "code": "log-puz-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📏",
+          "text": "Ravi is taller than Sam. Sam is taller than Tia. Who is the shortest?",
+          "options": [
+            "Tia",
+            "Ravi",
+            "Sam",
+            "They are the same"
+          ],
+          "answer": 0,
+          "explanation": "Order from tallest: Ravi, Sam, Tia. So Tia is the shortest.",
+          "hint": "Put them in a line from tallest to shortest."
+        },
+        {
+          "code": "log-puz-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐱",
+          "text": "All cats have tails. Tom is a cat. What do we know?",
+          "options": [
+            "Tom has a tail",
+            "Tom has no tail",
+            "Tom is a dog",
+            "Tom can fly"
+          ],
+          "answer": 0,
+          "explanation": "If all cats have tails and Tom is a cat, then Tom has a tail.",
+          "hint": "Tom is one of the cats."
+        },
+        {
+          "code": "log-puz-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📅",
+          "text": "Today is Monday. What day will it be after 2 days?",
+          "options": [
+            "Wednesday",
+            "Tuesday",
+            "Thursday",
+            "Friday"
+          ],
+          "answer": 0,
+          "explanation": "Monday, then Tuesday (1 day), then Wednesday (2 days).",
+          "hint": "Count forward from Monday."
+        },
+        {
+          "code": "log-puz-04",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👵",
+          "text": "Mia is older than Raj. Raj is older than Anu. Who is the oldest?",
+          "options": [
+            "Mia",
+            "Raj",
+            "Anu",
+            "They are the same age"
+          ],
+          "answer": 0,
+          "explanation": "Mia > Raj > Anu, so Mia is the oldest.",
+          "hint": "Compare them one pair at a time."
+        },
+        {
+          "code": "log-puz-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐭",
+          "text": "If 5 cats catch 5 mice in 5 minutes, how many cats are needed to catch 100 mice in 100 minutes?",
+          "options": [
+            "5",
+            "100",
+            "20",
+            "50"
+          ],
+          "answer": 0,
+          "explanation": "Each cat catches one mouse in 5 minutes, so in 100 minutes one cat catches 20 mice. 5 cats catch 100 mice.",
+          "hint": "Find how many mice one cat catches in 100 minutes."
+        },
+        {
+          "code": "log-puz-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🗓️",
+          "text": "How many months of the year have at least 28 days?",
+          "options": [
+            "12",
+            "1",
+            "6",
+            "11"
+          ],
+          "answer": 0,
+          "explanation": "Every month has at least 28 days, so the answer is all 12.",
+          "hint": "Read the question carefully."
+        },
+        {
+          "code": "log-puz-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⚖️",
+          "text": "Which is heavier: 1 kilogram of feathers or 1 kilogram of iron?",
+          "options": [
+            "They weigh the same",
+            "Iron",
+            "Feathers",
+            "It depends on the weather"
+          ],
+          "answer": 0,
+          "explanation": "Both are 1 kilogram, so they weigh exactly the same. The feathers just take up more space.",
+          "hint": "Look at the weights."
+        },
+        {
+          "code": "log-puz-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👩‍👦",
+          "text": "Pointing to a man, Rita says, 'His mother is my mother's only daughter.' How is the man related to Rita?",
+          "options": [
+            "Her son",
+            "Her brother",
+            "Her father",
+            "Her uncle"
+          ],
+          "answer": 0,
+          "explanation": "Rita's mother's only daughter is Rita herself. So the man's mother is Rita, and he is her son.",
+          "hint": "Who is your mother's only daughter?"
+        },
+        {
+          "code": "log-puz-09",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👨‍👩‍👧",
+          "text": "A is B's sister. C is B's mother. D is C's father. How is A related to D?",
+          "options": [
+            "Granddaughter",
+            "Daughter",
+            "Niece",
+            "Mother"
+          ],
+          "answer": 0,
+          "explanation": "C is A's mother (A and B are siblings), and D is C's father. So D is A's grandfather, and A is his granddaughter.",
+          "hint": "Draw a small family tree."
+        },
+        {
+          "code": "log-puz-10",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🤝",
+          "text": "Five friends each shake hands once with every other friend. How many handshakes happen in total?",
+          "options": [
+            "10",
+            "20",
+            "25",
+            "15"
+          ],
+          "answer": 0,
+          "explanation": "4 + 3 + 2 + 1 = 10 handshakes. The first friend shakes 4 hands, the next adds 3 new ones, and so on.",
+          "hint": "Count the new handshakes for each friend."
+        }
+      ]
+    },
+    {
+      "slug": "odd-one-analogies",
+      "name": "Odd One Out and Analogies",
+      "questions": [
+        {
+          "code": "log-odd-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🥕",
+          "text": "Which one is the odd one out? Apple, Banana, Carrot, Mango",
+          "options": [
+            "Carrot",
+            "Apple",
+            "Banana",
+            "Mango"
+          ],
+          "answer": 0,
+          "explanation": "Apple, banana and mango are fruits. A carrot is a vegetable.",
+          "hint": "Three of them are fruits."
+        },
+        {
+          "code": "log-odd-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🚗",
+          "text": "Which one is the odd one out? Dog, Cat, Cow, Car",
+          "options": [
+            "Car",
+            "Dog",
+            "Cat",
+            "Cow"
+          ],
+          "answer": 0,
+          "explanation": "Dog, cat and cow are animals. A car is a machine.",
+          "hint": "Three of them are alive."
+        },
+        {
+          "code": "log-odd-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎨",
+          "text": "Which one is the odd one out? Red, Blue, Green, Chair",
+          "options": [
+            "Chair",
+            "Red",
+            "Blue",
+            "Green"
+          ],
+          "answer": 0,
+          "explanation": "Red, blue and green are colours. A chair is furniture.",
+          "hint": "Three of them are colours."
+        },
+        {
+          "code": "log-odd-04",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐟",
+          "text": "Bird is to fly as fish is to...",
+          "options": [
+            "Swim",
+            "Walk",
+            "Run",
+            "Climb"
+          ],
+          "answer": 0,
+          "explanation": "A bird flies, and a fish swims. Both words say how the animal moves.",
+          "hint": "Think about how a fish moves."
+        },
+        {
+          "code": "log-odd-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧤",
+          "text": "Hand is to glove as foot is to...",
+          "options": [
+            "Sock",
+            "Cap",
+            "Belt",
+            "Scarf"
+          ],
+          "answer": 0,
+          "explanation": "A glove covers a hand, and a sock covers a foot.",
+          "hint": "What covers your foot?"
+        },
+        {
+          "code": "log-odd-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔢",
+          "text": "Which number is the odd one out? 2, 4, 6, 9",
+          "options": [
+            "9",
+            "2",
+            "4",
+            "6"
+          ],
+          "answer": 0,
+          "explanation": "2, 4 and 6 are even numbers. 9 is odd.",
+          "hint": "Check which numbers divide by 2."
+        },
+        {
+          "code": "log-odd-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏫",
+          "text": "Doctor is to hospital as teacher is to...",
+          "options": [
+            "School",
+            "Market",
+            "Farm",
+            "Station"
+          ],
+          "answer": 0,
+          "explanation": "A doctor works in a hospital, and a teacher works in a school.",
+          "hint": "Where does a teacher work?"
+        },
+        {
+          "code": "log-odd-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧊",
+          "text": "Which one is the odd one out? Circle, Triangle, Square, Cube",
+          "options": [
+            "Cube",
+            "Circle",
+            "Triangle",
+            "Square"
+          ],
+          "answer": 0,
+          "explanation": "Circle, triangle and square are flat (2D) shapes. A cube is a solid (3D) shape.",
+          "hint": "Three are flat and one is solid."
+        },
+        {
+          "code": "log-odd-09",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌙",
+          "text": "Which one is the odd one out? Mercury, Venus, Moon, Mars",
+          "options": [
+            "Moon",
+            "Mercury",
+            "Venus",
+            "Mars"
+          ],
+          "answer": 0,
+          "explanation": "Mercury, Venus and Mars are planets. The Moon goes around the Earth, so it is not a planet.",
+          "hint": "One of them orbits a planet."
+        },
+        {
+          "code": "log-odd-10",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍴",
+          "text": "Pen is to write as fork is to...",
+          "options": [
+            "Eat",
+            "Cut",
+            "Draw",
+            "Cook"
+          ],
+          "answer": 0,
+          "explanation": "A pen is used to write, and a fork is used to eat.",
+          "hint": "What do you do with a fork?"
+        }
+      ]
+    }
+  ]
+}

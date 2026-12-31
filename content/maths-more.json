@@ -1,0 +1,120 @@
+{
+  "subject": { "slug": "maths", "name": "Mathematics", "emoji": "🔢", "blurb": "Numbers, calculations and puzzles" },
+  "topics": [
+    {
+      "slug": "arithmetic", "name": "Arithmetic",
+      "questions": [
+        { "code": "mat-ari-05", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "➖",
+          "text": "What is 90 - 35?", "options": ["45", "55", "65", "75"], "answer": 1,
+          "explanation": "90 - 35 = 55. Check: 55 + 35 = 90.", "hint": "Take away 30 first, then 5 more." },
+        { "code": "mat-ari-06", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "✖️",
+          "text": "What is 9 x 8?", "options": ["64", "72", "81", "56"], "answer": 1,
+          "explanation": "9 x 8 = 72. A trick: 10 x 8 = 80, then take away one 8 to get 72.", "hint": "10 x 8 is 80." },
+        { "code": "mat-ari-07", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "➕",
+          "text": "What is 356 + 278?", "options": ["524", "634", "624", "644"], "answer": 1,
+          "explanation": "356 + 278: 6 + 8 = 14, write 4 carry 1. 5 + 7 + 1 = 13, write 3 carry 1. 3 + 2 + 1 = 6. The answer is 634.", "hint": "Add the ones, then the tens, then the hundreds, carrying when needed." },
+        { "code": "mat-ari-08", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "➗",
+          "text": "What is 96 ÷ 8?", "options": ["10", "11", "12", "14"], "answer": 2,
+          "explanation": "8 x 12 = 96, so 96 ÷ 8 = 12.", "hint": "What times 8 makes 96?" },
+        { "code": "mat-ari-09", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🧮",
+          "text": "What is 15 x 12?", "options": ["150", "170", "180", "190"], "answer": 2,
+          "explanation": "15 x 12 = 15 x 10 + 15 x 2 = 150 + 30 = 180.", "hint": "Split 12 into 10 and 2." },
+        { "code": "mat-ari-10", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🔢",
+          "text": "What is 3 + 4 x 5?", "options": ["35", "23", "27", "60"], "answer": 1,
+          "explanation": "Multiply before you add. 4 x 5 = 20, and 3 + 20 = 23.", "hint": "Multiplication comes before addition." }
+      ]
+    },
+    {
+      "slug": "fractions-decimals", "name": "Fractions and Decimals",
+      "questions": [
+        { "code": "mat-fra-05", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🍫",
+          "text": "A chocolate bar has 4 equal pieces. You eat 1 piece. What fraction have you eaten?", "options": ["1/2", "1/4", "1/3", "4/1"], "answer": 1,
+          "explanation": "You ate 1 of 4 equal pieces, which is 1/4.", "hint": "The bottom number is how many equal pieces." },
+        { "code": "mat-fra-06", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "true_false", "emoji": "➗",
+          "text": "Half of 20 is 10.", "options": ["True", "False"], "answer": 0,
+          "explanation": "Half means divide by 2. 20 ÷ 2 = 10.", "hint": "Split 20 into 2 equal groups." },
+        { "code": "mat-fra-07", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🥧",
+          "text": "What is 1/4 + 2/4?", "options": ["3/8", "3/4", "2/4", "1/2"], "answer": 1,
+          "explanation": "When the bottom numbers are the same, add the tops: 1 + 2 = 3, so the answer is 3/4.", "hint": "Keep the bottom number the same." },
+        { "code": "mat-fra-08", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🔟",
+          "text": "Which decimal is the same as 1/2?", "options": ["0.2", "0.5", "1.2", "0.12"], "answer": 1,
+          "explanation": "Half of 1 is 0.5.", "hint": "Think about 50 paise being half a rupee." },
+        { "code": "mat-fra-09", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "📊",
+          "text": "What is 3/4 of 40?", "options": ["10", "20", "30", "35"], "answer": 2,
+          "explanation": "1/4 of 40 is 10. So 3/4 is 3 x 10 = 30.", "hint": "Find 1/4 first." },
+        { "code": "mat-fra-10", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "⚖️",
+          "text": "Which is the greatest: 0.6, 0.45, 0.58, 0.09?", "options": ["0.6", "0.45", "0.58", "0.09"], "answer": 0,
+          "explanation": "Write them with two decimals: 0.60, 0.45, 0.58, 0.09. The biggest is 0.60.", "hint": "Write each with two decimal places." }
+      ]
+    },
+    {
+      "slug": "geometry", "name": "Shapes and Geometry",
+      "questions": [
+        { "code": "mat-geo-05", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "⚪",
+          "text": "Which shape has no corners and no straight sides?", "options": ["Square", "Triangle", "Circle", "Rectangle"], "answer": 2,
+          "explanation": "A circle is round, with one curved edge.", "hint": "A wheel has this shape." },
+        { "code": "mat-geo-06", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🔷",
+          "text": "How many sides does a hexagon have?", "options": ["5", "6", "7", "8"], "answer": 1,
+          "explanation": "A hexagon has 6 sides. Honeycomb cells are hexagons.", "hint": "'Hex' means six." },
+        { "code": "mat-geo-07", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "📐",
+          "text": "How many degrees is a right angle?", "options": ["45", "90", "120", "180"], "answer": 1,
+          "explanation": "A right angle is 90 degrees, like the corner of a book.", "hint": "It is the corner of a square." },
+        { "code": "mat-geo-08", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🟩",
+          "text": "A square has sides of 6 cm. What is its perimeter?", "options": ["12 cm", "24 cm", "36 cm", "18 cm"], "answer": 1,
+          "explanation": "A square has 4 equal sides: 4 x 6 = 24 cm.", "hint": "Add all four sides." },
+        { "code": "mat-geo-09", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🔺",
+          "text": "The angles of a triangle always add up to...", "options": ["90 degrees", "180 degrees", "270 degrees", "360 degrees"], "answer": 1,
+          "explanation": "The three angles inside any triangle add up to 180 degrees.", "hint": "It is the angle of a straight line." },
+        { "code": "mat-geo-10", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "📏",
+          "text": "A rectangle has an area of 48 sq cm and a length of 8 cm. What is its width?", "options": ["5 cm", "6 cm", "7 cm", "8 cm"], "answer": 1,
+          "explanation": "Area = length x width, so width = 48 ÷ 8 = 6 cm.", "hint": "Divide the area by the length." }
+      ]
+    },
+    {
+      "slug": "money-time", "name": "Money and Time",
+      "questions": [
+        { "code": "mat-mon-05", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "📅",
+          "text": "How many days are there in a week?", "options": ["5", "6", "7", "8"], "answer": 2,
+          "explanation": "There are 7 days in a week.", "hint": "Monday to Sunday." },
+        { "code": "mat-mon-06", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🪙",
+          "text": "How many paise make one rupee?", "options": ["10", "50", "100", "1000"], "answer": 2,
+          "explanation": "1 rupee = 100 paise.", "hint": "Like 100 cents in a dollar." },
+        { "code": "mat-mon-07", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🍦",
+          "text": "An ice cream costs ₹25. How much do 4 ice creams cost?", "options": ["₹75", "₹90", "₹100", "₹125"], "answer": 2,
+          "explanation": "4 x 25 = 100, so they cost ₹100.", "hint": "Four 25s make a hundred." },
+        { "code": "mat-mon-08", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🕒",
+          "text": "A film starts at 4:15 pm and lasts 2 hours. When does it end?", "options": ["5:15 pm", "6:15 pm", "6:45 pm", "7:15 pm"], "answer": 1,
+          "explanation": "4:15 pm plus 2 hours is 6:15 pm.", "hint": "Just add 2 to the hour." },
+        { "code": "mat-mon-09", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🛍️",
+          "text": "A shirt costs ₹400. It is sold at 25% off. What is the sale price?", "options": ["₹100", "₹300", "₹350", "₹375"], "answer": 1,
+          "explanation": "25% of 400 is 100. 400 - 100 = ₹300.", "hint": "25% is one quarter." },
+        { "code": "mat-mon-10", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🚗",
+          "text": "A car travels at 60 km per hour for 2 hours 30 minutes. How far does it go?", "options": ["120 km", "130 km", "150 km", "180 km"], "answer": 2,
+          "explanation": "In 2 hours it goes 120 km. In 30 minutes (half an hour) it goes 30 km. In total, 150 km.", "hint": "Half an hour is half of 60 km." }
+      ]
+    },
+    {
+      "slug": "patterns-numbers", "name": "Patterns and Number Sense",
+      "questions": [
+        { "code": "mat-pat-05", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🔢",
+          "text": "Which of these is an even number?", "options": ["17", "23", "28", "35"], "answer": 2,
+          "explanation": "Even numbers can be divided by 2 with nothing left over, and end in 0, 2, 4, 6 or 8.", "hint": "Check the last digit." },
+        { "code": "mat-pat-06", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🔟",
+          "text": "What comes next? 5, 10, 15, 20, ...", "options": ["22", "25", "30", "35"], "answer": 1,
+          "explanation": "The numbers go up by 5 each time, so the next is 25.", "hint": "Count in 5s." },
+        { "code": "mat-pat-07", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🧩",
+          "text": "Which number is a factor of 24?", "options": ["5", "7", "8", "9"], "answer": 2,
+          "explanation": "8 x 3 = 24, so 8 is a factor of 24. 5, 7 and 9 do not divide 24 exactly.", "hint": "It divides 24 with nothing left over." },
+        { "code": "mat-pat-08", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "💯",
+          "text": "Round 463 to the nearest ten.", "options": ["460", "470", "400", "500"], "answer": 0,
+          "explanation": "The ones digit is 3, which is less than 5, so we round down to 460.", "hint": "Look at the ones digit." },
+        { "code": "mat-pat-09", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🔮",
+          "text": "What comes next? 2, 6, 18, 54, ...", "options": ["108", "162", "216", "72"], "answer": 1,
+          "explanation": "Each number is multiplied by 3. 54 x 3 = 162.", "hint": "Try multiplying, not adding." },
+        { "code": "mat-pat-10", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🎯",
+          "text": "Which of these is a prime number?", "options": ["15", "21", "29", "27"], "answer": 2,
+          "explanation": "A prime number has exactly two factors, 1 and itself. 29 is prime. 15, 21 and 27 can be divided by 3.", "hint": "Try dividing each by 3 first." }
+      ]
+    }
+  ]
+}

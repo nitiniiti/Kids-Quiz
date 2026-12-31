@@ -1,0 +1,576 @@
+{
+  "subject": {
+    "slug": "geography",
+    "name": "Geography",
+    "emoji": "🌍",
+    "blurb": "Countries, maps and the world"
+  },
+  "topics": [
+    {
+      "slug": "earth-continents",
+      "name": "Earth and Continents",
+      "questions": [
+        {
+          "code": "geo-ear-05",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "true_false",
+          "emoji": "🌎",
+          "text": "Most of the Earth's surface is covered by water.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explanation": "About 71 percent of the Earth's surface is water, mostly in the oceans.",
+          "hint": "Earth is called the Blue Planet."
+        },
+        {
+          "code": "geo-ear-06",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐧",
+          "text": "Which continent is the coldest and covered in ice?",
+          "options": [
+            "Africa",
+            "Antarctica",
+            "Australia",
+            "Asia"
+          ],
+          "answer": 1,
+          "explanation": "Antarctica is at the South Pole. It is the coldest, windiest continent and is covered by thick ice.",
+          "hint": "Penguins live here."
+        },
+        {
+          "code": "geo-ear-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌐",
+          "text": "In which continent is Brazil?",
+          "options": [
+            "Africa",
+            "South America",
+            "Europe",
+            "Asia"
+          ],
+          "answer": 1,
+          "explanation": "Brazil is the largest country in South America.",
+          "hint": "The Amazon rainforest is mainly here."
+        },
+        {
+          "code": "geo-ear-08",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧊",
+          "text": "Which ocean lies to the south of India?",
+          "options": [
+            "Atlantic Ocean",
+            "Pacific Ocean",
+            "Indian Ocean",
+            "Arctic Ocean"
+          ],
+          "answer": 2,
+          "explanation": "The Indian Ocean is south of India and is named after it.",
+          "hint": "It shares its name with the country."
+        },
+        {
+          "code": "geo-ear-09",
+          "difficulty": "hard",
+          "ageMin": 10,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🕐",
+          "text": "Why do we have different seasons on Earth?",
+          "options": [
+            "Because the Earth is tilted as it orbits the Sun",
+            "Because the Sun gets bigger and smaller",
+            "Because the Moon moves",
+            "Because clouds change colour"
+          ],
+          "answer": 0,
+          "explanation": "The Earth's axis is tilted. As the Earth goes around the Sun, different places get more or less direct sunlight at different times of year.",
+          "hint": "It involves the Earth's tilt."
+        },
+        {
+          "code": "geo-ear-10",
+          "difficulty": "hard",
+          "ageMin": 10,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌊",
+          "text": "Which is the smallest ocean in the world?",
+          "options": [
+            "Indian Ocean",
+            "Southern Ocean",
+            "Arctic Ocean",
+            "Atlantic Ocean"
+          ],
+          "answer": 2,
+          "explanation": "The Arctic Ocean around the North Pole is the smallest and shallowest of the oceans.",
+          "hint": "It is around the North Pole."
+        }
+      ]
+    },
+    {
+      "slug": "india",
+      "name": "India",
+      "questions": [
+        {
+          "code": "geo-ind-05",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🕌",
+          "text": "In which city is the Taj Mahal?",
+          "options": [
+            "Jaipur",
+            "Agra",
+            "Delhi",
+            "Lucknow"
+          ],
+          "answer": 1,
+          "explanation": "The Taj Mahal is in Agra, Uttar Pradesh. Emperor Shah Jahan built it in memory of his wife Mumtaz Mahal.",
+          "hint": "It stands on the banks of the Yamuna river."
+        },
+        {
+          "code": "geo-ind-06",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌊",
+          "text": "Which sea lies to the west of India?",
+          "options": [
+            "Arabian Sea",
+            "Bay of Bengal",
+            "Red Sea",
+            "Black Sea"
+          ],
+          "answer": 0,
+          "explanation": "The Arabian Sea is on India's west coast. The Bay of Bengal is on the east.",
+          "hint": "Mumbai is on its coast."
+        },
+        {
+          "code": "geo-ind-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏙️",
+          "text": "What is the capital of Maharashtra?",
+          "options": [
+            "Pune",
+            "Nagpur",
+            "Mumbai",
+            "Nashik"
+          ],
+          "answer": 2,
+          "explanation": "Mumbai is the capital of Maharashtra. It is also the biggest city on India's west coast.",
+          "hint": "It is known as the 'City of Dreams'."
+        },
+        {
+          "code": "geo-ind-08",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏜️",
+          "text": "Which Indian state is famous for the Thar Desert?",
+          "options": [
+            "Kerala",
+            "Rajasthan",
+            "Assam",
+            "Goa"
+          ],
+          "answer": 1,
+          "explanation": "The Thar Desert lies mostly in Rajasthan. Jaisalmer is a famous city there.",
+          "hint": "The state is known for forts and camels."
+        },
+        {
+          "code": "geo-ind-09",
+          "difficulty": "hard",
+          "ageMin": 10,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏔️",
+          "text": "Which is the highest mountain peak in India?",
+          "options": [
+            "Kanchenjunga",
+            "Nanda Devi",
+            "Mount Everest",
+            "Annapurna"
+          ],
+          "answer": 0,
+          "explanation": "Kanchenjunga, on the Sikkim-Nepal border, is the highest peak in India. Everest is in Nepal and Tibet.",
+          "hint": "It is in Sikkim. Its name means 'five treasures of the snow'."
+        },
+        {
+          "code": "geo-ind-10",
+          "difficulty": "hard",
+          "ageMin": 10,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏝️",
+          "text": "Which is the southernmost tip of mainland India?",
+          "options": [
+            "Kanyakumari",
+            "Rameswaram",
+            "Chennai",
+            "Kochi"
+          ],
+          "answer": 0,
+          "explanation": "Kanyakumari in Tamil Nadu is where the Arabian Sea, the Bay of Bengal and the Indian Ocean meet.",
+          "hint": "Three seas meet here."
+        }
+      ]
+    },
+    {
+      "slug": "countries-capitals",
+      "name": "Countries and Capitals",
+      "questions": [
+        {
+          "code": "geo-cou-05",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎡",
+          "text": "What is the capital of the United Kingdom?",
+          "options": [
+            "Manchester",
+            "London",
+            "Dublin",
+            "Edinburgh"
+          ],
+          "answer": 1,
+          "explanation": "London is the capital of the United Kingdom. Big Ben and the Tower Bridge are there.",
+          "hint": "Big Ben is in this city."
+        },
+        {
+          "code": "geo-cou-06",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐼",
+          "text": "Giant pandas come from which country?",
+          "options": [
+            "India",
+            "China",
+            "Brazil",
+            "Egypt"
+          ],
+          "answer": 1,
+          "explanation": "Giant pandas live in the mountains of central China and eat mostly bamboo.",
+          "hint": "Its capital is Beijing."
+        },
+        {
+          "code": "geo-cou-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔺",
+          "text": "Which country are the Pyramids of Giza in?",
+          "options": [
+            "Mexico",
+            "Egypt",
+            "Peru",
+            "Iraq"
+          ],
+          "answer": 1,
+          "explanation": "The Great Pyramid of Giza is in Egypt, near Cairo. It is about 4,500 years old.",
+          "hint": "The Nile river flows here."
+        },
+        {
+          "code": "geo-cou-08",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍁",
+          "text": "What is the capital of Canada?",
+          "options": [
+            "Toronto",
+            "Vancouver",
+            "Ottawa",
+            "Montreal"
+          ],
+          "answer": 2,
+          "explanation": "Ottawa is the capital. Toronto is bigger, but it is not the capital.",
+          "hint": "It is not the biggest city."
+        },
+        {
+          "code": "geo-cou-09",
+          "difficulty": "hard",
+          "ageMin": 10,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌍",
+          "text": "Which is the largest country in the world by area?",
+          "options": [
+            "China",
+            "Canada",
+            "Russia",
+            "United States"
+          ],
+          "answer": 2,
+          "explanation": "Russia is the largest country by area. It stretches across Europe and Asia.",
+          "hint": "It covers 11 time zones."
+        },
+        {
+          "code": "geo-cou-10",
+          "difficulty": "hard",
+          "ageMin": 10,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏛️",
+          "text": "What is the capital of Brazil?",
+          "options": [
+            "Rio de Janeiro",
+            "São Paulo",
+            "Brasília",
+            "Salvador"
+          ],
+          "answer": 2,
+          "explanation": "Brasília became the capital in 1960. Many people think it is Rio de Janeiro, which was the capital earlier.",
+          "hint": "It is a planned city, not Rio."
+        }
+      ]
+    },
+    {
+      "slug": "physical-geography",
+      "name": "Mountains, Rivers and Deserts",
+      "questions": [
+        {
+          "code": "geo-phy-05",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌋",
+          "text": "What comes out of a volcano when it erupts?",
+          "options": [
+            "Lava and ash",
+            "Snow",
+            "Clean water",
+            "Sand only"
+          ],
+          "answer": 0,
+          "explanation": "A volcano can throw out hot melted rock called lava, plus ash and gases.",
+          "hint": "It is very hot."
+        },
+        {
+          "code": "geo-phy-06",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "true_false",
+          "emoji": "🏞️",
+          "text": "A river flows from higher ground towards lower ground.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explanation": "Rivers start in hills or mountains and flow downhill towards a sea or ocean.",
+          "hint": "Water always runs downhill."
+        },
+        {
+          "code": "geo-phy-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌲",
+          "text": "The Amazon rainforest is mainly in which continent?",
+          "options": [
+            "Africa",
+            "Asia",
+            "South America",
+            "Europe"
+          ],
+          "answer": 2,
+          "explanation": "The Amazon rainforest covers a large part of Brazil and other countries in South America.",
+          "hint": "Brazil is the largest country there."
+        },
+        {
+          "code": "geo-phy-08",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏜️",
+          "text": "Which of these is a desert in India?",
+          "options": [
+            "Gobi",
+            "Thar",
+            "Sahara",
+            "Kalahari"
+          ],
+          "answer": 1,
+          "explanation": "The Thar Desert is in Rajasthan. The Sahara, Gobi and Kalahari are in other countries.",
+          "hint": "It is in Rajasthan."
+        },
+        {
+          "code": "geo-phy-09",
+          "difficulty": "hard",
+          "ageMin": 10,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💦",
+          "text": "Where does the river Ganga begin?",
+          "options": [
+            "Gangotri Glacier",
+            "Western Ghats",
+            "Thar Desert",
+            "Deccan Plateau"
+          ],
+          "answer": 0,
+          "explanation": "The Ganga begins at the Gangotri Glacier in the Himalayas, where it is known as the Bhagirathi.",
+          "hint": "It starts in the Himalayas."
+        },
+        {
+          "code": "geo-phy-10",
+          "difficulty": "hard",
+          "ageMin": 10,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌐",
+          "text": "Which is the largest hot desert in the world?",
+          "options": [
+            "Gobi",
+            "Arabian",
+            "Sahara",
+            "Thar"
+          ],
+          "answer": 2,
+          "explanation": "The Sahara in northern Africa covers about 9 million square kilometres. Antarctica is the largest desert overall, because a desert is defined by little rain.",
+          "hint": "It is in Africa."
+        }
+      ]
+    },
+    {
+      "slug": "maps-weather",
+      "name": "Maps and Weather",
+      "questions": [
+        {
+          "code": "geo-map-05",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "☀️",
+          "text": "In which direction does the Sun rise?",
+          "options": [
+            "West",
+            "East",
+            "North",
+            "South"
+          ],
+          "answer": 1,
+          "explanation": "The Sun rises in the east and sets in the west.",
+          "hint": "It sets in the opposite direction, west."
+        },
+        {
+          "code": "geo-map-06",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌡️",
+          "text": "Which instrument measures temperature?",
+          "options": [
+            "Compass",
+            "Thermometer",
+            "Ruler",
+            "Clock"
+          ],
+          "answer": 1,
+          "explanation": "A thermometer tells us how hot or cold something is.",
+          "hint": "The name starts with 'thermo', meaning heat."
+        },
+        {
+          "code": "geo-map-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧭",
+          "text": "What does the needle of a compass always point towards?",
+          "options": [
+            "The Sun",
+            "Magnetic north",
+            "East",
+            "The nearest city"
+          ],
+          "answer": 1,
+          "explanation": "A compass needle is a small magnet and lines up with the Earth's magnetic field, so it points north.",
+          "hint": "It is magnetic."
+        },
+        {
+          "code": "geo-map-08",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "❄️",
+          "text": "Which season comes after summer?",
+          "options": [
+            "Spring",
+            "Autumn",
+            "Winter",
+            "Summer again"
+          ],
+          "answer": 1,
+          "explanation": "The order is spring, summer, autumn and winter. In India we also talk about the monsoon season.",
+          "hint": "Leaves fall in this season."
+        },
+        {
+          "code": "geo-map-09",
+          "difficulty": "hard",
+          "ageMin": 10,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📏",
+          "text": "A map has the scale 1 cm = 10 km. Two towns are 4 cm apart on the map. How far apart are they in real life?",
+          "options": [
+            "4 km",
+            "14 km",
+            "40 km",
+            "400 km"
+          ],
+          "answer": 2,
+          "explanation": "Each centimetre stands for 10 km, so 4 cm is 4 x 10 = 40 km.",
+          "hint": "Multiply 4 by 10."
+        },
+        {
+          "code": "geo-map-10",
+          "difficulty": "hard",
+          "ageMin": 10,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌀",
+          "text": "Which instrument measures rainfall?",
+          "options": [
+            "Barometer",
+            "Rain gauge",
+            "Anemometer",
+            "Hygrometer"
+          ],
+          "answer": 1,
+          "explanation": "A rain gauge collects rain so we can measure how much has fallen. A barometer measures air pressure, and an anemometer measures wind speed.",
+          "hint": "Its name includes the word 'rain'."
+        }
+      ]
+    }
+  ]
+}

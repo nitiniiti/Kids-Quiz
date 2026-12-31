@@ -1,0 +1,120 @@
+{
+  "subject": { "slug": "computer", "name": "Computer", "emoji": "💻", "blurb": "Computers, coding and technology" },
+  "topics": [
+    {
+      "slug": "computer-basics", "name": "Computer Basics",
+      "questions": [
+        { "code": "com-bas-05", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🖨️",
+          "text": "Which device prints a document on paper?", "options": ["Scanner", "Printer", "Mouse", "Webcam"], "answer": 1,
+          "explanation": "A printer is an output device that puts text and pictures on paper.", "hint": "Its name says what it does." },
+        { "code": "com-bas-06", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "true_false", "emoji": "🔌",
+          "text": "A computer needs both hardware and software to work.", "options": ["True", "False"], "answer": 0,
+          "explanation": "Hardware is the parts you can touch. Software is the programs that tell the hardware what to do. You need both.", "hint": "Hardware is the body, software is the instructions." },
+        { "code": "com-bas-07", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🖱️",
+          "text": "What does a mouse do?", "options": ["Prints pages", "Moves the pointer on the screen", "Stores files", "Plays music only"], "answer": 1,
+          "explanation": "A mouse is an input device that moves the pointer and lets you click on things.", "hint": "You click it." },
+        { "code": "com-bas-08", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "💽",
+          "text": "Which of these is used to store files permanently?", "options": ["Monitor", "Hard disk or SSD", "Speaker", "Keyboard"], "answer": 1,
+          "explanation": "A hard disk or SSD keeps your files even when the computer is switched off.", "hint": "It is where your saved files live." },
+        { "code": "com-bas-09", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "📏",
+          "text": "Which is the biggest unit of storage?", "options": ["Kilobyte (KB)", "Megabyte (MB)", "Gigabyte (GB)", "Byte"], "answer": 2,
+          "explanation": "The order from small to big is byte, KB, MB, GB, TB. A gigabyte is about a thousand megabytes.", "hint": "Phone storage is described in this unit." },
+        { "code": "com-bas-10", "hideBackdrop": true, "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🧩",
+          "text": "Which part of the computer connects all the other parts together inside the case?", "options": ["Motherboard", "Mouse pad", "Monitor", "Speaker"], "answer": 0,
+          "explanation": "The motherboard is the main circuit board. The CPU, RAM and other parts plug into it.", "hint": "It sounds like a parent of all the boards." }
+      ]
+    },
+    {
+      "slug": "internet-safety", "name": "Internet and Safety",
+      "questions": [
+        { "code": "com-int-05", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🔍",
+          "text": "Which of these is a search engine?", "options": ["Google", "Paint", "Calculator", "Notepad"], "answer": 0,
+          "explanation": "A search engine helps you find websites. Google and Bing are examples.", "hint": "You type a question into it." },
+        { "code": "com-int-06", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "true_false", "emoji": "🧑‍🤝‍🧑",
+          "text": "You should tell a trusted adult if someone online makes you feel uncomfortable.", "options": ["True", "False"], "answer": 0,
+          "explanation": "If anything online upsets or worries you, tell a parent, teacher or another trusted adult straight away.", "hint": "You are never in trouble for asking for help." },
+        { "code": "com-int-07", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "📧",
+          "text": "Which of these should you NOT share online with strangers?", "options": ["Your favourite colour", "Your home address", "Your favourite cartoon", "A joke"], "answer": 1,
+          "explanation": "Personal details such as your address, phone number and school are private. Don't share them with people you don't know.", "hint": "It tells someone where to find you." },
+        { "code": "com-int-08", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🦠",
+          "text": "What can a computer virus do?", "options": ["Make the computer smarter", "Damage files or slow the computer", "Charge the battery", "Clean the screen"], "answer": 1,
+          "explanation": "A virus is a harmful program that can damage files or steal information. Antivirus software helps protect you.", "hint": "It is harmful." },
+        { "code": "com-int-09", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🔐",
+          "text": "Which web address starts in a way that shows a more secure connection?", "options": ["http://", "https://", "ftp://", "www only"], "answer": 1,
+          "explanation": "The 's' in https stands for secure. The connection to the website is encrypted, which makes it harder for others to spy.", "hint": "Look for the extra letter." },
+        { "code": "com-int-10", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🪪",
+          "text": "Why is it a good idea to use a different password for each account?", "options": ["So you can forget them", "If one is stolen, your other accounts stay safe", "Because passwords expire daily", "It makes the internet faster"], "answer": 1,
+          "explanation": "If you reuse a password and one site is hacked, criminals can try it on your other accounts.", "hint": "Think about using one key for every lock." }
+      ]
+    },
+    {
+      "slug": "coding-logic", "name": "Coding and Logic",
+      "questions": [
+        { "code": "com-cod-05", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🐱",
+          "text": "Which of these is a block-based coding tool made for kids?", "options": ["Scratch", "Excel", "Photoshop", "Chrome"], "answer": 0,
+          "explanation": "Scratch lets you build programs by snapping colourful blocks together. It was made at MIT.", "hint": "Its mascot is a cat." },
+        { "code": "com-cod-06", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "true_false", "emoji": "📝",
+          "text": "A computer follows instructions in the exact order you give them.", "options": ["True", "False"], "answer": 0,
+          "explanation": "A computer runs instructions one after another, exactly as written. That is why the order of steps matters.", "hint": "Think of following a recipe." },
+        { "code": "com-cod-07", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "📦",
+          "text": "In coding, what is a variable?", "options": ["A named box that stores a value", "A kind of loop", "A broken program", "A type of keyboard"], "answer": 0,
+          "explanation": "A variable has a name and holds a value, such as score = 10. The value can change while the program runs.", "hint": "Think of a labelled box." },
+        { "code": "com-cod-08", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🔁",
+          "text": "A program says: repeat 3 times { print 'Hi' }. How many times is 'Hi' printed?", "options": ["1", "2", "3", "4"], "answer": 2,
+          "explanation": "The loop repeats the instruction 3 times, so 'Hi' is printed three times.", "hint": "Count the repeats." },
+        { "code": "com-cod-09", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🧮",
+          "text": "x = 5. Then the program does x = x + 2. What is x now?", "options": ["5", "2", "7", "52"], "answer": 2,
+          "explanation": "The program takes the old value of x (5), adds 2 and stores the result 7 back in x.", "hint": "Add 2 to the current value." },
+        { "code": "com-cod-10", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🐍",
+          "text": "In Python, what does print(2 + 3) show?", "options": ["2 + 3", "23", "5", "Error"], "answer": 2,
+          "explanation": "Python works out 2 + 3 first, which is 5, and then prints the result.", "hint": "Python does the sum before printing." }
+      ]
+    },
+    {
+      "slug": "software-os", "name": "Software and Files",
+      "questions": [
+        { "code": "com-sof-05", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🎨",
+          "text": "Which program would you use to draw a picture on a computer?", "options": ["Paint", "Calculator", "Clock", "Antivirus"], "answer": 0,
+          "explanation": "Paint is a simple drawing program. There are many other drawing apps too.", "hint": "Artists use paint brushes." },
+        { "code": "com-sof-06", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🗑️",
+          "text": "Where do deleted files usually go first on a computer?", "options": ["Recycle Bin", "Printer", "Monitor", "Speakers"], "answer": 0,
+          "explanation": "On Windows, deleted files go to the Recycle Bin first. You can restore them until you empty it.", "hint": "It is a little bin icon on the desktop." },
+        { "code": "com-sof-07", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "📋",
+          "text": "What does Ctrl + V do on most computers?", "options": ["Paste", "Save", "Print", "Close"], "answer": 0,
+          "explanation": "Ctrl + V pastes what you copied or cut. Ctrl + C copies and Ctrl + X cuts.", "hint": "It goes with Ctrl + C." },
+        { "code": "com-sof-08", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "📊",
+          "text": "Which program is mainly used to make tables and calculate with numbers?", "options": ["Microsoft Excel", "Paint", "Media Player", "Notepad"], "answer": 0,
+          "explanation": "A spreadsheet program like Excel or Google Sheets arranges data in rows and columns and does calculations.", "hint": "Spreadsheets have rows and columns." },
+        { "code": "com-sof-09", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "💾",
+          "text": "What does 'saving' a file do?", "options": ["Stores it so it is not lost when you close the program", "Deletes it", "Prints it", "Makes it bigger"], "answer": 0,
+          "explanation": "Saving writes your work to storage. Unsaved work in RAM disappears if the program closes or the power goes off.", "hint": "Do it often while working on a project." },
+        { "code": "com-sof-10", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🧱",
+          "text": "Which of these is an operating system for mobile phones?", "options": ["Android", "Excel", "Scratch", "Chrome"], "answer": 0,
+          "explanation": "Android and iOS are operating systems for phones and tablets.", "hint": "Its logo is a green robot." }
+      ]
+    },
+    {
+      "slug": "ai-tech", "name": "AI and Technology",
+      "questions": [
+        { "code": "com-ai-05", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🎙️",
+          "text": "Which of these is an example of a voice assistant?", "options": ["Alexa", "Paintbrush", "Calculator", "Spreadsheet"], "answer": 0,
+          "explanation": "Voice assistants such as Alexa, Siri and Google Assistant listen to your voice and answer questions.", "hint": "You can talk to it." },
+        { "code": "com-ai-06", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "true_false", "emoji": "🤖",
+          "text": "A robot can be programmed to do tasks.", "options": ["True", "False"], "answer": 0,
+          "explanation": "Robots follow programs written by people. Some use sensors and AI to react to what is around them.", "hint": "People write the instructions." },
+        { "code": "com-ai-07", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "📶",
+          "text": "What does Wi-Fi let your devices do?", "options": ["Connect to the internet without a cable", "Charge faster", "Print in colour", "Cool the room"], "answer": 0,
+          "explanation": "Wi-Fi sends data through the air so phones and laptops can connect to the internet wirelessly.", "hint": "No wires needed." },
+        { "code": "com-ai-08", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "📸",
+          "text": "A phone app can tell a cat from a dog in a photo. What technology helps it do that?", "options": ["Artificial Intelligence", "Printing", "A thermostat", "A calculator"], "answer": 0,
+          "explanation": "AI learns to recognise patterns by studying thousands of labelled pictures.", "hint": "It learned from many examples." },
+        { "code": "com-ai-09", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🧠",
+          "text": "How does an AI system usually learn to recognise things?", "options": ["By studying lots of examples (data)", "By magic", "By sleeping", "By reading a single book once"], "answer": 0,
+          "explanation": "Machine learning finds patterns in large amounts of data. The more good examples it sees, the better it usually gets.", "hint": "It needs lots of examples." },
+        { "code": "com-ai-10", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "☁️",
+          "text": "What does 'the cloud' mean in computing?", "options": ["Storing data on internet servers instead of only on your device", "A weather forecast app", "A type of keyboard", "A screen cover"], "answer": 0,
+          "explanation": "The cloud means computers owned by companies, in data centres, that store your files and run programs over the internet.", "hint": "It isn't in the sky. It's computers somewhere else." }
+      ]
+    }
+  ]
+}

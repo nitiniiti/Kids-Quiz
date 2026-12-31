@@ -1,0 +1,722 @@
+{
+  "science/human-body": {
+    "path": "/images/topics/science-human-body.jpg",
+    "alt": "A model of the human body",
+    "title": "Human heart model.jpg",
+    "author": "Alaa Najjar",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Human_heart_model.jpg"
+  },
+  "science/plants-animals": {
+    "path": "/images/topics/science-plants-animals.jpg",
+    "alt": "A Bengal tiger",
+    "title": "Bengal tiger (Panthera tigris tigris) female 3.jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bengal_tiger_(Panthera_tigris_tigris)_female_3.jpg"
+  },
+  "science/physics": {
+    "path": "/images/topics/science-physics.jpg",
+    "alt": "A Newton's cradle swinging",
+    "title": "Newtons Cradle.jpg",
+    "author": "The Dean of Physics",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Newtons_Cradle.jpg"
+  },
+  "science/everyday-science": {
+    "path": "/images/topics/science-everyday-science.jpg",
+    "alt": "A rainbow in the sky",
+    "title": "Grand Canyon Hopi Point with rainbow 2013.jpg",
+    "author": "Tuxyso",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grand_Canyon_Hopi_Point_with_rainbow_2013.jpg"
+  },
+  "geography/earth-continents": {
+    "path": "/images/topics/geography-earth-continents.jpg",
+    "alt": "The Earth seen from space",
+    "title": "The Blue Marble, AS17-148-22727.jpg",
+    "author": "Harrison Schmitt / Apollo 17",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Blue_Marble,_AS17-148-22727.jpg"
+  },
+  "geography/india": {
+    "path": "/images/topics/geography-india.jpg",
+    "alt": "India Gate in New Delhi",
+    "title": "India Gate, New Delhi.jpg",
+    "author": "Yann",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:India_Gate,_New_Delhi.jpg"
+  },
+  "geography/countries-capitals": {
+    "path": "/images/topics/geography-countries-capitals.jpg",
+    "alt": "The Eiffel Tower in Paris",
+    "title": "Paris - The Eiffel Tower in spring - 2307.jpg",
+    "author": "Jorge Royan",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paris_-_The_Eiffel_Tower_in_spring_-_2307.jpg"
+  },
+  "geography/physical-geography": {
+    "path": "/images/topics/geography-physical-geography.jpg",
+    "alt": "Snowy mountains in the Himalayas",
+    "title": "Himalayas, Ama Dablam, Nepal.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Himalayas,_Ama_Dablam,_Nepal.jpg"
+  },
+  "geography/maps-weather": {
+    "path": "/images/topics/geography-maps-weather.jpg",
+    "alt": "A compass on a map",
+    "title": "Compass on map.jpg",
+    "author": "Wodgester",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Compass_on_map.jpg"
+  },
+  "computer/internet-safety": {
+    "path": "/images/topics/computer-internet-safety.jpg",
+    "alt": "A padlock on a laptop",
+    "title": "Padlock with chain.jpg",
+    "author": "Lacz02",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Padlock_with_chain.jpg"
+  },
+  "computer/coding-logic": {
+    "path": "/images/topics/computer-coding-logic.jpg",
+    "alt": "Computer code on a screen",
+    "title": "Programming code.jpg",
+    "author": "Martin Vorel",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Programming_code.jpg"
+  },
+  "computer/software-os": {
+    "path": "/images/topics/computer-software-os.jpg",
+    "alt": "A laptop on a desk",
+    "title": "Laptop computer.jpeg",
+    "author": "KK IN HK",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laptop_computer.jpeg"
+  },
+  "maths/fractions-decimals": {
+    "path": "/images/topics/maths-fractions-decimals.jpg",
+    "alt": "A pizza cut into slices",
+    "title": "Pizza-3007395.jpg",
+    "author": "igorovsyannykov",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pizza-3007395.jpg"
+  },
+  "maths/geometry": {
+    "path": "/images/topics/maths-geometry.jpg",
+    "alt": "Wooden blocks in different shapes",
+    "title": "Magnetic tangram.jpg",
+    "author": "Fumikas Sagisavas",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magnetic_tangram.jpg"
+  },
+  "maths/money-time": {
+    "path": "/images/topics/maths-money-time.jpg",
+    "alt": "Indian rupee coins and notes",
+    "title": "₹2000 Indian Rupee Banknote.jpg",
+    "author": "Ravi Dwivedi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%E2%82%B92000_Indian_Rupee_Banknote.jpg"
+  },
+  "maths/patterns-numbers": {
+    "path": "/images/topics/maths-patterns-numbers.jpg",
+    "alt": "A spiral shell pattern",
+    "title": "Romanesco broccoli (Brassica oleracea).jpg",
+    "author": "Ivar Leidus",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Romanesco_broccoli_(Brassica_oleracea).jpg"
+  },
+  "movies/disney-pixar": {
+    "path": "/images/topics/movies-disney-pixar.jpg",
+    "alt": "A fairy-tale castle",
+    "title": "Disneyland Sleeping Beauty Castle (13895388502).jpg",
+    "author": "Melissa Hillier",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Disneyland_Sleeping_Beauty_Castle_(13895388502).jpg"
+  },
+  "movies/bollywood-favourites": {
+    "path": "/images/topics/movies-bollywood-favourites.jpg",
+    "alt": "Film City in Mumbai",
+    "title": "Bollywood-Dance.jpg",
+    "author": "Mainakchatterjee.tech",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bollywood-Dance.jpg"
+  },
+  "movies/hollywood-family": {
+    "path": "/images/topics/movies-hollywood-family.jpg",
+    "alt": "The Hollywood sign",
+    "title": "Hollywood Sign.jpg",
+    "author": "Thomas Wolf , www.foto-tw.de",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hollywood_Sign.jpg"
+  },
+  "movies/characters-songs": {
+    "path": "/images/topics/movies-characters-songs.jpg",
+    "alt": "A singer on a stage",
+    "title": "Stage before the concert 01.jpg",
+    "author": "Kritzolina",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Stage_before_the_concert_01.jpg"
+  },
+  "superheroes/marvel-heroes": {
+    "path": "/images/topics/superheroes-marvel-heroes.jpg",
+    "alt": "A person dressed as a superhero",
+    "title": "Dr. Strange (30175130414).jpg",
+    "author": "Theme Park Tourist",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dr._Strange_(30175130414).jpg"
+  },
+  "superheroes/dc-heroes": {
+    "path": "/images/topics/superheroes-dc-heroes.jpg",
+    "alt": "People dressed as superheroes",
+    "title": "Infinity Con, superhero cosplay.JPG",
+    "author": "Michael Rivera",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Infinity_Con,_superhero_cosplay.JPG"
+  },
+  "superheroes/powers-gadgets": {
+    "path": "/images/topics/superheroes-powers-gadgets.jpg",
+    "alt": "Lightning in the night sky",
+    "title": "Lightning Pritzerbe 01 (MK).jpg",
+    "author": "Mathias Krumbholz",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lightning_Pritzerbe_01_(MK).jpg"
+  },
+  "superheroes/indian-heroes": {
+    "path": "/images/topics/superheroes-indian-heroes.jpg",
+    "alt": "The Statue of Unity in India",
+    "title": "Full Length shot of The Statue of Unity.jpg",
+    "author": "Veera.sj",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Full_Length_shot_of_The_Statue_of_Unity.jpg"
+  },
+  "superheroes/villains-sidekicks": {
+    "path": "/images/topics/superheroes-villains-sidekicks.jpg",
+    "alt": "A decorated mask",
+    "title": "Carnival mask.jpg",
+    "author": "Heterotrofo",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carnival_mask.jpg"
+  },
+  "sports/cricket": {
+    "path": "/images/topics/sports-cricket.jpg",
+    "alt": "A cricket match",
+    "title": "Eden Gardens Kolkata.jpg",
+    "author": "Partha Bhaumik",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eden_Gardens_Kolkata.jpg"
+  },
+  "sports/football": {
+    "path": "/images/topics/sports-football.jpg",
+    "alt": "Cristiano Ronaldo playing football for Portugal",
+    "title": "Argentine - Portugal - Cristiano Ronaldo.jpg",
+    "author": "Ludovic Péron",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Argentine_-_Portugal_-_Cristiano_Ronaldo.jpg"
+  },
+  "sports/olympics": {
+    "path": "/images/topics/sports-olympics.jpg",
+    "alt": "The Olympic rings",
+    "title": "Olympic rings on the Eiffel Tower 2024 (21).jpg",
+    "author": "Ibex73",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Olympic_rings_on_the_Eiffel_Tower_2024_(21).jpg"
+  },
+  "sports/indian-sports-stars": {
+    "path": "/images/topics/sports-indian-sports-stars.jpg",
+    "alt": "Neeraj Chopra throwing a javelin",
+    "title": "Indian Athlete Arokia Rajiv In Action'.jpg",
+    "author": "Athletics Federation of India",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Indian_Athlete_Arokia_Rajiv_In_Action%27.jpg"
+  },
+  "sports/games-and-rules": {
+    "path": "/images/topics/sports-games-and-rules.jpg",
+    "alt": "A basketball game",
+    "title": "Basketball hitting a basketball goal.jpg",
+    "author": "noahsilliman",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Basketball_hitting_a_basketball_goal.jpg"
+  },
+  "geo-ind-05": {
+    "path": "/images/questions/geo-ind-05.jpg",
+    "alt": "A white marble monument with a big dome",
+    "title": "Taj Mahal, Agra, India edit2.jpg",
+    "author": "Yann ; edited by King of Hearts",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taj_Mahal,_Agra,_India_edit2.jpg"
+  },
+  "geo-cou-07": {
+    "path": "/images/questions/geo-cou-07.jpg",
+    "alt": "The Great Pyramid with desert sand",
+    "title": "The Pyramids of Giza in Egypt.jpg",
+    "author": "Chloekwak",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Pyramids_of_Giza_in_Egypt.jpg"
+  },
+  "geo-cou-02": {
+    "path": "/images/questions/geo-cou-02.jpg",
+    "alt": "A tall green statue holding a torch",
+    "title": "Statue of Liberty, NY.jpg",
+    "author": "William Warby",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Statue_of_Liberty,_NY.jpg"
+  },
+  "geo-phy-02": {
+    "path": "/images/questions/geo-phy-02.jpg",
+    "alt": "Sand dunes in a big desert",
+    "title": "Sand dunes in the desert, Sahara Desert, Dakhla Oasis, Egypt.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sand_dunes_in_the_desert,_Sahara_Desert,_Dakhla_Oasis,_Egypt.jpg"
+  },
+  "geo-phy-07": {
+    "path": "/images/questions/geo-phy-07.jpg",
+    "alt": "A dense green rainforest",
+    "title": "Amazon rainforest treetops in Tena, Ecuador.jpg",
+    "author": "Jay",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amazon_rainforest_treetops_in_Tena,_Ecuador.jpg"
+  },
+  "geo-ind-08": {
+    "path": "/images/questions/geo-ind-08.jpg",
+    "alt": "Camels in a sandy desert",
+    "title": "Thar Desert, India, Camels.jpg",
+    "author": "Vyacheslav Argenberg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Thar_Desert,_India,_Camels.jpg"
+  },
+  "sci-pa-07": {
+    "path": "/images/questions/sci-pa-07.jpg",
+    "alt": "Small tadpoles swimming in water",
+    "title": "Tadpole swarm (1), Anaxyrus americanus ssp. americanus, Fairfax VA (22833803).jpg",
+    "author": "mefisher",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tadpole_swarm_(1),_Anaxyrus_americanus_ssp._americanus,_Fairfax_VA_(22833803).jpg"
+  },
+  "sci-eve-02": {
+    "path": "/images/questions/sci-eve-02.jpg",
+    "alt": "A rainbow in the sky",
+    "title": "Landscape with rainbow and the Old Bridge over the Nam Khan river in Luang Prabang Laos.jpg",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Landscape_with_rainbow_and_the_Old_Bridge_over_the_Nam_Khan_river_in_Luang_Prabang_Laos.jpg"
+  },
+  "sci-eve-08": {
+    "path": "/images/questions/sci-eve-08.jpg",
+    "alt": "White clouds in a blue sky",
+    "title": "White Cumulus Clouds against Blue Sky (4).jpg",
+    "author": "Lance Vanlewen",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:White_Cumulus_Clouds_against_Blue_Sky_(4).jpg"
+  },
+  "sci-sol-06": {
+    "path": "/images/questions/sci-sol-06.jpg",
+    "alt": "The full Moon in the night sky",
+    "title": "Full Moon Luc Viatour.jpg",
+    "author": "Luc Viatour",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Full_Moon_Luc_Viatour.jpg"
+  },
+  "mat-mon-02": {
+    "path": "/images/questions/mat-mon-02.jpg",
+    "alt": "A round wall clock",
+    "title": "Clock face, St John's Kirk, Lochwinnoch.jpg",
+    "author": "Rosser1954",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clock_face,_St_John%27s_Kirk,_Lochwinnoch.jpg"
+  },
+  "mat-mon-06": {
+    "path": "/images/questions/mat-mon-06.jpg",
+    "alt": "Indian coins",
+    "title": "One Rupee Indian coins.JPG",
+    "author": "Reserve Bank of India / Kshitij Gupta",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:One_Rupee_Indian_coins.JPG"
+  },
+  "geo-map-02": {
+    "path": "/images/questions/geo-map-02.jpg",
+    "alt": "Dark monsoon clouds",
+    "title": "Monsoon clouds over Chamundi hill.jpg",
+    "author": "Rohini",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Monsoon_clouds_over_Chamundi_hill.jpg"
+  },
+  "spo-foo-04": {
+    "path": "/images/questions/spo-foo-04.jpg",
+    "alt": "Players on a football pitch",
+    "title": "Football match in Bariga Lagos Nigeria.jpg",
+    "author": "Samizxyn",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Football_match_in_Bariga_Lagos_Nigeria.jpg"
+  },
+  "spo-cri-01": {
+    "path": "/images/questions/spo-cri-01.jpg",
+    "alt": "Players on a cricket field",
+    "title": "Cricket at Lord's (16545553043).jpg",
+    "author": "DncnH from Melton Mowbray, UK",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cricket_at_Lord%27s_(16545553043).jpg"
+  },
+  "spo-cri-10": {
+    "path": "/images/questions/spo-cri-10.jpg",
+    "alt": "Stumps on a cricket pitch",
+    "title": "High Roding Cricket Club pitch and stumps 01.jpg",
+    "author": "Acabashi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:High_Roding_Cricket_Club_pitch_and_stumps_01.jpg"
+  },
+  "spo-gam-06": {
+    "path": "/images/questions/spo-gam-06.jpg",
+    "alt": "A basketball court",
+    "title": "Public basketball court in Melbourne VIC Australia.jpg",
+    "author": "KeepActive Australia from Melbourne, VIC, Australia",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Public_basketball_court_in_Melbourne_VIC_Australia.jpg"
+  },
+  "spo-gam-10": {
+    "path": "/images/questions/spo-gam-10.jpg",
+    "alt": "Players at a volleyball net",
+    "title": "Atlas Arena during volleyball match 2.jpg",
+    "author": "Zorro2212",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atlas_Arena_during_volleyball_match_2.jpg"
+  },
+  "spo-gam-05": {
+    "path": "/images/questions/spo-gam-05.jpg",
+    "alt": "Players in a kabaddi match",
+    "title": "Kabaddi match.jpg",
+    "author": "Sumathiraju",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kabaddi_match.jpg"
+  },
+  "science/solar-system": {
+    "path": "/images/topics/science-solar-system.jpg",
+    "alt": "The planets of the Solar System",
+    "title": "Solar System true color.jpg",
+    "author": "CactiStaccingCrane",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Solar_System_true_color.jpg"
+  },
+  "computer/computer-basics": {
+    "path": "/images/topics/computer-computer-basics.jpg",
+    "alt": "The circuit board inside a computer",
+    "title": "Computer motherboard 6.jpg",
+    "author": "Kurt Kaiser",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Computer_motherboard_6.jpg"
+  },
+  "computer/ai-tech": {
+    "path": "/images/topics/computer-ai-tech.jpg",
+    "alt": "A humanoid robot",
+    "title": "VEX Robotics Competition Robot and Controller.jpg",
+    "author": "Noah Wulf",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:VEX_Robotics_Competition_Robot_and_Controller.jpg"
+  },
+  "maths/arithmetic": {
+    "path": "/images/topics/maths-arithmetic.jpg",
+    "alt": "An abacus",
+    "title": "Lübeck, Wissenschaftspfad, Abakus -- 2017 -- 0372.jpg",
+    "author": "Dietmar Rabich",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:L%C3%BCbeck,_Wissenschaftspfad,_Abakus_--_2017_--_0372.jpg"
+  },
+  "sci-phy-10": {
+    "path": "/images/questions/sci-phy-10.jpg",
+    "alt": "Two bar magnets",
+    "title": "Metal shavings around bar magnet (close-up).jpg",
+    "author": "Maciej J. Mrowinski",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Metal_shavings_around_bar_magnet_(close-up).jpg"
+  },
+  "movies/movie-magic": {
+    "path": "/images/topics/movies-movie-magic.jpg",
+    "alt": "A clapperboard used on film sets",
+    "title": "Clapperboard, O2 film, September 2008.jpg",
+    "author": "Mattbr",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clapperboard,_O2_film,_September_2008.jpg"
+  },
+  "history/ancient-civilizations": {
+    "path": "/images/topics/history-ancient-civilizations.jpg",
+    "alt": "The Colosseum in Rome",
+    "title": "Colosseum of Rome, Italy.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colosseum_of_Rome,_Italy.jpg"
+  },
+  "history/indian-history": {
+    "path": "/images/topics/history-indian-history.jpg",
+    "alt": "The Red Fort in Delhi",
+    "title": "Red Fort -Delhi -Delhi -SSI 028.jpg",
+    "author": "Syed Sajidul Islam",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_Fort_-Delhi_-Delhi_-SSI_028.jpg"
+  },
+  "history/freedom-struggle": {
+    "path": "/images/topics/history-freedom-struggle.jpg",
+    "alt": "Rashtrapati Bhavan in New Delhi",
+    "title": "Sabarmati Ashram - Ahmedabad - Gujarat - DSC001.jpg",
+    "author": "Snehrashmi",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sabarmati_Ashram_-_Ahmedabad_-_Gujarat_-_DSC001.jpg"
+  },
+  "history/famous-personalities": {
+    "path": "/images/topics/history-famous-personalities.jpg",
+    "alt": "A statue of Mahatma Gandhi",
+    "title": "Gandhi Tavistock July 2015-1.jpg",
+    "author": "Alvesgaspar",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gandhi_Tavistock_July_2015-1.jpg"
+  },
+  "history/inventions-discoveries": {
+    "path": "/images/topics/history-inventions-discoveries.jpg",
+    "alt": "A glowing light bulb",
+    "title": "Lamp with lit incandescent light bulb and black background.jpg",
+    "author": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamp_with_lit_incandescent_light_bulb_and_black_background.jpg"
+  },
+  "english/word-meanings": {
+    "path": "/images/topics/english-word-meanings.jpg",
+    "alt": "A thick English dictionary",
+    "title": "Compact Oxford English Dictionary 2.jpg",
+    "author": "Cullen328",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Compact_Oxford_English_Dictionary_2.jpg"
+  },
+  "english/synonyms-antonyms": {
+    "path": "/images/topics/english-synonyms-antonyms.jpg",
+    "alt": "Colourful letter blocks",
+    "title": "Adult alphabet blocks. (31907021871).jpg",
+    "author": "Billie Grace Ward from New York, USA",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Adult_alphabet_blocks._(31907021871).jpg"
+  },
+  "english/grammar": {
+    "path": "/images/topics/english-grammar.jpg",
+    "alt": "A blackboard with chalk",
+    "title": "Coloured chalk (cropped).JPG",
+    "author": "Niklas Bildhauer",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coloured_chalk_(cropped).JPG"
+  },
+  "logical-reasoning/visual-patterns": {
+    "path": "/images/topics/logical-reasoning-visual-patterns.jpg",
+    "alt": "A colourful repeating pattern",
+    "title": "Kaleidoscope patterns IMG 20250430 081924 259.jpg",
+    "author": "Ranjithsiji",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kaleidoscope_patterns_IMG_20250430_081924_259.jpg"
+  },
+  "logical-reasoning/riddles": {
+    "path": "/images/topics/logical-reasoning-riddles.jpg",
+    "alt": "The Great Sphinx",
+    "title": "Great Sphinx of Giza (أبو الهول).jpg",
+    "author": "Petar Milošević",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Great_Sphinx_of_Giza_(%D8%A3%D8%A8%D9%88_%D8%A7%D9%84%D9%87%D9%88%D9%84).jpg"
+  },
+  "logical-reasoning/logic-puzzles": {
+    "path": "/images/topics/logical-reasoning-logic-puzzles.jpg",
+    "alt": "Chess pieces on a board",
+    "title": "Chess game Staunton No. 6 perfil view 8.jpg",
+    "author": "Wilfredo Rodríguez (Wilfredor)",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chess_game_Staunton_No._6_perfil_view_8.jpg"
+  },
+  "logical-reasoning/odd-one-analogies": {
+    "path": "/images/topics/logical-reasoning-odd-one-analogies.jpg",
+    "alt": "A mix of fruits",
+    "title": "Assorted Fruits.jpg",
+    "author": "SIEBHONU",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Assorted_Fruits.jpg"
+  },
+  "animals-nature/mammals": {
+    "path": "/images/topics/animals-nature-mammals.jpg",
+    "alt": "Elephants in the wild",
+    "title": "African bush elephants (Loxodonta africana) female with six-week-old baby.jpg",
+    "author": "Charles J. Sharp",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:African_bush_elephants_(Loxodonta_africana)_female_with_six-week-old_baby.jpg"
+  },
+  "animals-nature/birds-insects": {
+    "path": "/images/topics/animals-nature-birds-insects.jpg",
+    "alt": "A peacock with its feathers",
+    "title": "Portrait of an Indian peafowl.jpg",
+    "author": "Clément Bardot",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_an_Indian_peafowl.jpg"
+  },
+  "animals-nature/oceans-sea-life": {
+    "path": "/images/topics/animals-nature-oceans-sea-life.jpg",
+    "alt": "Fish swimming over a coral reef",
+    "title": "Coral Reef.jpg",
+    "author": "Jerry Reid",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Coral_Reef.jpg"
+  },
+  "animals-nature/habitats-nature": {
+    "path": "/images/topics/animals-nature-habitats-nature.jpg",
+    "alt": "Animals on the savanna",
+    "title": "022 Grant's gazelle in the Serengeti National Park Photo by Giles Laurent.jpg",
+    "author": "Giles Laurent",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:022_Grant%27s_gazelle_in_the_Serengeti_National_Park_Photo_by_Giles_Laurent.jpg"
+  },
+  "animals-nature/amazing-facts": {
+    "path": "/images/topics/animals-nature-amazing-facts.jpg",
+    "alt": "A colourful chameleon",
+    "title": "Nice chameleon portrait.jpg",
+    "author": "Knowledge and philosophy",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nice_chameleon_portrait.jpg"
+  },
+  "art-creativity/colours-drawing": {
+    "path": "/images/topics/art-creativity-colours-drawing.jpg",
+    "alt": "A painter's palette",
+    "title": "Red and yellow paint palette.jpg",
+    "author": "quattrostagioni",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Red_and_yellow_paint_palette.jpg"
+  },
+  "art-creativity/artists-paintings": {
+    "path": "/images/topics/art-creativity-artists-paintings.jpg",
+    "alt": "People in an art gallery",
+    "title": "Auguste Levêque - Painter at the Easel.jpg",
+    "author": "Auguste Levêque",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Auguste_Lev%C3%AAque_-_Painter_at_the_Easel.jpg"
+  },
+  "art-creativity/music-instruments": {
+    "path": "/images/topics/art-creativity-music-instruments.jpg",
+    "alt": "An orchestra playing",
+    "title": "Symphony orchestra ConcordOrchestra in Germany.jpg",
+    "author": "Dariakupila",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Symphony_orchestra_ConcordOrchestra_in_Germany.jpg"
+  },
+  "art-creativity/dance-crafts": {
+    "path": "/images/topics/art-creativity-dance-crafts.jpg",
+    "alt": "A classical dancer",
+    "title": "Kathak Indian classical dance.jpg",
+    "author": "Siddharth 36",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kathak_Indian_classical_dance.jpg"
+  },
+  "art-creativity/design-creativity": {
+    "path": "/images/topics/art-creativity-design-creativity.jpg",
+    "alt": "Coloured pencils",
+    "title": "Colouring pencils.jpg",
+    "author": "MichaelMaggs",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Colouring_pencils.jpg"
+  },
+  "english/spelling": {
+    "path": "/images/topics/english-spelling.jpg",
+    "alt": "Wooden letter cubes spelling a word",
+    "title": "IDEA word on wooden alphabet cube (53156933815).jpg",
+    "author": "Jernej Furman from Slovenia",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:IDEA_word_on_wooden_alphabet_cube_(53156933815).jpg"
+  },
+  "english/idioms-stories": {
+    "path": "/images/topics/english-idioms-stories.jpg",
+    "alt": "A museum of children's picture books",
+    "title": "Eric Carle Museum of Picture Book Art, Amherst MA.jpg",
+    "author": "John Phelan",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Eric_Carle_Museum_of_Picture_Book_Art,_Amherst_MA.jpg"
+  },
+  "logical-reasoning/number-patterns": {
+    "path": "/images/topics/logical-reasoning-number-patterns.png",
+    "alt": "A sunflower with a spiral pattern of seeds",
+    "title": "Sunflower seed head model, 1000 seeds at the golden angle.png",
+    "author": "Sebastian Hirnschall (planex2d.org)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sunflower_seed_head_model,_1000_seeds_at_the_golden_angle.png"
+  }
+}

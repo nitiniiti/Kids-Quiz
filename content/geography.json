@@ -1,0 +1,90 @@
+{
+  "subject": { "slug": "geography", "name": "Geography", "emoji": "🌍", "blurb": "Countries, maps and the world", "category": "learn", "order": 4 },
+  "topics": [
+    {
+      "slug": "earth-continents", "name": "Earth and Continents",
+      "questions": [
+        { "code": "geo-ear-01", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🌏",
+          "text": "How many continents are there on Earth?", "options": ["5", "6", "7", "8"], "answer": 2,
+          "explanation": "The seven continents are Asia, Africa, North America, South America, Antarctica, Europe and Australia (Oceania).", "hint": "It is the number of days in a week." },
+        { "code": "geo-ear-02", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🧭",
+          "text": "Which is the largest continent?", "options": ["Africa", "Europe", "Asia", "Antarctica"], "answer": 2,
+          "explanation": "Asia is the largest continent by area and has the most people. India is in Asia.", "hint": "India is part of it." },
+        { "code": "geo-ear-03", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🌊",
+          "text": "Which is the largest ocean?", "options": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"], "answer": 3,
+          "explanation": "The Pacific Ocean covers about one third of the Earth's surface.", "hint": "Its name means 'peaceful'." },
+        { "code": "geo-ear-04", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "📍",
+          "text": "The Equator divides the Earth into which two halves?", "options": ["East and West", "Northern and Southern Hemispheres", "Land and water", "Day and night"], "answer": 1,
+          "explanation": "The Equator is an imaginary line around the middle of the Earth. North of it is the Northern Hemisphere, and south of it is the Southern Hemisphere.", "hint": "It is a line running east to west." }
+      ]
+    },
+    {
+      "slug": "india", "name": "India",
+      "questions": [
+        { "code": "geo-ind-01", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🇮🇳",
+          "text": "What is the capital of India?", "options": ["Mumbai", "New Delhi", "Kolkata", "Chennai"], "answer": 1,
+          "explanation": "New Delhi is India's capital and the seat of the government.", "hint": "The Parliament and India Gate are in this city." },
+        { "code": "geo-ind-02", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🏔️",
+          "text": "Which mountain range lies along the northern border of India?", "options": ["Himalayas", "Western Ghats", "Aravalli", "Vindhya"], "answer": 0,
+          "explanation": "The Himalayas are the highest mountains in the world and include Mount Everest.", "hint": "Its name means 'abode of snow'." },
+        { "code": "geo-ind-03", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🏞️",
+          "text": "Which river is considered the longest in India?", "options": ["Yamuna", "Godavari", "Ganga", "Narmada"], "answer": 2,
+          "explanation": "The Ganga flows about 2,500 km from the Himalayas to the Bay of Bengal. It is the longest river in India and is sacred to many people.", "hint": "It flows through Varanasi." },
+        { "code": "geo-ind-04", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🗺️",
+          "text": "How many states does India have?", "options": ["24", "28", "30", "32"], "answer": 1,
+          "explanation": "India has 28 states and 8 Union Territories.", "hint": "It is between 25 and 30." }
+      ]
+    },
+    {
+      "slug": "countries-capitals", "name": "Countries and Capitals",
+      "questions": [
+        { "code": "geo-cou-01", "hideBackdrop": true, "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🗼",
+          "text": "What is the capital of France?", "options": ["Rome", "Berlin", "Madrid", "Paris"], "answer": 3,
+          "explanation": "Paris is the capital of France and is famous for the Eiffel Tower.", "hint": "The Eiffel Tower is in this city." },
+        { "code": "geo-cou-02", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🗽",
+          "text": "In which country is the Statue of Liberty?", "options": ["Canada", "United States", "Australia", "Brazil"], "answer": 1,
+          "explanation": "The Statue of Liberty stands in New York Harbour in the United States.", "hint": "It stands in New York." },
+        { "code": "geo-cou-03", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🏯",
+          "text": "What is the capital of Japan?", "options": ["Beijing", "Seoul", "Tokyo", "Bangkok"], "answer": 2,
+          "explanation": "Tokyo is the capital of Japan and one of the biggest cities in the world.", "hint": "The 2020 Summer Olympics, held in 2021, took place here." },
+        { "code": "geo-cou-04", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🦘",
+          "text": "What is the capital of Australia?", "options": ["Sydney", "Melbourne", "Canberra", "Perth"], "answer": 2,
+          "explanation": "Many people guess Sydney, but Canberra is the capital. It was built as a compromise between Sydney and Melbourne.", "hint": "It is not the biggest city." }
+      ]
+    },
+    {
+      "slug": "physical-geography", "name": "Mountains, Rivers and Deserts",
+      "questions": [
+        { "code": "geo-phy-01", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "⛰️",
+          "text": "Which is the highest mountain peak in the world?", "options": ["K2", "Mount Everest", "Kilimanjaro", "Mont Blanc"], "answer": 1,
+          "explanation": "Mount Everest is about 8,849 metres high and lies in the Himalayas on the Nepal-China border.", "hint": "It is in the Himalayas." },
+        { "code": "geo-phy-02", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🏜️",
+          "text": "The Sahara Desert is on which continent?", "options": ["Asia", "Africa", "Europe", "South America"], "answer": 1,
+          "explanation": "The Sahara in northern Africa is the largest hot desert in the world.", "hint": "It is in the continent with Egypt." },
+        { "code": "geo-phy-03", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🏝️",
+          "text": "What do we call a piece of land completely surrounded by water?", "options": ["Peninsula", "Island", "Valley", "Plateau"], "answer": 1,
+          "explanation": "An island has water on all sides. A peninsula has water on three sides only.", "hint": "Andaman and Nicobar are examples." },
+        { "code": "geo-phy-04", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "🌲",
+          "text": "Which river is the longest in the world?", "options": ["Amazon", "Nile", "Yangtze", "Mississippi"], "answer": 1,
+          "explanation": "The Nile in Africa is usually measured as the longest river, at about 6,650 km. The Amazon carries more water.", "hint": "It flows through Egypt." }
+      ]
+    },
+    {
+      "slug": "maps-weather", "name": "Maps and Weather",
+      "questions": [
+        { "code": "geo-map-01", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🧭",
+          "text": "What are the four main directions?", "options": ["Up, down, left, right", "North, south, east, west", "Front, back, top, bottom", "Near, far, high, low"], "answer": 1,
+          "explanation": "The four cardinal directions are North, South, East and West. A compass shows them.", "hint": "A compass shows them." },
+        { "code": "geo-map-02", "difficulty": "easy", "ageMin": 8, "ageMax": 12, "type": "true_false", "emoji": "🌧️",
+          "text": "The monsoon brings heavy rainfall to India.", "options": ["True", "False"], "answer": 0,
+          "explanation": "Monsoon winds bring most of India's yearly rain between June and September.", "hint": "Think of the rainy season." },
+        { "code": "geo-map-03", "difficulty": "medium", "ageMin": 8, "ageMax": 12, "type": "single_choice", "emoji": "🗺️",
+          "text": "What does a map legend (or key) show?", "options": ["The map's age", "What the symbols and colours mean", "The mapmaker's name", "Weather forecast"], "answer": 1,
+          "explanation": "A legend explains the symbols and colours, for example what a blue line or a green patch stands for.", "hint": "It helps you read the symbols." },
+        { "code": "geo-map-04", "difficulty": "hard", "ageMin": 10, "ageMax": 12, "type": "single_choice", "emoji": "📐",
+          "text": "Lines of latitude measure distance...", "options": ["North or south of the Equator", "East or west of the Prime Meridian", "Above sea level", "Between two cities"], "answer": 0,
+          "explanation": "Latitude lines run east-west and measure how far north or south a place is from the Equator. Longitude measures east or west.", "hint": "The Equator is 0 degrees latitude." }
+      ]
+    }
+  ]
+}

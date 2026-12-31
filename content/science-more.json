@@ -1,0 +1,576 @@
+{
+  "subject": {
+    "slug": "science",
+    "name": "Science",
+    "emoji": "🔬",
+    "blurb": "Space, physics, biology and nature"
+  },
+  "topics": [
+    {
+      "slug": "solar-system",
+      "name": "Solar System",
+      "questions": [
+        {
+          "code": "sci-sol-05",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌞",
+          "text": "What is at the centre of our Solar System?",
+          "options": [
+            "The Moon",
+            "The Sun",
+            "Jupiter",
+            "Earth"
+          ],
+          "answer": 1,
+          "explanation": "The Sun is a star at the centre of the Solar System. All the planets travel around it.",
+          "hint": "It gives us light and heat."
+        },
+        {
+          "code": "sci-sol-06",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "true_false",
+          "emoji": "🌙",
+          "text": "The Moon goes around the Earth.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explanation": "The Moon is Earth's natural satellite and takes about 27 days to go around us once.",
+          "hint": "The Moon is Earth's companion in the sky."
+        },
+        {
+          "code": "sci-sol-07", "hideBackdrop": true,
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💍",
+          "text": "Which planet is famous for its bright rings?",
+          "options": [
+            "Mars",
+            "Mercury",
+            "Saturn",
+            "Earth"
+          ],
+          "answer": 2,
+          "explanation": "Saturn's rings are made of billions of pieces of ice and rock.",
+          "hint": "It is the sixth planet from the Sun."
+        },
+        {
+          "code": "sci-sol-08",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔥",
+          "text": "Which planet is closest to the Sun?",
+          "options": [
+            "Venus",
+            "Mercury",
+            "Earth",
+            "Mars"
+          ],
+          "answer": 1,
+          "explanation": "Mercury is the closest planet to the Sun. It is also the smallest planet in our Solar System.",
+          "hint": "It is named after the fast messenger of the Roman gods."
+        },
+        {
+          "code": "sci-sol-09",
+          "difficulty": "hard",
+          "ageMin": 10,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌡️",
+          "text": "Which planet is the hottest in our Solar System?",
+          "options": [
+            "Mercury",
+            "Venus",
+            "Mars",
+            "Jupiter"
+          ],
+          "answer": 1,
+          "explanation": "Venus is hotter than Mercury because its thick atmosphere traps heat, like a blanket. Its surface is about 465 degrees Celsius.",
+          "hint": "It is not the closest to the Sun, but its air traps heat."
+        },
+        {
+          "code": "sci-sol-10",
+          "difficulty": "hard",
+          "ageMin": 10,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🛰️",
+          "text": "Which Indian mission landed near the Moon's south pole in 2023?",
+          "options": [
+            "Mangalyaan",
+            "Chandrayaan-3",
+            "Aditya-L1",
+            "Gaganyaan"
+          ],
+          "answer": 1,
+          "explanation": "Chandrayaan-3 made a soft landing near the Moon's south pole on 23 August 2023. India became the first country to do so.",
+          "hint": "Its name means 'Moon vehicle'."
+        }
+      ]
+    },
+    {
+      "slug": "human-body",
+      "name": "Human Body",
+      "questions": [
+        {
+          "code": "sci-body-05",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👀",
+          "text": "Which body part do you use to see?",
+          "options": [
+            "Ears",
+            "Nose",
+            "Eyes",
+            "Tongue"
+          ],
+          "answer": 2,
+          "explanation": "Your eyes take in light and send signals to your brain, which makes the picture you see.",
+          "hint": "You close them when you sleep."
+        },
+        {
+          "code": "sci-body-06",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🦷",
+          "text": "What do we use our teeth for?",
+          "options": [
+            "Hearing",
+            "Chewing food",
+            "Smelling",
+            "Breathing"
+          ],
+          "answer": 1,
+          "explanation": "Teeth cut and grind food into small pieces, which is the first step of digestion.",
+          "hint": "Think about eating an apple."
+        },
+        {
+          "code": "sci-body-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧠",
+          "text": "Which organ controls your thoughts and body movements?",
+          "options": [
+            "Brain",
+            "Liver",
+            "Stomach",
+            "Kidney"
+          ],
+          "answer": 0,
+          "explanation": "The brain is the control centre of the body. It sends messages through nerves.",
+          "hint": "It sits inside your skull."
+        },
+        {
+          "code": "sci-body-08",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍽️",
+          "text": "Where is most food digested after it leaves the stomach?",
+          "options": [
+            "Small intestine",
+            "Lungs",
+            "Heart",
+            "Throat"
+          ],
+          "answer": 0,
+          "explanation": "The small intestine breaks food down further and absorbs the nutrients into the blood.",
+          "hint": "It is a long, coiled tube."
+        },
+        {
+          "code": "sci-body-09",
+          "difficulty": "hard",
+          "ageMin": 10,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💪",
+          "text": "What joins muscles to bones?",
+          "options": [
+            "Ligaments",
+            "Tendons",
+            "Veins",
+            "Nerves"
+          ],
+          "answer": 1,
+          "explanation": "Tendons connect muscle to bone. Ligaments connect one bone to another bone.",
+          "hint": "Not ligaments, which join bone to bone."
+        },
+        {
+          "code": "sci-body-10",
+          "difficulty": "hard",
+          "ageMin": 10,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🫘",
+          "text": "What is the main job of the kidneys?",
+          "options": [
+            "Pumping blood",
+            "Filtering waste from the blood",
+            "Making bones",
+            "Helping you hear"
+          ],
+          "answer": 1,
+          "explanation": "The kidneys clean the blood and make urine to remove waste and extra water.",
+          "hint": "They work like filters."
+        }
+      ]
+    },
+    {
+      "slug": "plants-animals",
+      "name": "Plants and Animals",
+      "questions": [
+        {
+          "code": "sci-pa-05",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐝",
+          "text": "Which insect makes honey?",
+          "options": [
+            "Ant",
+            "Butterfly",
+            "Honey bee",
+            "Mosquito"
+          ],
+          "answer": 2,
+          "explanation": "Honey bees make honey from the nectar of flowers.",
+          "hint": "It also lives in a hive."
+        },
+        {
+          "code": "sci-pa-06",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌳",
+          "text": "Which part of a plant takes in water from the soil?",
+          "options": [
+            "Leaves",
+            "Flowers",
+            "Roots",
+            "Fruit"
+          ],
+          "answer": 2,
+          "explanation": "Roots grow in the soil, hold the plant in place and take in water and minerals.",
+          "hint": "They are usually hidden underground."
+        },
+        {
+          "code": "sci-pa-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐸",
+          "text": "A tadpole grows into which animal?",
+          "options": [
+            "A fish",
+            "A frog",
+            "A snake",
+            "A lizard"
+          ],
+          "answer": 1,
+          "explanation": "A frog starts life as an egg, becomes a tadpole and then grows legs and turns into a frog.",
+          "hint": "It lives both in water and on land."
+        },
+        {
+          "code": "sci-pa-08", "hideBackdrop": true,
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐅",
+          "text": "Which is India's national animal?",
+          "options": [
+            "Lion",
+            "Elephant",
+            "Tiger",
+            "Leopard"
+          ],
+          "answer": 2,
+          "explanation": "The Bengal tiger is India's national animal.",
+          "hint": "It has orange fur with black stripes."
+        },
+        {
+          "code": "sci-pa-09",
+          "difficulty": "hard",
+          "ageMin": 10,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🦎",
+          "text": "Which of these animals is a reptile?",
+          "options": [
+            "Frog",
+            "Crocodile",
+            "Dolphin",
+            "Salamander"
+          ],
+          "answer": 1,
+          "explanation": "Reptiles have dry scaly skin and lay eggs on land. Crocodiles, snakes and lizards are reptiles. Frogs and salamanders are amphibians.",
+          "hint": "It has scales and lays eggs on land."
+        },
+        {
+          "code": "sci-pa-10",
+          "difficulty": "hard",
+          "ageMin": 10,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍂",
+          "text": "In a food chain, which living things are called producers?",
+          "options": [
+            "Plants",
+            "Lions",
+            "Humans",
+            "Fungi that rot wood"
+          ],
+          "answer": 0,
+          "explanation": "Plants are producers because they make their own food using sunlight. Animals that eat them are consumers.",
+          "hint": "They make their own food."
+        }
+      ]
+    },
+    {
+      "slug": "physics",
+      "name": "Physics",
+      "questions": [
+        {
+          "code": "sci-phy-05",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔦",
+          "text": "Which of these gives out its own light?",
+          "options": [
+            "The Moon",
+            "A mirror",
+            "The Sun",
+            "A book"
+          ],
+          "answer": 2,
+          "explanation": "The Sun is a luminous object because it makes its own light. The Moon only reflects sunlight.",
+          "hint": "It is a star."
+        },
+        {
+          "code": "sci-phy-06",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "true_false",
+          "emoji": "🌡️",
+          "text": "Heat always moves from a hotter object to a colder one.",
+          "options": [
+            "True",
+            "False"
+          ],
+          "answer": 0,
+          "explanation": "Heat flows from hot things to cold things. That is why a hot drink cools down in a cool room.",
+          "hint": "Think about a hot cup of tea left on the table."
+        },
+        {
+          "code": "sci-phy-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🛹",
+          "text": "Which force slows down a sliding object when two surfaces rub together?",
+          "options": [
+            "Gravity",
+            "Friction",
+            "Magnetism",
+            "Light"
+          ],
+          "answer": 1,
+          "explanation": "Friction acts between surfaces that touch and resists motion. It is why rough floors are less slippery.",
+          "hint": "Rub your hands together and feel them warm up."
+        },
+        {
+          "code": "sci-phy-08",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔋",
+          "text": "What do we call the path along which electricity flows?",
+          "options": [
+            "A circuit",
+            "A magnet",
+            "A shadow",
+            "A lever"
+          ],
+          "answer": 0,
+          "explanation": "A circuit is a closed path. A bulb lights up when a battery, wires and the bulb form a complete circuit.",
+          "hint": "A circle has the same first letters."
+        },
+        {
+          "code": "sci-phy-09",
+          "difficulty": "hard",
+          "ageMin": 10,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⚡",
+          "text": "Which is faster in air: light or sound?",
+          "options": [
+            "Sound",
+            "Light",
+            "They are the same",
+            "It depends on the colour"
+          ],
+          "answer": 1,
+          "explanation": "Light travels about 300,000 km every second, much faster than sound. That is why you see lightning before you hear thunder.",
+          "hint": "Lightning comes first, thunder later."
+        },
+        {
+          "code": "sci-phy-10",
+          "difficulty": "hard",
+          "ageMin": 10,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧲",
+          "text": "What happens when you bring the north poles of two magnets close together?",
+          "options": [
+            "They attract",
+            "They repel",
+            "Nothing",
+            "They melt"
+          ],
+          "answer": 1,
+          "explanation": "Like poles push each other away. Opposite poles, north and south, attract.",
+          "hint": "Like poles are not friends."
+        }
+      ]
+    },
+    {
+      "slug": "everyday-science",
+      "name": "Everyday Science",
+      "questions": [
+        {
+          "code": "sci-eve-05",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💧",
+          "text": "At what temperature does water freeze into ice?",
+          "options": [
+            "0 degrees Celsius",
+            "10 degrees Celsius",
+            "50 degrees Celsius",
+            "100 degrees Celsius"
+          ],
+          "answer": 0,
+          "explanation": "Water freezes at 0 degrees Celsius and boils at 100 degrees Celsius at sea level.",
+          "hint": "Ice melts at this same temperature."
+        },
+        {
+          "code": "sci-eve-06",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧂",
+          "text": "What happens when you stir sugar into water?",
+          "options": [
+            "It dissolves",
+            "It turns into ice",
+            "It becomes a gas",
+            "It explodes"
+          ],
+          "answer": 0,
+          "explanation": "Sugar dissolves in water, which means it spreads out into tiny pieces you can't see. The water tastes sweet.",
+          "hint": "The sugar seems to disappear."
+        },
+        {
+          "code": "sci-eve-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "♻️",
+          "text": "Which of these can be recycled?",
+          "options": [
+            "Banana peel",
+            "Used paper",
+            "Dirty tissue",
+            "A broken lightbulb thrown away"
+          ],
+          "answer": 1,
+          "explanation": "Paper can be pulped and made into new paper. Recycling saves trees and energy.",
+          "hint": "Think of newspapers and notebooks."
+        },
+        {
+          "code": "sci-eve-08",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌫️",
+          "text": "What are clouds made of?",
+          "options": [
+            "Cotton",
+            "Smoke",
+            "Tiny water droplets and ice crystals",
+            "Dust only"
+          ],
+          "answer": 2,
+          "explanation": "Clouds form when water vapour cools and turns into tiny drops of water or ice that float in the air.",
+          "hint": "They come from water that rose into the sky."
+        },
+        {
+          "code": "sci-eve-09",
+          "difficulty": "hard",
+          "ageMin": 10,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔥",
+          "text": "Which gas do we need for something to burn?",
+          "options": [
+            "Oxygen",
+            "Carbon dioxide",
+            "Nitrogen",
+            "Helium"
+          ],
+          "answer": 0,
+          "explanation": "Fire needs oxygen, fuel and heat. A candle goes out when covered by a glass jar because it uses up the oxygen.",
+          "hint": "The same gas we breathe in."
+        },
+        {
+          "code": "sci-eve-10",
+          "difficulty": "hard",
+          "ageMin": 10,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌍",
+          "text": "Which gas is mainly responsible for global warming?",
+          "options": [
+            "Oxygen",
+            "Carbon dioxide",
+            "Nitrogen",
+            "Argon"
+          ],
+          "answer": 1,
+          "explanation": "Carbon dioxide and some other gases trap heat in the atmosphere. Burning fuels like petrol and coal releases a lot of carbon dioxide.",
+          "hint": "Plants take this gas in."
+        }
+      ]
+    }
+  ]
+}

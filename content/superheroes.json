@@ -1,0 +1,939 @@
+{
+  "subject": {
+    "slug": "superheroes",
+    "name": "Super Heroes",
+    "emoji": "🦸",
+    "blurb": "Heroes, villains and super powers", "category": "fun", "order": 3 },
+  "topics": [
+    {
+      "slug": "marvel-heroes",
+      "name": "Marvel Heroes",
+      "questions": [
+        {
+          "code": "sup-mar-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🕷️",
+          "text": "Which hero wears a red and blue suit and swings from buildings on webs?",
+          "options": [
+            "Spider-Man",
+            "Iron Man",
+            "Thor",
+            "Hulk"
+          ],
+          "answer": 0,
+          "explanation": "Spider-Man is Peter Parker, who got spider powers after a bite from a special spider.",
+          "hint": "He has eight-legged powers."
+        },
+        {
+          "code": "sup-mar-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💚",
+          "text": "What colour does Bruce Banner turn when he becomes the Hulk?",
+          "options": [
+            "Red",
+            "Blue",
+            "Green",
+            "Yellow"
+          ],
+          "answer": 2,
+          "explanation": "Bruce Banner turns into the big green Hulk when he gets angry.",
+          "hint": "The same colour as grass."
+        },
+        {
+          "code": "sup-mar-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⚡",
+          "text": "Which Avenger carries a powerful hammer named Mjolnir?",
+          "options": [
+            "Hawkeye",
+            "Thor",
+            "Black Widow",
+            "Ant-Man"
+          ],
+          "answer": 1,
+          "explanation": "Thor is the Norse god of thunder. Mjolnir lets him fly and call lightning.",
+          "hint": "He is the god of thunder."
+        },
+        {
+          "code": "sup-mar-04",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🤖",
+          "text": "Which hero builds a high-tech armoured suit and is named Tony Stark?",
+          "options": [
+            "Captain America",
+            "Iron Man",
+            "Black Panther",
+            "Doctor Strange"
+          ],
+          "answer": 1,
+          "explanation": "Tony Stark is a genius inventor who builds the Iron Man suit.",
+          "hint": "His suit is mostly red and gold."
+        },
+        {
+          "code": "sup-mar-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🛡️",
+          "text": "Which hero uses a round shield and wears a costume with a star?",
+          "options": [
+            "Captain America",
+            "Iron Man",
+            "Thor",
+            "Falcon"
+          ],
+          "answer": 0,
+          "explanation": "Captain America, Steve Rogers, carries a round shield with a star on it.",
+          "hint": "His costume is red, white and blue."
+        },
+        {
+          "code": "sup-mar-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏰",
+          "text": "What is the name of Thor's home realm?",
+          "options": [
+            "Wakanda",
+            "Asgard",
+            "Krypton",
+            "Atlantis"
+          ],
+          "answer": 1,
+          "explanation": "Asgard is the realm of the Norse gods in Marvel stories. Wakanda is the home of Black Panther.",
+          "hint": "It sounds a bit like 'as guard'."
+        },
+        {
+          "code": "sup-mar-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐆",
+          "text": "Who is the king of Wakanda who becomes Black Panther?",
+          "options": [
+            "T'Challa",
+            "Erik",
+            "Nick Fury",
+            "Sam Wilson"
+          ],
+          "answer": 0,
+          "explanation": "T'Challa is the king of Wakanda and the hero known as Black Panther.",
+          "hint": "His name starts with T."
+        },
+        {
+          "code": "sup-mar-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔩",
+          "text": "Which rare metal is Captain America's shield made of in the Marvel movies?",
+          "options": [
+            "Gold",
+            "Vibranium",
+            "Iron",
+            "Silver"
+          ],
+          "answer": 1,
+          "explanation": "Vibranium is a strong fictional metal from Wakanda. It can absorb the force of hits.",
+          "hint": "It comes from Wakanda."
+        },
+        {
+          "code": "sup-mar-09",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👵",
+          "text": "What is the name of Peter Parker's aunt who raises him?",
+          "options": [
+            "Aunt May",
+            "Aunt Pepper",
+            "Aunt Natasha",
+            "Aunt Wanda"
+          ],
+          "answer": 0,
+          "explanation": "Aunt May looks after Peter Parker after the loss of his uncle Ben.",
+          "hint": "Her name is also a month."
+        },
+        {
+          "code": "sup-mar-10",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💻",
+          "text": "What is the name of Tony Stark's AI assistant in the early Iron Man movies?",
+          "options": [
+            "J.A.R.V.I.S.",
+            "Siri",
+            "Alexa",
+            "R2-D2"
+          ],
+          "answer": 0,
+          "explanation": "J.A.R.V.I.S. is the artificial intelligence that helps Tony Stark run his suit and lab.",
+          "hint": "His name is an acronym with dots."
+        }
+      ]
+    },
+    {
+      "slug": "dc-heroes",
+      "name": "DC Heroes",
+      "questions": [
+        {
+          "code": "sup-dc-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🦸",
+          "text": "Which hero wears a red cape and has an 'S' on his chest?",
+          "options": [
+            "Superman",
+            "Batman",
+            "The Flash",
+            "Aquaman"
+          ],
+          "answer": 0,
+          "explanation": "Superman is from the planet Krypton and has super strength and can fly.",
+          "hint": "His name starts with 'Super'."
+        },
+        {
+          "code": "sup-dc-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🦇",
+          "text": "In which city does Batman fight crime?",
+          "options": [
+            "Metropolis",
+            "Gotham City",
+            "Star City",
+            "Central City"
+          ],
+          "answer": 1,
+          "explanation": "Batman protects Gotham City. Superman lives in Metropolis.",
+          "hint": "It sounds like 'got 'em'."
+        },
+        {
+          "code": "sup-dc-03", "hideBackdrop": true,
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🪢",
+          "text": "Which Amazon princess uses a magic Lasso of Truth?",
+          "options": [
+            "Supergirl",
+            "Wonder Woman",
+            "Batgirl",
+            "Catwoman"
+          ],
+          "answer": 1,
+          "explanation": "Wonder Woman's golden lasso makes anyone it holds tell the truth.",
+          "hint": "Her name has 'wonder' in it."
+        },
+        {
+          "code": "sup-dc-04",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌃",
+          "text": "Which animal is Batman's costume based on?",
+          "options": [
+            "Bat",
+            "Bird",
+            "Cat",
+            "Owl"
+          ],
+          "answer": 0,
+          "explanation": "Batman dresses as a bat to scare criminals.",
+          "hint": "It is in his name."
+        },
+        {
+          "code": "sup-dc-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🪐",
+          "text": "What is Superman's home planet called?",
+          "options": [
+            "Mars",
+            "Krypton",
+            "Vulcan",
+            "Asgard"
+          ],
+          "answer": 1,
+          "explanation": "Superman was born on Krypton. His parents sent him to Earth as a baby before the planet was destroyed.",
+          "hint": "It begins with a K."
+        },
+        {
+          "code": "sup-dc-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎩",
+          "text": "What is Batman's real name?",
+          "options": [
+            "Clark Kent",
+            "Bruce Wayne",
+            "Barry Allen",
+            "Peter Parker"
+          ],
+          "answer": 1,
+          "explanation": "Bruce Wayne is a rich businessman by day and Batman at night.",
+          "hint": "Initials B. W."
+        },
+        {
+          "code": "sup-dc-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔱",
+          "text": "Which hero is the king of Atlantis and can talk to sea creatures?",
+          "options": [
+            "Aquaman",
+            "Namor",
+            "Cyborg",
+            "Green Lantern"
+          ],
+          "answer": 0,
+          "explanation": "Aquaman rules the underwater kingdom of Atlantis. Namor is a Marvel character.",
+          "hint": "His name begins with 'Aqua'."
+        },
+        {
+          "code": "sup-dc-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💎",
+          "text": "What glowing green rock is Superman's biggest weakness?",
+          "options": [
+            "Emerald",
+            "Kryptonite",
+            "Vibranium",
+            "Adamantium"
+          ],
+          "answer": 1,
+          "explanation": "Kryptonite comes from Superman's home planet Krypton. It makes him weak.",
+          "hint": "Its name looks like his home planet."
+        },
+        {
+          "code": "sup-dc-09",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏝️",
+          "text": "What is the name of Wonder Woman's home island?",
+          "options": [
+            "Themyscira",
+            "Atlantis",
+            "Avalon",
+            "Naboo"
+          ],
+          "answer": 0,
+          "explanation": "Themyscira is the hidden island of the Amazons, where Wonder Woman grew up.",
+          "hint": "It starts with 'Them'."
+        },
+        {
+          "code": "sup-dc-10",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📰",
+          "text": "What is Clark Kent's job at the Daily Planet?",
+          "options": [
+            "Reporter",
+            "Doctor",
+            "Teacher",
+            "Pilot"
+          ],
+          "answer": 0,
+          "explanation": "Clark Kent works as a reporter for the Daily Planet newspaper in Metropolis.",
+          "hint": "He writes news stories."
+        }
+      ]
+    },
+    {
+      "slug": "powers-gadgets",
+      "name": "Powers and Gadgets",
+      "questions": [
+        {
+          "code": "sup-pow-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💨",
+          "text": "Which superhero can run faster than anyone else?",
+          "options": [
+            "The Flash",
+            "Hulk",
+            "Aquaman",
+            "Doctor Strange"
+          ],
+          "answer": 0,
+          "explanation": "The Flash has super speed. He can move faster than light in some stories.",
+          "hint": "His name is a very quick event."
+        },
+        {
+          "code": "sup-pow-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎭",
+          "text": "What do many superheroes wear to hide their face?",
+          "options": [
+            "A mask",
+            "A helmet cover only",
+            "Sunglasses",
+            "A scarf"
+          ],
+          "answer": 0,
+          "explanation": "A mask helps keep a hero's real identity secret.",
+          "hint": "It covers the eyes."
+        },
+        {
+          "code": "sup-pow-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐜",
+          "text": "Which hero can shrink to the size of an ant?",
+          "options": [
+            "Ant-Man",
+            "Hawkeye",
+            "Falcon",
+            "Vision"
+          ],
+          "answer": 0,
+          "explanation": "Ant-Man uses a special suit to shrink and can also talk to ants.",
+          "hint": "He is named after a tiny insect."
+        },
+        {
+          "code": "sup-pow-04",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🤝",
+          "text": "Which superhero team includes Iron Man, Thor, Hulk and Captain America?",
+          "options": [
+            "The Avengers",
+            "The Justice League",
+            "The Minions",
+            "The Incredibles"
+          ],
+          "answer": 0,
+          "explanation": "The Avengers are Marvel's team of heroes. The Justice League is DC's team.",
+          "hint": "The name sounds like 'take revenge'."
+        },
+        {
+          "code": "sup-pow-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔋",
+          "text": "What powers Iron Man's suit and keeps his heart safe?",
+          "options": [
+            "Arc reactor",
+            "Solar panel",
+            "A petrol engine",
+            "A steam machine"
+          ],
+          "answer": 0,
+          "explanation": "The arc reactor is a small, powerful energy source Tony Stark invented.",
+          "hint": "It glows in the middle of his chest."
+        },
+        {
+          "code": "sup-pow-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🚗",
+          "text": "What is Batman's super-car called?",
+          "options": [
+            "Batmobile",
+            "Batboat",
+            "Batjet",
+            "Batcycle only"
+          ],
+          "answer": 0,
+          "explanation": "The Batmobile is Batman's armoured car with lots of gadgets.",
+          "hint": "It is a bat plus 'mobile'."
+        },
+        {
+          "code": "sup-pow-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐺",
+          "text": "Which Marvel hero has sharp claws that come out of his hands?",
+          "options": [
+            "Wolverine",
+            "Daredevil",
+            "Cyclops",
+            "Beast"
+          ],
+          "answer": 0,
+          "explanation": "Wolverine of the X-Men has metal claws and can heal very fast.",
+          "hint": "He is named after a fierce animal."
+        },
+        {
+          "code": "sup-pow-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💍",
+          "text": "In the Marvel movies, how many Infinity Stones are there?",
+          "options": [
+            "Four",
+            "Five",
+            "Six",
+            "Seven"
+          ],
+          "answer": 2,
+          "explanation": "There are six Infinity Stones: Space, Mind, Reality, Power, Time and Soul.",
+          "hint": "Count the glowing stones on the Infinity Gauntlet."
+        },
+        {
+          "code": "sup-pow-09",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🦴",
+          "text": "Which fictional super-strong metal covers Wolverine's skeleton?",
+          "options": [
+            "Adamantium",
+            "Vibranium",
+            "Kryptonite",
+            "Titanium only"
+          ],
+          "answer": 0,
+          "explanation": "Adamantium is an almost unbreakable metal in Marvel comics, bonded to Wolverine's bones and claws.",
+          "hint": "It starts with 'Adam'."
+        },
+        {
+          "code": "sup-pow-10",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🇺🇸",
+          "text": "What is Captain America's real name?",
+          "options": [
+            "Steve Rogers",
+            "Sam Wilson",
+            "Bucky Barnes",
+            "Tony Stark"
+          ],
+          "answer": 0,
+          "explanation": "Steve Rogers was a small, brave soldier who became Captain America through a special serum.",
+          "hint": "His initials are S. R."
+        }
+      ]
+    },
+    {
+      "slug": "indian-heroes",
+      "name": "Indian Superheroes",
+      "questions": [
+        {
+          "code": "sup-ind-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍬",
+          "text": "In the cartoon Chhota Bheem, what sweet gives Bheem his strength?",
+          "options": [
+            "Laddoo",
+            "Jalebi",
+            "Gulab jamun",
+            "Barfi"
+          ],
+          "answer": 0,
+          "explanation": "Bheem eats laddoos made by Tun Tun Mausi, which make him super strong. He lives in Dholakpur.",
+          "hint": "It is a round sweet."
+        },
+        {
+          "code": "sup-ind-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🦸‍♂️",
+          "text": "Which actor plays the superhero Krrish?",
+          "options": [
+            "Hrithik Roshan",
+            "Ranbir Kapoor",
+            "Varun Dhawan",
+            "Tiger Shroff"
+          ],
+          "answer": 0,
+          "explanation": "Hrithik Roshan plays Rohit and his son Krrish in the Koi... Mil Gaya series.",
+          "hint": "He also starred in Kaho Naa... Pyaar Hai."
+        },
+        {
+          "code": "sup-ind-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌀",
+          "text": "Which Indian TV superhero spins around very fast to turn into a hero?",
+          "options": [
+            "Shaktimaan",
+            "Krrish",
+            "Little Singham",
+            "Hanuman"
+          ],
+          "answer": 0,
+          "explanation": "Shaktimaan spins like a whirlwind and his gold and red costume appears. The show was very popular in the 1990s.",
+          "hint": "His name means 'a man with power'."
+        },
+        {
+          "code": "sup-ind-04",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧠",
+          "text": "In the comics, Chacha Chaudhary's brain is said to work faster than a...",
+          "options": [
+            "Computer",
+            "Horse",
+            "Rocket",
+            "Bicycle"
+          ],
+          "answer": 0,
+          "explanation": "The famous line says 'Chacha Chaudhary's brain works faster than a computer'. His strong friend is Sabu.",
+          "hint": "It is a machine that calculates."
+        },
+        {
+          "code": "sup-ind-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👮",
+          "text": "The cartoon 'Little Singham' is a child version of which police character from Hindi films?",
+          "options": [
+            "Singham",
+            "Dabangg",
+            "Sooryavanshi",
+            "Don"
+          ],
+          "answer": 0,
+          "explanation": "Little Singham is a small, brave boy who is inspired by Inspector Bajirao Singham.",
+          "hint": "The name has a lion in it."
+        },
+        {
+          "code": "sup-ind-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎮",
+          "text": "In the film Ra.One, what is the name of the hero who comes out of a video game?",
+          "options": [
+            "G.One",
+            "Mr. India",
+            "Krrish",
+            "Baahubali"
+          ],
+          "answer": 0,
+          "explanation": "G.One is the good hero who enters the real world from the game. Ra.One is the villain.",
+          "hint": "His name starts with G, and the villain's name starts with R."
+        },
+        {
+          "code": "sup-ind-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐒",
+          "text": "Which god gives superpowers to the hero in the 2024 Telugu film Hanu-Man?",
+          "options": [
+            "Hanuman",
+            "Shiva",
+            "Ganesha",
+            "Vishnu"
+          ],
+          "answer": 0,
+          "explanation": "In Hanu-Man, a young man gains powers connected to Lord Hanuman, known for his strength and devotion.",
+          "hint": "The film's title is a shortened form of his name."
+        },
+        {
+          "code": "sup-ind-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐍",
+          "text": "Which Indian comics publisher created the snake superhero Nagraj?",
+          "options": [
+            "Raj Comics",
+            "Amar Chitra Katha",
+            "Tinkle",
+            "Diamond Comics"
+          ],
+          "answer": 0,
+          "explanation": "Raj Comics created Nagraj, Doga and Super Commando Dhruva.",
+          "hint": "The company name starts with 'Raj'."
+        },
+        {
+          "code": "sup-ind-09",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "✏️",
+          "text": "Who created the Chhota Bheem series?",
+          "options": [
+            "Rajiv Chilaka",
+            "Anant Pai",
+            "Pran Kumar Sharma",
+            "Mayank Shekhar"
+          ],
+          "answer": 0,
+          "explanation": "Rajiv Chilaka of Green Gold Animation created Chhota Bheem, which first aired in 2008.",
+          "hint": "His initials are R. C."
+        },
+        {
+          "code": "sup-ind-10",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧭",
+          "text": "Which Indian actor played the role of the superhero G.One?",
+          "options": [
+            "Shah Rukh Khan",
+            "Salman Khan",
+            "Akshay Kumar",
+            "Ajay Devgn"
+          ],
+          "answer": 0,
+          "explanation": "Shah Rukh Khan played G.One in the 2011 film Ra.One.",
+          "hint": "He is called the Badshah of Bollywood."
+        }
+      ]
+    },
+    {
+      "slug": "villains-sidekicks",
+      "name": "Villains and Sidekicks",
+      "questions": [
+        {
+          "code": "sup-vil-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐦",
+          "text": "Who is Batman's famous young sidekick?",
+          "options": [
+            "Robin",
+            "Flash",
+            "Cyborg",
+            "Hawkeye"
+          ],
+          "answer": 0,
+          "explanation": "Robin, also known as Dick Grayson, is Batman's partner.",
+          "hint": "He is named after a red-breasted bird."
+        },
+        {
+          "code": "sup-vil-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🃏",
+          "text": "Which villain has a wide smile, green hair and loves playing tricks on Batman?",
+          "options": [
+            "The Joker",
+            "The Riddler",
+            "Two-Face",
+            "Bane"
+          ],
+          "answer": 0,
+          "explanation": "The Joker is Batman's most famous enemy.",
+          "hint": "His symbol is a playing card."
+        },
+        {
+          "code": "sup-vil-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💜",
+          "text": "Which purple villain collects the Infinity Stones in the Avengers movies?",
+          "options": [
+            "Thanos",
+            "Ultron",
+            "Hela",
+            "Red Skull"
+          ],
+          "answer": 0,
+          "explanation": "Thanos wants all six Infinity Stones to change the universe.",
+          "hint": "He wears a golden glove."
+        },
+        {
+          "code": "sup-vil-04",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "😈",
+          "text": "What do we call the bad characters who fight against superheroes?",
+          "options": [
+            "Villains",
+            "Sidekicks",
+            "Allies",
+            "Mentors"
+          ],
+          "answer": 0,
+          "explanation": "Villains are the opponents of heroes. A sidekick is a helper of the hero.",
+          "hint": "The opposite of 'heroes'."
+        },
+        {
+          "code": "sup-vil-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧑‍🔬",
+          "text": "Which bald genius is Superman's biggest enemy?",
+          "options": [
+            "Lex Luthor",
+            "Joker",
+            "Magneto",
+            "Loki"
+          ],
+          "answer": 0,
+          "explanation": "Lex Luthor is a brilliant, rich scientist who wants to defeat Superman.",
+          "hint": "His name has two L's at the start."
+        },
+        {
+          "code": "sup-vil-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧝",
+          "text": "Who is the trickster god and the adopted brother of Thor?",
+          "options": [
+            "Loki",
+            "Odin",
+            "Heimdall",
+            "Balder"
+          ],
+          "answer": 0,
+          "explanation": "Loki is the god of mischief. Odin raised him as a son alongside Thor.",
+          "hint": "He is also called the God of Mischief."
+        },
+        {
+          "code": "sup-vil-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🦎",
+          "text": "Which Spider-Man villain is a scientist who turns into a giant reptile?",
+          "options": [
+            "The Lizard",
+            "Venom",
+            "Green Goblin",
+            "Electro"
+          ],
+          "answer": 0,
+          "explanation": "Dr. Curt Connors becomes the Lizard after an experiment goes wrong.",
+          "hint": "It is a reptile name."
+        },
+        {
+          "code": "sup-vil-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⚔️",
+          "text": "Who is the main villain in the movie Black Panther (2018)?",
+          "options": [
+            "Killmonger",
+            "Ultron",
+            "Thanos",
+            "Hela"
+          ],
+          "answer": 0,
+          "explanation": "Erik Killmonger challenges T'Challa to take over the throne of Wakanda.",
+          "hint": "His name starts with 'Kill'."
+        },
+        {
+          "code": "sup-vil-09",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐧",
+          "text": "What is the real name of Batman's enemy, the Penguin?",
+          "options": [
+            "Oswald Cobblepot",
+            "Edward Nygma",
+            "Harvey Dent",
+            "Victor Fries"
+          ],
+          "answer": 0,
+          "explanation": "Oswald Cobblepot is the Penguin. Edward Nygma is the Riddler, Harvey Dent is Two-Face and Victor Fries is Mr. Freeze.",
+          "hint": "His last name has a 'Cobble' in it."
+        },
+        {
+          "code": "sup-vil-10",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧲",
+          "text": "Magneto, an X-Men villain, can control what?",
+          "options": [
+            "Magnetism and metal",
+            "Fire",
+            "Time",
+            "Plants"
+          ],
+          "answer": 0,
+          "explanation": "Magneto can move and shape metal objects using magnetic fields.",
+          "hint": "Think of his name and a fridge magnet."
+        }
+      ]
+    }
+  ]
+}

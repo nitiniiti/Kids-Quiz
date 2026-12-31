@@ -1,0 +1,342 @@
+{
+  "_readme": "Photo sources for the quiz. 'topics' are banner photos shown above every question of a topic. 'questions' are photos for one question. Run scripts/fetch-images.mjs to download them from Wikimedia Commons. Pin a specific photo with \"file\": \"File:Name.jpg\". Photos must not give away the answer.",
+  "topics": {
+    "science/solar-system": {
+      "search": "Solar System",
+      "alt": "The planets of the Solar System",
+      "match": "Solar System true color"
+    },
+    "science/human-body": {
+      "alt": "A model of the human body",
+      "file": "File:Human heart model.jpg"
+    },
+    "science/plants-animals": {
+      "alt": "A Bengal tiger",
+      "file": "File:Bengal tiger (Panthera tigris tigris) female 3.jpg"
+    },
+    "science/physics": {
+      "alt": "A Newton's cradle swinging",
+      "file": "File:Newtons Cradle.jpg"
+    },
+    "science/everyday-science": {
+      "alt": "A rainbow in the sky",
+      "file": "File:Grand Canyon Hopi Point with rainbow 2013.jpg"
+    },
+    "geography/earth-continents": {
+      "alt": "The Earth seen from space",
+      "file": "File:The Blue Marble, AS17-148-22727.jpg"
+    },
+    "geography/india": {
+      "alt": "India Gate in New Delhi",
+      "file": "File:India Gate, New Delhi.jpg"
+    },
+    "geography/countries-capitals": {
+      "alt": "The Eiffel Tower in Paris",
+      "file": "File:Paris - The Eiffel Tower in spring - 2307.jpg"
+    },
+    "geography/physical-geography": {
+      "alt": "Snowy mountains in the Himalayas",
+      "file": "File:Himalayas, Ama Dablam, Nepal.jpg"
+    },
+    "geography/maps-weather": {
+      "alt": "A compass on a map",
+      "file": "File:Compass on map.jpg"
+    },
+    "computer/computer-basics": {
+      "search": "computer motherboard",
+      "alt": "The circuit board inside a computer",
+      "match": "Computer motherboard 6.jpg"
+    },
+    "computer/internet-safety": {
+      "search": "padlock",
+      "alt": "A padlock on a laptop",
+      "match": "Padlock with chain"
+    },
+    "computer/coding-logic": {
+      "search": "programming code",
+      "alt": "Computer code on a screen",
+      "match": "Programming code.jpg"
+    },
+    "computer/software-os": {
+      "alt": "A laptop on a desk",
+      "file": "File:Laptop computer.jpeg"
+    },
+    "computer/ai-tech": {
+      "search": "robot",
+      "alt": "A humanoid robot",
+      "match": "VEX Robotics Competition Robot and Controller"
+    },
+    "maths/arithmetic": {
+      "search": "abacus",
+      "alt": "An abacus",
+      "match": "Abakus -- 2017 -- 0372"
+    },
+    "maths/fractions-decimals": {
+      "file": "File:Pizza-3007395.jpg",
+      "alt": "A pizza cut into slices"
+    },
+    "maths/geometry": {
+      "search": "tangram",
+      "alt": "Wooden blocks in different shapes",
+      "match": "Magnetic tangram"
+    },
+    "maths/money-time": {
+      "alt": "Indian rupee coins and notes",
+      "file": "File:₹2000 Indian Rupee Banknote.jpg"
+    },
+    "maths/patterns-numbers": {
+      "search": "Romanesco broccoli",
+      "alt": "A spiral shell pattern",
+      "match": "Brassica oleracea"
+    },
+    "movies/disney-pixar": {
+      "alt": "A fairy-tale castle",
+      "file": "File:Disneyland Sleeping Beauty Castle (13895388502).jpg"
+    },
+    "movies/bollywood-favourites": {
+      "alt": "Film City in Mumbai",
+      "file": "File:Bollywood-Dance.jpg"
+    },
+    "movies/hollywood-family": {
+      "alt": "The Hollywood sign",
+      "file": "File:Hollywood Sign.jpg"
+    },
+    "movies/characters-songs": {
+      "search": "concert stage",
+      "alt": "A singer on a stage",
+      "match": "Stage before the concert 01"
+    },
+    "movies/movie-magic": {
+      "search": "clapperboard",
+      "alt": "A clapperboard used on film sets"
+    },
+    "superheroes/marvel-heroes": {
+      "file": "File:Dr. Strange (30175130414).jpg",
+      "alt": "A person dressed as a superhero"
+    },
+    "superheroes/dc-heroes": {
+      "file": "File:Infinity Con, superhero cosplay.JPG",
+      "alt": "People dressed as superheroes"
+    },
+    "superheroes/powers-gadgets": {
+      "alt": "Lightning in the night sky",
+      "file": "File:Lightning Pritzerbe 01 (MK).jpg"
+    },
+    "superheroes/indian-heroes": {
+      "alt": "The Statue of Unity in India",
+      "file": "File:Full Length shot of The Statue of Unity.jpg"
+    },
+    "superheroes/villains-sidekicks": {
+      "alt": "A decorated mask",
+      "file": "File:Carnival mask.jpg"
+    },
+    "sports/cricket": {
+      "alt": "A cricket match",
+      "file": "File:Eden Gardens Kolkata.jpg"
+    },
+    "sports/football": {
+      "file": "File:Argentine - Portugal - Cristiano Ronaldo.jpg",
+      "alt": "Cristiano Ronaldo playing football for Portugal"
+    },
+    "sports/olympics": {
+      "alt": "The Olympic rings",
+      "file": "File:Olympic rings on the Eiffel Tower 2024 (21).jpg"
+    },
+    "sports/indian-sports-stars": {
+      "search": "Indian athletes",
+      "alt": "Neeraj Chopra throwing a javelin"
+    },
+    "sports/games-and-rules": {
+      "alt": "A basketball game",
+      "file": "File:Basketball hitting a basketball goal.jpg"
+    },
+    "history/ancient-civilizations": {
+      "file": "File:Colosseum of Rome, Italy.jpg",
+      "alt": "The Colosseum in Rome"
+    },
+    "history/indian-history": {
+      "file": "File:Red Fort -Delhi -Delhi -SSI 028.jpg",
+      "alt": "The Red Fort in Delhi"
+    },
+    "history/freedom-struggle": {
+      "search": "Sabarmati Ashram",
+      "alt": "Rashtrapati Bhavan in New Delhi"
+    },
+    "history/famous-personalities": {
+      "file": "File:Gandhi Tavistock July 2015-1.jpg",
+      "alt": "A statue of Mahatma Gandhi"
+    },
+    "history/inventions-discoveries": {
+      "file": "File:Lamp with lit incandescent light bulb and black background.jpg",
+      "alt": "A glowing light bulb"
+    },
+    "english/word-meanings": {
+      "file": "File:Compact Oxford English Dictionary 2.jpg",
+      "alt": "A thick English dictionary"
+    },
+    "english/synonyms-antonyms": {
+      "file": "File:Adult alphabet blocks. (31907021871).jpg",
+      "alt": "Alphabet letter blocks"
+    },
+    "english/grammar": {
+      "file": "File:Coloured chalk (cropped).JPG",
+      "alt": "A blackboard with chalk"
+    },
+    "english/spelling": {
+      "file": "File:IDEA word on wooden alphabet cube (53156933815).jpg",
+      "alt": "Wooden letter cubes spelling a word"
+    },
+    "english/idioms-stories": {
+      "file": "File:Eric Carle Museum of Picture Book Art, Amherst MA.jpg",
+      "alt": "A museum of children's picture books"
+    },
+    "logical-reasoning/number-patterns": {
+      "search": "sunflower seed head",
+      "alt": "A sunflower with a spiral pattern of seeds"
+    },
+    "logical-reasoning/visual-patterns": {
+      "file": "File:Kaleidoscope patterns IMG 20250430 081924 259.jpg",
+      "alt": "A colourful repeating pattern"
+    },
+    "logical-reasoning/riddles": {
+      "search": "Great Sphinx of Giza",
+      "alt": "The Great Sphinx",
+      "match": "Great Sphinx of Giza ("
+    },
+    "logical-reasoning/logic-puzzles": {
+      "search": "chess",
+      "alt": "Chess pieces on a board"
+    },
+    "logical-reasoning/odd-one-analogies": {
+      "file": "File:Assorted Fruits.jpg",
+      "alt": "A mix of fruits"
+    },
+    "animals-nature/mammals": {
+      "file": "File:African bush elephants (Loxodonta africana) female with six-week-old baby.jpg",
+      "alt": "Elephants in the wild"
+    },
+    "animals-nature/birds-insects": {
+      "file": "File:Portrait of an Indian peafowl.jpg",
+      "alt": "A peacock with its feathers"
+    },
+    "animals-nature/oceans-sea-life": {
+      "file": "File:Coral Reef.jpg",
+      "alt": "Fish swimming over a coral reef"
+    },
+    "animals-nature/habitats-nature": {
+      "search": "Serengeti",
+      "alt": "Animals on the savanna"
+    },
+    "animals-nature/amazing-facts": {
+      "file": "File:Nice chameleon portrait.jpg",
+      "alt": "A colourful chameleon"
+    },
+    "art-creativity/colours-drawing": {
+      "file": "File:Red and yellow paint palette.jpg",
+      "alt": "A painter's palette"
+    },
+    "art-creativity/artists-paintings": {
+      "search": "painter easel",
+      "alt": "People in an art gallery"
+    },
+    "art-creativity/music-instruments": {
+      "file": "File:Symphony orchestra ConcordOrchestra in Germany.jpg",
+      "alt": "An orchestra playing"
+    },
+    "art-creativity/dance-crafts": {
+      "file": "File:Kathak Indian classical dance.jpg",
+      "alt": "A classical dancer"
+    },
+    "art-creativity/design-creativity": {
+      "search": "colored pencils",
+      "alt": "Coloured pencils"
+    }
+  },
+  "questions": {
+    "geo-ind-05": {
+      "alt": "A white marble monument with a big dome",
+      "file": "File:Taj Mahal, Agra, India edit2.jpg"
+    },
+    "geo-cou-07": {
+      "alt": "The Great Pyramid with desert sand",
+      "file": "File:The Pyramids of Giza in Egypt.jpg"
+    },
+    "geo-cou-02": {
+      "search": "Statue of Liberty",
+      "alt": "A tall green statue holding a torch",
+      "match": "Statue of Liberty, NY.jpg"
+    },
+    "geo-phy-02": {
+      "alt": "Sand dunes in a big desert",
+      "file": "File:Sand dunes in the desert, Sahara Desert, Dakhla Oasis, Egypt.jpg"
+    },
+    "geo-phy-07": {
+      "alt": "A dense green rainforest",
+      "file": "File:Amazon rainforest treetops in Tena, Ecuador.jpg"
+    },
+    "geo-ind-08": {
+      "alt": "Camels in a sandy desert",
+      "file": "File:Thar Desert, India, Camels.jpg"
+    },
+    "sci-pa-07": {
+      "search": "tadpole swarm",
+      "alt": "Small tadpoles swimming in water",
+      "match": "Tadpole swarm (1)"
+    },
+    "sci-eve-02": {
+      "search": "rainbow Nam Khan",
+      "alt": "A rainbow in the sky",
+      "match": "Nam Khan"
+    },
+    "sci-eve-08": {
+      "alt": "White clouds in a blue sky",
+      "file": "File:White Cumulus Clouds against Blue Sky (4).jpg"
+    },
+    "sci-phy-10": {
+      "search": "bar magnet iron filings",
+      "alt": "Two bar magnets",
+      "match": "Metal shavings around bar magnet"
+    },
+    "sci-sol-06": {
+      "alt": "The full Moon in the night sky",
+      "file": "File:Full Moon Luc Viatour.jpg"
+    },
+    "mat-mon-02": {
+      "alt": "A round wall clock",
+      "file": "File:Clock face, St John's Kirk, Lochwinnoch.jpg"
+    },
+    "mat-mon-06": {
+      "alt": "Indian coins",
+      "file": "File:One Rupee Indian coins.JPG"
+    },
+    "geo-map-02": {
+      "alt": "Dark monsoon clouds",
+      "file": "File:Monsoon clouds over Chamundi hill.jpg"
+    },
+    "spo-foo-04": {
+      "alt": "Players on a football pitch",
+      "file": "File:Football match in Bariga Lagos Nigeria.jpg"
+    },
+    "spo-cri-01": {
+      "alt": "Players on a cricket field",
+      "file": "File:Cricket at Lord's (16545553043).jpg"
+    },
+    "spo-cri-10": {
+      "alt": "Stumps on a cricket pitch",
+      "file": "File:High Roding Cricket Club pitch and stumps 01.jpg"
+    },
+    "spo-gam-06": {
+      "alt": "A basketball court",
+      "file": "File:Public basketball court in Melbourne VIC Australia.jpg"
+    },
+    "spo-gam-10": {
+      "alt": "Players at a volleyball net",
+      "file": "File:Atlas Arena during volleyball match 2.jpg"
+    },
+    "spo-gam-05": {
+      "search": "kabaddi",
+      "alt": "Players in a kabaddi match",
+      "match": "Kabaddi match.jpg"
+    }
+  }
+}

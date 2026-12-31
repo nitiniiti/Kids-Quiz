@@ -1,0 +1,939 @@
+{
+  "subject": {
+    "slug": "sports",
+    "name": "Sports",
+    "emoji": "🏅",
+    "blurb": "Cricket, football and the Olympics", "category": "fun", "order": 2 },
+  "topics": [
+    {
+      "slug": "cricket",
+      "name": "Cricket",
+      "questions": [
+        {
+          "code": "spo-cri-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏏",
+          "text": "How many players are in one cricket team on the field?",
+          "options": [
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "answer": 2,
+          "explanation": "A cricket team has 11 players.",
+          "hint": "It is the same as in football."
+        },
+        {
+          "code": "spo-cri-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "6️⃣",
+          "text": "How many runs do you score when the ball crosses the boundary without bouncing?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "8"
+          ],
+          "answer": 2,
+          "explanation": "A ball that goes over the boundary on the full is a six. If it bounces first, it is a four.",
+          "hint": "It is the biggest score from one ball."
+        },
+        {
+          "code": "spo-cri-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🇮🇳",
+          "text": "Which Indian batsman is known as the 'Master Blaster'?",
+          "options": [
+            "Sachin Tendulkar",
+            "Rahul Dravid",
+            "Sourav Ganguly",
+            "Virat Kohli"
+          ],
+          "answer": 0,
+          "explanation": "Sachin Tendulkar scored 100 international centuries and is called the 'Master Blaster'.",
+          "hint": "His shirt number was 10."
+        },
+        {
+          "code": "spo-cri-04",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔴",
+          "text": "What colour is the ball used in traditional Test cricket?",
+          "options": [
+            "Red",
+            "White",
+            "Yellow",
+            "Blue"
+          ],
+          "answer": 0,
+          "explanation": "Test matches use a red ball. White balls are used in many one-day and T20 matches.",
+          "hint": "It is also the colour of a stop sign."
+        },
+        {
+          "code": "spo-cri-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔢",
+          "text": "How many balls are bowled in one over?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "8"
+          ],
+          "answer": 2,
+          "explanation": "One over has six legal balls.",
+          "hint": "It is the same number as a six."
+        },
+        {
+          "code": "spo-cri-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧊",
+          "text": "Which Indian cricketer is nicknamed 'Captain Cool'?",
+          "options": [
+            "M. S. Dhoni",
+            "Rohit Sharma",
+            "Kapil Dev",
+            "Yuvraj Singh"
+          ],
+          "answer": 0,
+          "explanation": "M. S. Dhoni earned the nickname because he stays calm in tough moments.",
+          "hint": "He led India to the 2011 World Cup win."
+        },
+        {
+          "code": "spo-cri-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏆",
+          "text": "What does IPL stand for?",
+          "options": [
+            "Indian Premier League",
+            "International Players League",
+            "Indian Pro Level",
+            "Inter-Pitch League"
+          ],
+          "answer": 0,
+          "explanation": "The Indian Premier League is a T20 cricket league that started in 2008.",
+          "hint": "The 'I' stands for the country."
+        },
+        {
+          "code": "spo-cri-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🥇",
+          "text": "Who captained India to its first Cricket World Cup win in 1983?",
+          "options": [
+            "Kapil Dev",
+            "Sunil Gavaskar",
+            "Mohinder Amarnath",
+            "Ravi Shastri"
+          ],
+          "answer": 0,
+          "explanation": "Kapil Dev led India to a surprise win over the West Indies at Lord's in 1983.",
+          "hint": "He was a famous all-rounder known as the 'Haryana Hurricane'."
+        },
+        {
+          "code": "spo-cri-09",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🦆",
+          "text": "In cricket, what is a 'duck'?",
+          "options": [
+            "A batter getting out for zero runs",
+            "A six",
+            "A wide ball",
+            "A fast bowler"
+          ],
+          "answer": 0,
+          "explanation": "A duck is when a batter is out without scoring. The zero looks like a duck's egg.",
+          "hint": "It is about the number zero."
+        },
+        {
+          "code": "spo-cri-10",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📏",
+          "text": "How long is a cricket pitch?",
+          "options": [
+            "15 yards",
+            "22 yards",
+            "30 yards",
+            "50 yards"
+          ],
+          "answer": 1,
+          "explanation": "The pitch is 22 yards (about 20 metres) long, between the two sets of stumps.",
+          "hint": "It is a little over 20 metres."
+        }
+      ]
+    },
+    {
+      "slug": "football",
+      "name": "Football",
+      "questions": [
+        {
+          "code": "spo-foo-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧤",
+          "text": "Which player is allowed to use their hands inside the penalty area?",
+          "options": [
+            "Goalkeeper",
+            "Striker",
+            "Defender",
+            "Midfielder"
+          ],
+          "answer": 0,
+          "explanation": "The goalkeeper can catch the ball with hands inside their own penalty area.",
+          "hint": "They wear gloves."
+        },
+        {
+          "code": "spo-foo-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🟥",
+          "text": "What colour card does a referee show to send a player off the pitch?",
+          "options": [
+            "Red",
+            "Yellow",
+            "Green",
+            "Blue"
+          ],
+          "answer": 0,
+          "explanation": "A red card means the player must leave the game. A yellow card is a warning.",
+          "hint": "It means stop."
+        },
+        {
+          "code": "spo-foo-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⏱️",
+          "text": "How many minutes does a standard football match last (without extra time)?",
+          "options": [
+            "60",
+            "75",
+            "90",
+            "120"
+          ],
+          "answer": 2,
+          "explanation": "A match has two halves of 45 minutes, so 90 minutes in total.",
+          "hint": "Two halves of 45."
+        },
+        {
+          "code": "spo-foo-04",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⚽",
+          "text": "How many players from one team are on the pitch in a football match?",
+          "options": [
+            "9",
+            "10",
+            "11",
+            "12"
+          ],
+          "answer": 2,
+          "explanation": "Each team plays with 11 players, including the goalkeeper.",
+          "hint": "One more than 10."
+        },
+        {
+          "code": "spo-foo-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🇧🇷",
+          "text": "Which country has won the most men's FIFA World Cups?",
+          "options": [
+            "Brazil",
+            "Germany",
+            "Argentina",
+            "Italy"
+          ],
+          "answer": 0,
+          "explanation": "Brazil has won the World Cup five times.",
+          "hint": "Pelé played for this country."
+        },
+        {
+          "code": "spo-foo-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🇦🇷",
+          "text": "Which country won the 2022 FIFA World Cup?",
+          "options": [
+            "France",
+            "Argentina",
+            "Brazil",
+            "Croatia"
+          ],
+          "answer": 1,
+          "explanation": "Argentina, led by Lionel Messi, beat France on penalties in the final in Qatar.",
+          "hint": "Lionel Messi captained the winners."
+        },
+        {
+          "code": "spo-foo-07", "hideBackdrop": true,
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "7️⃣",
+          "text": "Which footballer is known by the nickname 'CR7'?",
+          "options": [
+            "Cristiano Ronaldo",
+            "Neymar",
+            "Kylian Mbappé",
+            "Luis Suárez"
+          ],
+          "answer": 0,
+          "explanation": "CR7 stands for Cristiano Ronaldo and his shirt number 7.",
+          "hint": "The letters are his initials."
+        },
+        {
+          "code": "spo-foo-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏟️",
+          "text": "Which country hosted the 2022 FIFA World Cup?",
+          "options": [
+            "Qatar",
+            "Russia",
+            "Brazil",
+            "Japan"
+          ],
+          "answer": 0,
+          "explanation": "Qatar hosted the 2022 World Cup. It was held in November and December because of the hot summer.",
+          "hint": "It is a small country in the Middle East."
+        },
+        {
+          "code": "spo-foo-09",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📅",
+          "text": "In which year did Brazil win its fifth World Cup?",
+          "options": [
+            "1994",
+            "1998",
+            "2002",
+            "2006"
+          ],
+          "answer": 2,
+          "explanation": "Brazil won its fifth title in 2002, beating Germany in the final.",
+          "hint": "It was the first World Cup held in Asia."
+        },
+        {
+          "code": "spo-foo-10",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🇮🇳",
+          "text": "Who is India's all-time leading goal scorer in men's football?",
+          "options": [
+            "Sunil Chhetri",
+            "Bhaichung Bhutia",
+            "Sandesh Jhingan",
+            "I. M. Vijayan"
+          ],
+          "answer": 0,
+          "explanation": "Sunil Chhetri has scored more goals for India than anyone else.",
+          "hint": "He captained India for many years."
+        }
+      ]
+    },
+    {
+      "slug": "olympics",
+      "name": "Olympics",
+      "questions": [
+        {
+          "code": "spo-oly-01", "hideBackdrop": true,
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💍",
+          "text": "How many rings are there in the Olympic symbol?",
+          "options": [
+            "3",
+            "4",
+            "5",
+            "6"
+          ],
+          "answer": 2,
+          "explanation": "Five linked rings stand for the five inhabited continents joined in sport.",
+          "hint": "It is the number of fingers on one hand."
+        },
+        {
+          "code": "spo-oly-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🥇",
+          "text": "What medal is given for first place at the Olympics?",
+          "options": [
+            "Gold",
+            "Silver",
+            "Bronze",
+            "Platinum"
+          ],
+          "answer": 0,
+          "explanation": "Gold is for first place, silver for second and bronze for third.",
+          "hint": "It is the most valuable colour."
+        },
+        {
+          "code": "spo-oly-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📆",
+          "text": "How often are the Summer Olympic Games usually held?",
+          "options": [
+            "Every year",
+            "Every 2 years",
+            "Every 4 years",
+            "Every 10 years"
+          ],
+          "answer": 2,
+          "explanation": "The Summer Olympics are held every four years.",
+          "hint": "The same gap as a leap year."
+        },
+        {
+          "code": "spo-oly-04",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏃",
+          "text": "In which sport do athletes run a race of 100 metres to find the fastest person?",
+          "options": [
+            "Sprinting",
+            "Marathon",
+            "Swimming",
+            "Cycling"
+          ],
+          "answer": 0,
+          "explanation": "The 100 metres is a sprint race that decides who is the fastest runner.",
+          "hint": "It is a very short race."
+        },
+        {
+          "code": "spo-oly-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎯",
+          "text": "Which Indian athlete won gold in the javelin throw at the Tokyo Olympics?",
+          "options": [
+            "Neeraj Chopra",
+            "Bajrang Punia",
+            "Abhinav Bindra",
+            "Mirabai Chanu"
+          ],
+          "answer": 0,
+          "explanation": "Neeraj Chopra won India's first gold medal in athletics at the Olympics in Tokyo (held in 2021).",
+          "hint": "He throws a spear-like stick."
+        },
+        {
+          "code": "spo-oly-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⚡",
+          "text": "Who is the Jamaican sprinter famous for his world record in the 100 metres?",
+          "options": [
+            "Usain Bolt",
+            "Carl Lewis",
+            "Michael Phelps",
+            "Mo Farah"
+          ],
+          "answer": 0,
+          "explanation": "Usain Bolt ran the 100 metres in 9.58 seconds in 2009, which is still the world record.",
+          "hint": "He struck a famous lightning pose."
+        },
+        {
+          "code": "spo-oly-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🗼",
+          "text": "Which city hosted the 2024 Summer Olympics?",
+          "options": [
+            "Paris",
+            "Tokyo",
+            "London",
+            "Rio de Janeiro"
+          ],
+          "answer": 0,
+          "explanation": "Paris hosted the 2024 Summer Games.",
+          "hint": "The Eiffel Tower is in this city."
+        },
+        {
+          "code": "spo-oly-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔫",
+          "text": "In which year did Abhinav Bindra win India's first individual Olympic gold medal?",
+          "options": [
+            "2000",
+            "2004",
+            "2008",
+            "2012"
+          ],
+          "answer": 2,
+          "explanation": "Abhinav Bindra won gold in 10 m air rifle shooting at the 2008 Beijing Olympics.",
+          "hint": "It was in Beijing."
+        },
+        {
+          "code": "spo-oly-09",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏋️",
+          "text": "Who was the first Indian woman to win an Olympic medal, a bronze in weightlifting in 2000?",
+          "options": [
+            "Karnam Malleswari",
+            "Mary Kom",
+            "Saina Nehwal",
+            "P. V. Sindhu"
+          ],
+          "answer": 0,
+          "explanation": "Karnam Malleswari won bronze at the 2000 Sydney Olympics.",
+          "hint": "She won it in Sydney."
+        },
+        {
+          "code": "spo-oly-10",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📣",
+          "text": "The Olympic motto 'Citius, Altius, Fortius' means...",
+          "options": [
+            "Faster, Higher, Stronger",
+            "Peace, Love, Sport",
+            "Win, Play, Smile",
+            "Run, Jump, Throw"
+          ],
+          "answer": 0,
+          "explanation": "The Latin words mean 'Faster, Higher, Stronger'. A fourth word, 'Together', was added in 2021.",
+          "hint": "Three words about getting better."
+        }
+      ]
+    },
+    {
+      "slug": "indian-sports-stars",
+      "name": "Indian Sports Stars",
+      "questions": [
+        {
+          "code": "spo-ind-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏸",
+          "text": "Saina Nehwal is a famous Indian player of which sport?",
+          "options": [
+            "Badminton",
+            "Tennis",
+            "Hockey",
+            "Boxing"
+          ],
+          "answer": 0,
+          "explanation": "Saina Nehwal won an Olympic bronze medal in badminton in 2012.",
+          "hint": "It is played with a shuttlecock."
+        },
+        {
+          "code": "spo-ind-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🥊",
+          "text": "Mary Kom is a famous Indian champion in which sport?",
+          "options": [
+            "Boxing",
+            "Cricket",
+            "Chess",
+            "Archery"
+          ],
+          "answer": 0,
+          "explanation": "Mary Kom won the World Boxing Championships six times and an Olympic bronze medal.",
+          "hint": "She wears gloves."
+        },
+        {
+          "code": "spo-ind-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👑",
+          "text": "Virat Kohli is a famous Indian player in which sport?",
+          "options": [
+            "Cricket",
+            "Football",
+            "Tennis",
+            "Wrestling"
+          ],
+          "answer": 0,
+          "explanation": "Virat Kohli is one of India's best batters and a former captain.",
+          "hint": "He uses a bat."
+        },
+        {
+          "code": "spo-ind-04",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏑",
+          "text": "Major Dhyan Chand is a legend of which Indian sport?",
+          "options": [
+            "Hockey",
+            "Cricket",
+            "Kabaddi",
+            "Football"
+          ],
+          "answer": 0,
+          "explanation": "Dhyan Chand was a hockey wizard who helped India win Olympic gold medals. National Sports Day, 29 August, is his birthday.",
+          "hint": "It is played with sticks and a ball on a field."
+        },
+        {
+          "code": "spo-ind-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🥈",
+          "text": "Which Indian shuttler won silver at the 2016 Rio Olympics and bronze at Tokyo 2020?",
+          "options": [
+            "P. V. Sindhu",
+            "Saina Nehwal",
+            "Jwala Gutta",
+            "Ashwini Ponnappa"
+          ],
+          "answer": 0,
+          "explanation": "P. V. Sindhu is the first Indian woman to win two Olympic medals.",
+          "hint": "Her initials are P. V."
+        },
+        {
+          "code": "spo-ind-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "♟️",
+          "text": "Who is the five-time World Chess Champion from India?",
+          "options": [
+            "Viswanathan Anand",
+            "D. Gukesh",
+            "Praggnanandhaa",
+            "Vidit Gujrathi"
+          ],
+          "answer": 0,
+          "explanation": "Viswanathan Anand, nicknamed the 'Tiger of Madras', was World Champion five times.",
+          "hint": "He is called Vishy."
+        },
+        {
+          "code": "spo-ind-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏃‍♂️",
+          "text": "Which Indian sprinter was known as 'The Flying Sikh'?",
+          "options": [
+            "Milkha Singh",
+            "P. T. Usha",
+            "Dutee Chand",
+            "Hima Das"
+          ],
+          "answer": 0,
+          "explanation": "Milkha Singh was a champion runner and got his nickname for his speed.",
+          "hint": "He is the hero of the film Bhaag Milkha Bhaag."
+        },
+        {
+          "code": "spo-ind-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "♟️",
+          "text": "Who became the youngest World Chess Champion in history in 2024?",
+          "options": [
+            "D. Gukesh",
+            "Magnus Carlsen",
+            "Praggnanandhaa",
+            "Arjun Erigaisi"
+          ],
+          "answer": 0,
+          "explanation": "D. Gukesh won the World Chess Championship in December 2024 at the age of 18.",
+          "hint": "He is from Chennai."
+        },
+        {
+          "code": "spo-ind-09",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🤼‍♀️",
+          "text": "Who was the first Indian woman wrestler to win an Olympic medal (bronze, Rio 2016)?",
+          "options": [
+            "Sakshi Malik",
+            "Vinesh Phogat",
+            "Geeta Phogat",
+            "Babita Kumari"
+          ],
+          "answer": 0,
+          "explanation": "Sakshi Malik won bronze in the 58 kg freestyle wrestling event at the 2016 Rio Olympics.",
+          "hint": "Her initials are S. M."
+        },
+        {
+          "code": "spo-ind-10",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎾",
+          "text": "Which Indian tennis player won an Olympic bronze medal at Atlanta 1996?",
+          "options": [
+            "Leander Paes",
+            "Mahesh Bhupathi",
+            "Sania Mirza",
+            "Rohan Bopanna"
+          ],
+          "answer": 0,
+          "explanation": "Leander Paes won bronze in singles tennis at the 1996 Atlanta Olympics.",
+          "hint": "His initials are L. P."
+        }
+      ]
+    },
+    {
+      "slug": "games-and-rules",
+      "name": "Games and Rules",
+      "questions": [
+        {
+          "code": "spo-gam-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏸",
+          "text": "In which sport do players hit a shuttlecock over a net?",
+          "options": [
+            "Badminton",
+            "Tennis",
+            "Squash",
+            "Table tennis"
+          ],
+          "answer": 0,
+          "explanation": "Badminton is played with rackets and a feathered shuttlecock.",
+          "hint": "The object looks like a small feathered cone."
+        },
+        {
+          "code": "spo-gam-02", "hideBackdrop": true,
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏀",
+          "text": "In which sport can you score a 'slam dunk'?",
+          "options": [
+            "Basketball",
+            "Volleyball",
+            "Rugby",
+            "Baseball"
+          ],
+          "answer": 0,
+          "explanation": "A slam dunk is when a player jumps and pushes the ball down through the hoop.",
+          "hint": "The hoop is high above the ground."
+        },
+        {
+          "code": "spo-gam-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎾",
+          "text": "At Wimbledon, players hit a ball over a net on what surface?",
+          "options": [
+            "Grass",
+            "Sand",
+            "Ice",
+            "Wood"
+          ],
+          "answer": 0,
+          "explanation": "Wimbledon is a tennis tournament played on grass courts in London.",
+          "hint": "The courts are green."
+        },
+        {
+          "code": "spo-gam-04",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏒",
+          "text": "Which sport is played on ice with sticks and a puck?",
+          "options": [
+            "Ice hockey",
+            "Curling",
+            "Cricket",
+            "Golf"
+          ],
+          "answer": 0,
+          "explanation": "Ice hockey players skate and hit a small rubber disc called a puck into the goal.",
+          "hint": "A puck is not a ball."
+        },
+        {
+          "code": "spo-gam-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🤼",
+          "text": "How many players from a kabaddi team are on the mat at one time?",
+          "options": [
+            "5",
+            "7",
+            "9",
+            "11"
+          ],
+          "answer": 1,
+          "explanation": "Kabaddi has 7 players per team on the mat, with a few substitutes outside.",
+          "hint": "The number of days in a week."
+        },
+        {
+          "code": "spo-gam-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "3️⃣",
+          "text": "In basketball, how many points is a shot from behind the three-point line worth?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "answer": 2,
+          "explanation": "A shot from outside the arc is worth three points. A normal basket is two points and a free throw is one.",
+          "hint": "It is in the name of the line."
+        },
+        {
+          "code": "spo-gam-07",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏀",
+          "text": "How many players from one team are on the court in basketball?",
+          "options": [
+            "4",
+            "5",
+            "6",
+            "7"
+          ],
+          "answer": 1,
+          "explanation": "Each basketball team has 5 players on the court at a time.",
+          "hint": "Count the fingers on one hand."
+        },
+        {
+          "code": "spo-gam-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⛳",
+          "text": "In golf, what is it called when you finish a hole one shot under par?",
+          "options": [
+            "Birdie",
+            "Eagle",
+            "Bogey",
+            "Albatross"
+          ],
+          "answer": 0,
+          "explanation": "A birdie is one under par. An eagle is two under, and a bogey is one over.",
+          "hint": "It is named after a small flying animal."
+        },
+        {
+          "code": "spo-gam-09",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🥋",
+          "text": "In which country did the martial art judo begin?",
+          "options": [
+            "Japan",
+            "China",
+            "Korea",
+            "India"
+          ],
+          "answer": 0,
+          "explanation": "Judo was created in Japan by Jigoro Kano in 1882.",
+          "hint": "Sushi comes from this country too."
+        },
+        {
+          "code": "spo-gam-10",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏐",
+          "text": "How many players from one team are on the court in volleyball?",
+          "options": [
+            "5",
+            "6",
+            "7",
+            "8"
+          ],
+          "answer": 1,
+          "explanation": "Each volleyball team has 6 players on the court.",
+          "hint": "Three at the front and three at the back."
+        }
+      ]
+    }
+  ]
+}
