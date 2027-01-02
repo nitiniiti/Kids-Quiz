@@ -2,7 +2,7 @@
 
 A web quiz app for children aged 3 to 12. A child creates a profile, picks a subject and a level, answers a 10-question quiz with instant explanations, earns a medal, and sees a report on what they know and what to improve. Every result is saved, and the next quiz in a subject leans towards the topics the child finds hard.
 
-Twelve subjects in four tabs. **Learn**: Computer, Mathematics, Science, Geography, History, English. **Think**: Logical Reasoning. **Explore**: Animals & Nature, Art & Creativity. **Have Fun**: Movies, Sports, Super Heroes. Levels: Low, Medium, High.
+Twenty-three subjects in five tabs. **Learn**: Computer, Mathematics, Science, Geography, History, English, Environment, India & Culture, Money & Finance. **Think**: Logical Reasoning, General Knowledge. **Explore**: Animals & Nature, Art & Creativity, Space & Astronomy, Inventions & Discoveries. **Have Fun**: Movies, Sports, Super Heroes, Music & Entertainment. **Good Habits**: Health & Hygiene, Good Manners & Values, Responsibility & Time, Digital Safety. Levels: Low, Medium, High.
 
 Stack: Next.js (App Router) + React + TypeScript, Tailwind CSS, PostgreSQL (`pg`, no ORM).
 
@@ -30,7 +30,7 @@ For production use `npm run build` first, then `npm run start`.
 
 - Kid profile: name, age, unique username, optional date of birth (age is then computed), avatar, optional 4-digit PIN.
 - Sign in with username (and PIN if set). No email or phone is collected.
-- Twelve subjects in four tabs, 5 topics each and 600 questions (50 per subject: 20 Low, 15 Medium, 15 High). See `content/`.
+- Twenty-three subjects in five tabs, 5 topics each and 1,040 questions (50 per subject for the first 12, 40 for the newer 11). See `content/`.
 - Real photos: each topic has a banner photo and some questions have their own, with credits on a Photo credits page. Subjects have colourful picture tiles, which you can replace with your own illustrations.
 - The child picks Low, Medium or High before each quiz. Only questions of that level are asked.
 - Every attempt is a fresh random set that favours unseen questions. Question order and answer choices are shuffled.

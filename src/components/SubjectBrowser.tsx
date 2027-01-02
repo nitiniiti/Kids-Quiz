@@ -28,9 +28,20 @@ const BG: Record<string, string> = {
   movies: "from-rose-100 to-rose-50",
   superheroes: "from-red-100 to-orange-50",
   sports: "from-lime-100 to-lime-50",
+  "space-astronomy": "from-indigo-100 to-slate-50",
+  environment: "from-emerald-100 to-green-50",
+  "inventions-discoveries": "from-yellow-100 to-orange-50",
+  "india-culture": "from-orange-100 to-green-50",
+  "general-knowledge": "from-cyan-100 to-blue-50",
+  "money-finance": "from-emerald-100 to-yellow-50",
+  "health-hygiene": "from-sky-100 to-emerald-50",
+  "manners-values": "from-pink-100 to-amber-50",
+  "responsibility-time": "from-orange-100 to-yellow-50",
+  "digital-safety": "from-indigo-100 to-cyan-50",
+  "music-entertainment": "from-fuchsia-100 to-indigo-50",
 };
 
-/** Four tabs (Learn, Think, Explore, Have Fun). Each tab shows its own subjects. */
+/** Five tabs (Learn, Think, Explore, Have Fun, Good Habits). Each tab shows its own subjects. */
 export default function SubjectBrowser({
   subjects,
   suggested,
@@ -60,7 +71,7 @@ export default function SubjectBrowser({
 
   return (
     <div className="flex flex-col gap-4">
-      <div role="tablist" aria-label="Quiz categories" className="grid grid-cols-4 gap-1.5 rounded-3xl bg-white/70 p-1.5 shadow-inner sm:gap-2 sm:p-2">
+      <div role="tablist" aria-label="Quiz categories" className="grid grid-cols-5 gap-1 sm:gap-2 rounded-3xl bg-white/70 p-1.5 shadow-inner sm:gap-2 sm:p-2">
         {tabs.map((t, i) => {
           const selected = t.id === active;
           return (

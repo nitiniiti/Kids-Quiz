@@ -12,7 +12,7 @@ Positioning: a personal learning companion, not an exam.
 | --- | --- |
 | Profile | Name (required), age (required), username (required, unique, case-insensitive), date of birth (optional), avatar, optional 4-digit PIN. |
 | Age | If date of birth is given, age is computed from it on every read. Otherwise the stored age is used and `age_updated_at` records when it was set. Age must be 3 to 12. The question bank is written for ages 8 to 12 (see section 10). |
-| Subjects | 12 subjects in four groups, shown as tabs on the Quizzes page. **Learn**: Computer, Mathematics, Science, Geography, History, English. **Think**: Logical Reasoning. **Explore**: Animals & Nature, Art & Creativity. **Have Fun**: Movies, Sports, Super Heroes. |
+| Subjects | 23 subjects in five groups, shown as tabs on the Quizzes page. **Learn**: Computer, Mathematics, Science, Geography, History, English, Environment, India & Culture, Money & Finance. **Think**: Logical Reasoning, General Knowledge. **Explore**: Animals & Nature, Art & Creativity, Space & Astronomy, Inventions & Discoveries. **Have Fun**: Movies, Sports, Super Heroes, Music & Entertainment. **Good Habits**: Health & Hygiene, Good Manners & Values, Responsibility & Time, Digital Safety. |
 | Photos | Every topic has a banner photo above its questions, and some questions have their own photo. Photos are real, freely licensed photographs with a credit line and a Photo credits page. A banner is hidden on a question where it would give away the answer. |
 | Levels | The child picks **Low**, **Medium** or **High** for each quiz. Only questions of that level are asked. Age sets the suggested level: 3-9 start on Low, 10-12 on Medium. Any child can pick any level. |
 | Quiz | 10 questions, one at a time, no time limit, instant feedback with an explanation. |
@@ -32,7 +32,7 @@ Guardian accounts and parent dashboard, admin portal for content, matching/order
 
 1. **Home**: sign in with username (+ PIN) or "Create my profile".
 2. **Create profile**: avatar, name, username, age or birthday, optional PIN. Signs the child in.
-3. **Subjects**: a row of four tabs (Learn, Think, Explore, Have Fun). The chosen tab shows its subjects as cards, each with a picture tile and a Low / Medium / High selector (the suggested level is preselected) and "Start quiz". A level the child has already finished shows a tick, plus the best medal won at that level (Gold, Silver or Bronze). A level finished with no medal shows only the tick. Levels not taken look unchanged. The header always shows the hint balance.
+3. **Subjects**: a row of five tabs (Learn, Think, Explore, Have Fun, Good Habits). The chosen tab shows its subjects as cards, each with a picture tile and a Low / Medium / High selector (the suggested level is preselected) and "Start quiz". A level the child has already finished shows a tick, plus the best medal won at that level (Gold, Silver or Bronze). A level finished with no medal shows only the tick. Levels not taken look unchanged. The header always shows the hint balance.
 4. **Quiz**: progress bar, question, choices. "Use a hint (N left)" shows the hint and spends one. At 0 hints the button is replaced by a note on how to earn more. After choosing, the answer is locked, the correct choice is highlighted, and an explanation appears. **Previous**, **Next** and **Skip** buttons let the child move around, and a row of numbered dots jumps to any question (green correct, red wrong, white not answered). A skipped question can be answered later. Finishing with unanswered questions asks for confirmation; those questions score no points and are shown as "Skipped" in the results. Answered questions cannot be changed.
 5. **Results**: medal, hints earned, score, topic bars, strengths, improvements, next mission, wrong-answer review, and buttons to play again, try the next level up, or (after no medal) the level below.
 6. **Progress**: accumulated view across quizzes.
@@ -58,7 +58,7 @@ Accuracy labels (for the current quiz, not the child): 85+ Excellent, 70-84 Good
 
 ## 6. Content
 
-12 subjects x 5 topics x 10 questions = 600 questions. Each subject has 20 Low, 15 Medium and 15 High questions (at least 10 per level are needed to build a quiz). See [CONTENT-GUIDE.md](CONTENT-GUIDE.md).
+23 subjects with 5 topics each and 1,040 questions. The 12 first subjects have 50 questions (20 Low, 15 Medium, 15 High). The 7 newer subjects (Space & Astronomy, Environment, Inventions & Discoveries, India & Culture, General Knowledge, Money & Finance, Music & Entertainment) have 40 each (14 Low, 13 Medium, 13 High). Each subject has 20 Low, 15 Medium and 15 High questions (at least 10 per level are needed to build a quiz). See [CONTENT-GUIDE.md](CONTENT-GUIDE.md).
 
 Movies mixes Bollywood and Hollywood and sticks to family-friendly titles.
 
@@ -74,7 +74,7 @@ Defined in [ARCHITECTURE.md](ARCHITECTURE.md#quiz-selection).
 ## 8. Acceptance criteria
 
 - [x] Profile validation covers age range, duplicate username and PIN format.
-- [x] Twelve subjects in four tabs, each able to produce a 10-question quiz at each of the three levels.
+- [x] Twenty-three subjects in five tabs, each able to produce a 10-question quiz at each of the three levels.
 - [x] Every subject sits in the tab it belongs to, and tabs are buttons, not a dropdown.
 - [x] The chosen level controls which questions appear.
 - [x] Each attempt differs from the last, preferring unseen questions, with shuffled order and answer choices.

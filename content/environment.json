@@ -1,0 +1,762 @@
+{
+  "subject": {
+    "slug": "environment",
+    "name": "Environment",
+    "emoji": "🌱",
+    "blurb": "Climate, pollution, recycling and sustainability",
+    "category": "learn",
+    "order": 7
+  },
+  "topics": [
+    {
+      "slug": "climate-weather",
+      "name": "Climate and Weather",
+      "questions": [
+        {
+          "code": "env-cli-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌡️",
+          "text": "What do we call the slow rise in the Earth's average temperature?",
+          "options": [
+            "Global warming",
+            "Global cooling",
+            "Monsoon",
+            "Sunrise"
+          ],
+          "answer": 0,
+          "explanation": "Global warming means the Earth is getting warmer, mostly because burning coal, oil and gas adds gases that trap heat.",
+          "hint": "The planet is getting hotter."
+        },
+        {
+          "code": "env-cli-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧊",
+          "text": "What melts as the Earth gets warmer, making sea levels rise?",
+          "options": [
+            "Glaciers and ice caps",
+            "Rivers",
+            "Clouds",
+            "Mountains"
+          ],
+          "answer": 0,
+          "explanation": "Melting ice from glaciers and the poles flows into the sea and raises the water level.",
+          "hint": "Polar bears live on it."
+        },
+        {
+          "code": "env-cli-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌳",
+          "text": "Which gas do trees take in that also adds to global warming when it builds up in the air?",
+          "options": [
+            "Carbon dioxide",
+            "Oxygen",
+            "Helium",
+            "Nitrogen"
+          ],
+          "answer": 0,
+          "explanation": "Trees take in carbon dioxide and store the carbon, which helps slow global warming.",
+          "hint": "We breathe it out."
+        },
+        {
+          "code": "env-cli-04",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏡",
+          "text": "What is the 'greenhouse effect'?",
+          "options": [
+            "Gases in the air trap the Sun's heat",
+            "Plants growing in a glass house",
+            "Green paint on walls",
+            "Rain on plants"
+          ],
+          "answer": 0,
+          "explanation": "Greenhouse gases work like the glass of a greenhouse, trapping heat. A little is good, but too much warms the planet too much.",
+          "hint": "Think of a glass greenhouse that stays warm."
+        },
+        {
+          "code": "env-cli-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🚗",
+          "text": "Which of these is a greenhouse gas?",
+          "options": [
+            "Methane",
+            "Helium",
+            "Neon",
+            "Argon"
+          ],
+          "answer": 0,
+          "explanation": "Methane and carbon dioxide are greenhouse gases. Cattle, rice fields and rubbish dumps produce methane.",
+          "hint": "Cows and landfills produce it."
+        },
+        {
+          "code": "env-cli-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌊",
+          "text": "Which is a likely effect of climate change?",
+          "options": [
+            "More heatwaves, floods and droughts",
+            "Shorter summers everywhere",
+            "Colder oceans",
+            "Fewer storms everywhere"
+          ],
+          "answer": 0,
+          "explanation": "A warmer planet makes extreme weather, such as heatwaves, heavy rain and long dry spells, more common.",
+          "hint": "Weather gets more extreme."
+        },
+        {
+          "code": "env-cli-07",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🛡️",
+          "text": "Which layer of the atmosphere protects us from the Sun's harmful ultraviolet rays?",
+          "options": [
+            "The ozone layer",
+            "The clouds",
+            "The ionosphere only",
+            "The troposphere"
+          ],
+          "answer": 0,
+          "explanation": "The ozone layer absorbs most of the Sun's harmful UV light. Countries agreed to stop using chemicals that damaged it.",
+          "hint": "It is made of a form of oxygen called O3."
+        },
+        {
+          "code": "env-cli-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🤝",
+          "text": "Which international agreement from 2015 aims to keep global warming well below 2 degrees?",
+          "options": [
+            "The Paris Agreement",
+            "The Oslo Plan",
+            "The Geneva Pact",
+            "The Delhi Declaration"
+          ],
+          "answer": 0,
+          "explanation": "Almost every country signed the Paris Agreement, promising to cut the gases that cause warming.",
+          "hint": "It is named after a European capital."
+        }
+      ]
+    },
+    {
+      "slug": "pollution",
+      "name": "Pollution",
+      "questions": [
+        {
+          "code": "env-pol-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏭",
+          "text": "Which of these adds smoke and dirty gases to the air?",
+          "options": [
+            "Factories and vehicles",
+            "Trees",
+            "Bicycles",
+            "Rainwater"
+          ],
+          "answer": 0,
+          "explanation": "Factories and vehicles that burn fuel release smoke and gases that cause air pollution.",
+          "hint": "They burn fuel."
+        },
+        {
+          "code": "env-pol-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🚯",
+          "text": "Which of these pollutes a river?",
+          "options": [
+            "Throwing rubbish into it",
+            "Planting trees beside it",
+            "Fish living in it",
+            "Clean rain"
+          ],
+          "answer": 0,
+          "explanation": "Rubbish, chemicals and sewage in rivers harm fish, plants and people who use the water.",
+          "hint": "Never do it."
+        },
+        {
+          "code": "env-pol-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📢",
+          "text": "Very loud horns and machines cause which kind of pollution?",
+          "options": [
+            "Noise pollution",
+            "Water pollution",
+            "Soil pollution",
+            "Light pollution"
+          ],
+          "answer": 0,
+          "explanation": "Too much loud noise can harm hearing and make people and animals stressed.",
+          "hint": "You hear it."
+        },
+        {
+          "code": "env-pol-04",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌫️",
+          "text": "What is smog?",
+          "options": [
+            "A mix of smoke and fog",
+            "Only fog",
+            "Only dust",
+            "A kind of cloud above mountains"
+          ],
+          "answer": 0,
+          "explanation": "The word 'smog' joins 'smoke' and 'fog'. It forms over cities with a lot of smoke and car fumes.",
+          "hint": "It is a mix of two words."
+        },
+        {
+          "code": "env-pol-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌧️",
+          "text": "What causes acid rain?",
+          "options": [
+            "Gases from burning coal and oil mixing with rain",
+            "Too many clouds",
+            "Salt from the sea",
+            "Lightning"
+          ],
+          "answer": 0,
+          "explanation": "Gases such as sulphur dioxide dissolve in rain and make it acidic. It can damage buildings, forests and lakes.",
+          "hint": "It comes from burning fuels."
+        },
+        {
+          "code": "env-pol-06",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏞️",
+          "text": "Which Indian river is the focus of the 'Namami Gange' clean-up programme?",
+          "options": [
+            "The Ganga",
+            "The Godavari",
+            "The Narmada",
+            "The Kaveri"
+          ],
+          "answer": 0,
+          "explanation": "Namami Gange is a government mission started in 2014 to clean the river Ganga and stop pollution.",
+          "hint": "It flows through Varanasi."
+        },
+        {
+          "code": "env-pol-07",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧪",
+          "text": "What are very tiny pieces of plastic, smaller than 5 millimetres, called?",
+          "options": [
+            "Microplastics",
+            "Nano-metals",
+            "Micro-sand",
+            "Plastic seeds only"
+          ],
+          "answer": 0,
+          "explanation": "Microplastics come from broken-down plastic waste. They are now found in oceans, soil and even the food chain.",
+          "hint": "'Micro' means very small."
+        },
+        {
+          "code": "env-pol-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔌",
+          "text": "Which kind of vehicle gives out no smoke from its tailpipe?",
+          "options": [
+            "An electric vehicle",
+            "A diesel bus",
+            "A petrol car",
+            "A steam engine"
+          ],
+          "answer": 0,
+          "explanation": "An electric vehicle has no tailpipe exhaust. It is cleaner still when the electricity comes from sun or wind.",
+          "hint": "It runs on a battery."
+        }
+      ]
+    },
+    {
+      "slug": "recycling-waste",
+      "name": "Recycling and Waste",
+      "questions": [
+        {
+          "code": "env-rec-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "♻️",
+          "text": "What are the three R's of waste?",
+          "options": [
+            "Reduce, Reuse, Recycle",
+            "Read, Run, Rest",
+            "Repair, Rent, Refill only",
+            "Rain, River, Rock"
+          ],
+          "answer": 0,
+          "explanation": "Use less (reduce), use things again (reuse), and turn old things into new ones (recycle).",
+          "hint": "They all start with 'Re' or 'R'."
+        },
+        {
+          "code": "env-rec-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🟢",
+          "text": "In India, the green dustbin is usually for which kind of waste?",
+          "options": [
+            "Wet waste like food scraps",
+            "Plastic bottles",
+            "Glass",
+            "Batteries"
+          ],
+          "answer": 0,
+          "explanation": "Green is for wet waste, such as vegetable peels. The blue bin is for dry waste such as paper and plastic.",
+          "hint": "Think of kitchen leftovers."
+        },
+        {
+          "code": "env-rec-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍾",
+          "text": "Which of these can be recycled again and again?",
+          "options": [
+            "Glass bottles",
+            "Used tissues",
+            "Banana peel",
+            "Broken toys with batteries inside"
+          ],
+          "answer": 0,
+          "explanation": "Glass can be melted and made into new glass many times without losing quality.",
+          "hint": "It is see-through."
+        },
+        {
+          "code": "env-rec-04",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🥬",
+          "text": "What can we make from vegetable peels and leaves to help plants grow?",
+          "options": [
+            "Compost",
+            "Plastic",
+            "Petrol",
+            "Glass"
+          ],
+          "answer": 0,
+          "explanation": "Compost is rotted plant waste that makes soil rich and healthy.",
+          "hint": "It is like natural plant food."
+        },
+        {
+          "code": "env-rec-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🛍️",
+          "text": "Which is better for the environment?",
+          "options": [
+            "A cloth bag you can use again",
+            "A new plastic bag each time",
+            "A paper cup every day",
+            "A foam box"
+          ],
+          "answer": 0,
+          "explanation": "A reusable cloth bag replaces hundreds of single-use bags.",
+          "hint": "You can use it again and again."
+        },
+        {
+          "code": "env-rec-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⌛",
+          "text": "About how long can a plastic bottle take to break down in nature?",
+          "options": [
+            "Hundreds of years",
+            "A few days",
+            "About one week",
+            "About one month"
+          ],
+          "answer": 0,
+          "explanation": "Plastic does not rot like food. A bottle can last for hundreds of years.",
+          "hint": "Much longer than your lifetime."
+        },
+        {
+          "code": "env-rec-07",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📱",
+          "text": "What is 'e-waste'?",
+          "options": [
+            "Old or broken electronic items",
+            "Waste made of eggs",
+            "Electric energy",
+            "Email spam"
+          ],
+          "answer": 0,
+          "explanation": "Old phones, chargers and computers are e-waste. They hold useful metals but also harmful materials, so they should go to special collection points.",
+          "hint": "The 'e' is for electronic."
+        },
+        {
+          "code": "env-rec-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍃",
+          "text": "What does 'biodegradable' mean?",
+          "options": [
+            "It can be broken down naturally by living things",
+            "It can never be thrown away",
+            "It is made of glass",
+            "It is very shiny"
+          ],
+          "answer": 0,
+          "explanation": "Biodegradable things, like paper and leaves, are broken down by bacteria and fungi. Plastic is not.",
+          "hint": "'Bio' means life."
+        }
+      ]
+    },
+    {
+      "slug": "water-energy",
+      "name": "Water and Energy",
+      "questions": [
+        {
+          "code": "env-wat-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "☀️",
+          "text": "Which energy comes from sunlight?",
+          "options": [
+            "Solar energy",
+            "Coal energy",
+            "Wind energy",
+            "Nuclear energy"
+          ],
+          "answer": 0,
+          "explanation": "Solar panels turn sunlight into electricity. India has lots of sunshine.",
+          "hint": "'Solar' is about the Sun."
+        },
+        {
+          "code": "env-wat-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🚰",
+          "text": "What should you do if you see a dripping tap?",
+          "options": [
+            "Close it tightly or tell an adult",
+            "Leave it running",
+            "Put a bucket and ignore it",
+            "Open it more"
+          ],
+          "answer": 0,
+          "explanation": "A dripping tap can waste thousands of litres of water in a year.",
+          "hint": "Stop the water from being wasted."
+        },
+        {
+          "code": "env-wat-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌬️",
+          "text": "What big machines turn wind into electricity?",
+          "options": [
+            "Wind turbines",
+            "Water wheels",
+            "Solar panels",
+            "Generators with petrol"
+          ],
+          "answer": 0,
+          "explanation": "The wind spins the blades of a turbine, and a generator makes electricity.",
+          "hint": "They have tall towers and big blades."
+        },
+        {
+          "code": "env-wat-04",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "♾️",
+          "text": "Which of these will never run out?",
+          "options": [
+            "Sunlight",
+            "Coal",
+            "Petrol",
+            "Natural gas"
+          ],
+          "answer": 0,
+          "explanation": "Sunlight, wind and flowing water are renewable. Coal, oil and gas take millions of years to form.",
+          "hint": "It shines every day."
+        },
+        {
+          "code": "env-wat-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💧",
+          "text": "About how much of the Earth's water is fresh water we can drink?",
+          "options": [
+            "About 3 percent",
+            "About 50 percent",
+            "About 90 percent",
+            "About 30 percent"
+          ],
+          "answer": 0,
+          "explanation": "Most water is salty seawater. Only around 3 percent is fresh, and much of that is frozen.",
+          "hint": "It is a tiny amount."
+        },
+        {
+          "code": "env-wat-06",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏠",
+          "text": "What is it called when we collect and store rainwater for later use?",
+          "options": [
+            "Rainwater harvesting",
+            "Water mining",
+            "Cloud seeding",
+            "Flood planning"
+          ],
+          "answer": 0,
+          "explanation": "Rainwater harvesting catches rain from roofs and stores it or lets it soak into the ground.",
+          "hint": "Farmers harvest crops. What do we harvest here?"
+        },
+        {
+          "code": "env-wat-07",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "✈️",
+          "text": "Which Indian airport became the first in the world to run entirely on solar power?",
+          "options": [
+            "Cochin International Airport",
+            "Delhi Airport",
+            "Mumbai Airport",
+            "Bengaluru Airport"
+          ],
+          "answer": 0,
+          "explanation": "Cochin International Airport in Kerala runs on solar power produced in a large solar plant next to it.",
+          "hint": "It is in Kerala."
+        },
+        {
+          "code": "env-wat-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⛏️",
+          "text": "Which of these is a fossil fuel?",
+          "options": [
+            "Coal",
+            "Solar",
+            "Wind",
+            "Tidal"
+          ],
+          "answer": 0,
+          "explanation": "Fossil fuels such as coal, oil and gas formed from ancient plants and animals. Burning them releases carbon dioxide.",
+          "hint": "It is dug out of the ground."
+        }
+      ]
+    },
+    {
+      "slug": "protecting-nature",
+      "name": "Protecting Nature",
+      "questions": [
+        {
+          "code": "env-pro-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌱",
+          "text": "Which of these helps the environment?",
+          "options": [
+            "Planting trees",
+            "Cutting forests",
+            "Burning rubbish",
+            "Wasting water"
+          ],
+          "answer": 0,
+          "explanation": "Trees give oxygen, shade and homes for animals, and they store carbon.",
+          "hint": "It is green."
+        },
+        {
+          "code": "env-pro-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🗑️",
+          "text": "Where should we put our litter?",
+          "options": [
+            "In a dustbin",
+            "On the road",
+            "In a river",
+            "In a park"
+          ],
+          "answer": 0,
+          "explanation": "Putting litter in a bin keeps streets, parks and rivers clean.",
+          "hint": "It has a lid."
+        },
+        {
+          "code": "env-pro-03",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📅",
+          "text": "On which date is World Environment Day celebrated every year?",
+          "options": [
+            "5 June",
+            "22 April",
+            "2 October",
+            "14 November"
+          ],
+          "answer": 0,
+          "explanation": "World Environment Day is on 5 June. Earth Day is on 22 April.",
+          "hint": "It is in early summer."
+        },
+        {
+          "code": "env-pro-04",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐅",
+          "text": "What do we call animals that are at risk of disappearing forever?",
+          "options": [
+            "Endangered animals",
+            "Wild animals",
+            "Pet animals",
+            "Farm animals"
+          ],
+          "answer": 0,
+          "explanation": "Endangered species, such as the snow leopard, need protected places to live.",
+          "hint": "They are in danger."
+        },
+        {
+          "code": "env-pro-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🤗",
+          "text": "Which Indian movement of the 1970s had villagers hugging trees to stop them being cut?",
+          "options": [
+            "The Chipko Movement",
+            "The Swadeshi Movement",
+            "The Quit India Movement",
+            "The Green Revolution"
+          ],
+          "answer": 0,
+          "explanation": "'Chipko' means 'to stick'. The movement began in Uttarakhand to save forests.",
+          "hint": "'Chipko' means 'to hug'."
+        },
+        {
+          "code": "env-pro-06",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐯",
+          "text": "In which year did India launch Project Tiger to save its tigers?",
+          "options": [
+            "1973",
+            "1947",
+            "1991",
+            "2005"
+          ],
+          "answer": 0,
+          "explanation": "Project Tiger began in 1973 and created protected tiger reserves, such as Jim Corbett.",
+          "hint": "Tiger numbers were falling fast, long before the year 2000."
+        },
+        {
+          "code": "env-pro-07",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👣",
+          "text": "What is your 'carbon footprint'?",
+          "options": [
+            "The amount of greenhouse gas your activities produce",
+            "A footprint made by a carbon pencil",
+            "The size of your shoes",
+            "The weight of a tree"
+          ],
+          "answer": 0,
+          "explanation": "Travelling by car, using electricity and even eating food adds to your carbon footprint. Walking, cycling and saving energy make it smaller.",
+          "hint": "It is about gases, not shoes."
+        },
+        {
+          "code": "env-pro-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌲",
+          "text": "Which gas do forests soak up to help slow climate change?",
+          "options": [
+            "Carbon dioxide",
+            "Helium",
+            "Neon",
+            "Hydrogen"
+          ],
+          "answer": 0,
+          "explanation": "Forests are called carbon sinks because trees store carbon dioxide in their wood and leaves.",
+          "hint": "Trees breathe it in."
+        }
+      ]
+    }
+  ]
+}

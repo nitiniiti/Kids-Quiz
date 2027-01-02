@@ -1,0 +1,762 @@
+{
+  "subject": {
+    "slug": "inventions-discoveries",
+    "name": "Inventions & Discoveries",
+    "emoji": "💡",
+    "blurb": "Inventors, discoveries and everyday technology",
+    "category": "explore",
+    "order": 4
+  },
+  "topics": [
+    {
+      "slug": "famous-inventors",
+      "name": "Famous Inventors",
+      "questions": [
+        {
+          "code": "inv-fam-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🛁",
+          "text": "Which ancient Greek thinker is said to have shouted 'Eureka!' in his bath when he solved a problem?",
+          "options": [
+            "Archimedes",
+            "Aristotle",
+            "Pythagoras",
+            "Socrates"
+          ],
+          "answer": 0,
+          "explanation": "Archimedes noticed the water rising as he got in and understood how to measure the volume of an object. 'Eureka' means 'I have found it'.",
+          "hint": "He also explained why things float."
+        },
+        {
+          "code": "inv-fam-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🚁",
+          "text": "Which famous artist also drew designs for a flying machine and a helicopter about 500 years ago?",
+          "options": [
+            "Leonardo da Vinci",
+            "Pablo Picasso",
+            "Vincent van Gogh",
+            "Michelangelo"
+          ],
+          "answer": 0,
+          "explanation": "Leonardo da Vinci filled notebooks with ideas for flying machines, parachutes and diving suits.",
+          "hint": "He painted the Mona Lisa."
+        },
+        {
+          "code": "inv-fam-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🦯",
+          "text": "Which system of raised dots helps blind people read with their fingers?",
+          "options": [
+            "Braille",
+            "Morse code",
+            "Sign language",
+            "Shorthand"
+          ],
+          "answer": 0,
+          "explanation": "Louis Braille, who was blind himself, invented it when he was a teenager in France.",
+          "hint": "It is named after its inventor."
+        },
+        {
+          "code": "inv-fam-04",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🚂",
+          "text": "Which Scottish inventor greatly improved the steam engine in the 1700s?",
+          "options": [
+            "James Watt",
+            "Isaac Newton",
+            "Michael Faraday",
+            "Charles Babbage"
+          ],
+          "answer": 0,
+          "explanation": "James Watt's improvements made steam engines powerful and efficient. The unit of power, the watt, is named after him.",
+          "hint": "A unit of power has his name."
+        },
+        {
+          "code": "inv-fam-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📻",
+          "text": "Which Italian inventor is known for developing wireless radio communication?",
+          "options": [
+            "Guglielmo Marconi",
+            "Enrico Fermi",
+            "Galileo Galilei",
+            "Alessandro Volta"
+          ],
+          "answer": 0,
+          "explanation": "Marconi sent radio signals across the Atlantic Ocean in 1901.",
+          "hint": "His first name is Guglielmo."
+        },
+        {
+          "code": "inv-fam-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🥛",
+          "text": "Which French scientist invented the process that makes milk safe by heating it, named after him?",
+          "options": [
+            "Louis Pasteur",
+            "Gregor Mendel",
+            "Robert Hooke",
+            "Joseph Lister"
+          ],
+          "answer": 0,
+          "explanation": "Pasteurisation heats milk to kill harmful germs. Pasteur also developed vaccines.",
+          "hint": "The process is called 'pasteurisation'."
+        },
+        {
+          "code": "inv-fam-07",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌿",
+          "text": "Which Indian scientist invented the crescograph to measure how fast plants grow?",
+          "options": [
+            "Jagadish Chandra Bose",
+            "C. V. Raman",
+            "Homi Bhabha",
+            "Vikram Sarabhai"
+          ],
+          "answer": 0,
+          "explanation": "J. C. Bose showed that plants respond to touch and other stimuli. His crescograph magnified tiny movements.",
+          "hint": "He worked on plants and on radio waves."
+        },
+        {
+          "code": "inv-fam-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⚡",
+          "text": "Which inventor is famous for developing alternating current (AC) electrical systems?",
+          "options": [
+            "Nikola Tesla",
+            "Benjamin Franklin",
+            "Alessandro Volta",
+            "Thomas Newcomen"
+          ],
+          "answer": 0,
+          "explanation": "Nikola Tesla's AC system lets electricity travel long distances, and it is the system that powers our homes.",
+          "hint": "An electric car company is named after him."
+        }
+      ]
+    },
+    {
+      "slug": "modern-technology",
+      "name": "Modern Technology",
+      "questions": [
+        {
+          "code": "inv-mod-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🗺️",
+          "text": "What does the GPS in a phone help you do?",
+          "options": [
+            "Find where you are and get directions",
+            "Print photos",
+            "Charge the battery",
+            "Clean the screen"
+          ],
+          "answer": 0,
+          "explanation": "GPS uses signals from satellites to work out your location.",
+          "hint": "Maps use it."
+        },
+        {
+          "code": "inv-mod-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🚁",
+          "hideBackdrop": true, "text": "What is a drone?",
+          "options": [
+            "A flying machine with no pilot on board",
+            "A kind of bee",
+            "A big ship",
+            "A camera tripod"
+          ],
+          "answer": 0,
+          "explanation": "Drones are flown by remote control or computer. They are used for photos, farming and deliveries.",
+          "hint": "It has propellers."
+        },
+        {
+          "code": "inv-mod-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎥",
+          "text": "Which device lets you see and talk to a friend who is far away?",
+          "options": [
+            "A smartphone with a video call",
+            "A radio",
+            "A torch",
+            "A calculator"
+          ],
+          "answer": 0,
+          "explanation": "Video calls send pictures and sound across the internet.",
+          "hint": "You can see their face."
+        },
+        {
+          "code": "inv-mod-04",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔳",
+          "text": "What does 'QR' in QR code stand for?",
+          "options": [
+            "Quick Response",
+            "Quiet Reader",
+            "Quality Record",
+            "Quantum Radio"
+          ],
+          "answer": 0,
+          "explanation": "A QR code is a square pattern that a phone camera can read quickly. It is used for payments and websites.",
+          "hint": "It is meant to be read fast."
+        },
+        {
+          "code": "inv-mod-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🖨️",
+          "text": "What does a 3D printer do?",
+          "options": [
+            "Builds an object layer by layer",
+            "Prints on flat paper only",
+            "Prints in 3 colours only",
+            "Scans rooms"
+          ],
+          "answer": 0,
+          "explanation": "A 3D printer melts plastic or other material and builds a solid object one thin layer at a time.",
+          "hint": "It makes real objects."
+        },
+        {
+          "code": "inv-mod-06",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔌",
+          "text": "What does 'USB' stand for?",
+          "options": [
+            "Universal Serial Bus",
+            "United Storage Box",
+            "Ultra Speed Battery",
+            "Universal Screen Base"
+          ],
+          "answer": 0,
+          "explanation": "A USB port is a standard way to connect devices, charge them and move data.",
+          "hint": "The last word is a kind of vehicle."
+        },
+        {
+          "code": "inv-mod-07",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🖥️",
+          "text": "What are 'pixels' on a screen?",
+          "options": [
+            "Tiny dots that together make the picture",
+            "Electric wires",
+            "The buttons",
+            "The speakers"
+          ],
+          "answer": 0,
+          "explanation": "A screen is made of millions of pixels. Each one can shine in a different colour.",
+          "hint": "'Picture element' is where the word comes from."
+        },
+        {
+          "code": "inv-mod-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💳",
+          "text": "Which technology lets you pay by tapping your phone or card on a machine?",
+          "options": [
+            "NFC (Near Field Communication)",
+            "GPS",
+            "Bluetooth headsets only",
+            "Infrared remote"
+          ],
+          "answer": 0,
+          "explanation": "NFC sends information over a very short distance, a few centimetres.",
+          "hint": "It works when devices are almost touching."
+        }
+      ]
+    },
+    {
+      "slug": "scientific-discoveries",
+      "name": "Scientific Discoveries",
+      "questions": [
+        {
+          "code": "inv-sci-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔭",
+          "text": "Which instrument did Galileo use to discover four moons of Jupiter?",
+          "options": [
+            "A telescope",
+            "A microscope",
+            "A thermometer",
+            "A compass"
+          ],
+          "answer": 0,
+          "explanation": "In 1610 Galileo pointed his telescope at Jupiter and saw four tiny lights moving around it.",
+          "hint": "It lets you see far away."
+        },
+        {
+          "code": "inv-sci-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🪁",
+          "text": "Which American scientist is famous for his kite and lightning experiment?",
+          "options": [
+            "Benjamin Franklin",
+            "Abraham Lincoln",
+            "Thomas Jefferson",
+            "Mark Twain"
+          ],
+          "answer": 0,
+          "explanation": "Franklin's experiment helped show that lightning is a form of electricity. Please never try it yourself, because it is very dangerous.",
+          "hint": "His face is on the 100-dollar bill."
+        },
+        {
+          "code": "inv-sci-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🦴",
+          "text": "What do doctors use X-rays to look at?",
+          "options": [
+            "Bones inside the body",
+            "The weather",
+            "Stars",
+            "Food"
+          ],
+          "answer": 0,
+          "explanation": "X-rays pass through soft body parts but are blocked by bones, so doctors can see broken bones.",
+          "hint": "A broken arm needs one."
+        },
+        {
+          "code": "inv-sci-04",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "☢️",
+          "text": "Which scientist discovered the elements polonium and radium and studied radioactivity?",
+          "options": [
+            "Marie Curie",
+            "Rosalind Franklin",
+            "Ada Lovelace",
+            "Lise Meitner"
+          ],
+          "answer": 0,
+          "explanation": "Marie Curie won two Nobel Prizes, one in physics and one in chemistry.",
+          "hint": "She was born in Poland."
+        },
+        {
+          "code": "inv-sci-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐒",
+          "text": "Which scientist wrote 'On the Origin of Species' and explained evolution by natural selection?",
+          "options": [
+            "Charles Darwin",
+            "Gregor Mendel",
+            "Isaac Newton",
+            "Louis Pasteur"
+          ],
+          "answer": 0,
+          "explanation": "Charles Darwin studied animals on his voyage on the ship HMS Beagle, including finches in the Galápagos Islands.",
+          "hint": "He sailed on the Beagle."
+        },
+        {
+          "code": "inv-sci-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌈",
+          "text": "Which scientist used a prism to show that white light is made of seven colours?",
+          "options": [
+            "Isaac Newton",
+            "Albert Einstein",
+            "Galileo",
+            "Thomas Edison"
+          ],
+          "answer": 0,
+          "explanation": "Newton split sunlight into a rainbow using a glass prism.",
+          "hint": "He is also famous for gravity."
+        },
+        {
+          "code": "inv-sci-07",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⚛️",
+          "text": "Who discovered the electron in 1897?",
+          "options": [
+            "J. J. Thomson",
+            "Ernest Rutherford",
+            "Niels Bohr",
+            "John Dalton"
+          ],
+          "answer": 0,
+          "explanation": "J. J. Thomson found that atoms contain tiny negatively charged particles, the electrons.",
+          "hint": "His initials are J. J."
+        },
+        {
+          "code": "inv-sci-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧬",
+          "text": "Which shape does the DNA molecule have?",
+          "options": [
+            "A double helix (twisted ladder)",
+            "A flat circle",
+            "A straight line",
+            "A cube"
+          ],
+          "answer": 0,
+          "explanation": "James Watson and Francis Crick, building on work by Rosalind Franklin, showed in 1953 that DNA is a double helix.",
+          "hint": "Think of a twisted ladder."
+        }
+      ]
+    },
+    {
+      "slug": "everyday-inventions",
+      "name": "Everyday Inventions",
+      "questions": [
+        {
+          "code": "inv-eve-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧊",
+          "text": "Which invention keeps our food cold and fresh at home?",
+          "options": [
+            "The refrigerator",
+            "The toaster",
+            "The oven",
+            "The iron"
+          ],
+          "answer": 0,
+          "explanation": "A refrigerator moves heat out of the food, so it stays cold and lasts longer.",
+          "hint": "It has a freezer."
+        },
+        {
+          "code": "inv-eve-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⌚",
+          "text": "Which invention do we wear on our wrist to tell the time?",
+          "options": [
+            "A wristwatch",
+            "A compass",
+            "A ruler",
+            "A bracelet"
+          ],
+          "answer": 0,
+          "explanation": "A wristwatch shows the time and is small enough to wear all day.",
+          "hint": "It ticks."
+        },
+        {
+          "code": "inv-eve-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "☂️",
+          "text": "Which invention keeps you dry in the rain?",
+          "options": [
+            "An umbrella",
+            "A fan",
+            "A mirror",
+            "A kite"
+          ],
+          "answer": 0,
+          "explanation": "Umbrellas were first used in ancient China and Egypt, and at first they were mainly for shade.",
+          "hint": "You hold it over your head."
+        },
+        {
+          "code": "inv-eve-04",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍿",
+          "text": "The microwave oven was invented after an engineer noticed something strange while working on which technology?",
+          "options": [
+            "Radar",
+            "Television",
+            "Telephones",
+            "Aeroplanes"
+          ],
+          "answer": 0,
+          "explanation": "Percy Spencer noticed a chocolate bar melting near a radar device in the 1940s, which led to the microwave oven.",
+          "hint": "It is a system that detects planes."
+        },
+        {
+          "code": "inv-eve-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔬",
+          "text": "Which invention uses lenses to show tiny things like germs and cells?",
+          "options": [
+            "The microscope",
+            "The telescope",
+            "The periscope",
+            "The binocular"
+          ],
+          "answer": 0,
+          "explanation": "A microscope makes tiny things look much bigger.",
+          "hint": "'Micro' means small."
+        },
+        {
+          "code": "inv-eve-06",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌿",
+          "text": "Velcro was inspired by which plant?",
+          "options": [
+            "The burdock plant, whose burrs stick to clothes",
+            "The cactus",
+            "The lotus",
+            "The banyan tree"
+          ],
+          "answer": 0,
+          "explanation": "Swiss engineer George de Mestral looked at burrs that clung to his dog's fur and copied their tiny hooks.",
+          "hint": "Its seed-cases stick to your clothes."
+        },
+        {
+          "code": "inv-eve-07",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎧",
+          "text": "In 1979 Sony launched which portable device that let people listen to music on the move?",
+          "options": [
+            "The Walkman",
+            "The iPod",
+            "The radio clock",
+            "The record player"
+          ],
+          "answer": 0,
+          "explanation": "The Walkman played cassette tapes and changed how people listened to music.",
+          "hint": "You could 'walk' with it."
+        },
+        {
+          "code": "inv-eve-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👖",
+          "text": "Levi Strauss helped to make which hard-wearing clothing famous?",
+          "options": [
+            "Blue jeans",
+            "Raincoats",
+            "Sweaters",
+            "School ties"
+          ],
+          "answer": 0,
+          "explanation": "Levi Strauss and Jacob Davis put metal rivets in work trousers in the 1870s, and jeans were born.",
+          "hint": "They are made of denim."
+        }
+      ]
+    },
+    {
+      "slug": "transport-communication",
+      "name": "Transport and Communication",
+      "questions": [
+        {
+          "code": "inv-tra-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🚆",
+          "text": "Which vehicle runs on tracks and carries many passengers across the country?",
+          "options": [
+            "A train",
+            "A scooter",
+            "A bicycle",
+            "A helicopter"
+          ],
+          "answer": 0,
+          "explanation": "Trains run on rails. India has one of the largest railway networks in the world.",
+          "hint": "It has carriages."
+        },
+        {
+          "code": "inv-tra-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "✉️",
+          "text": "Who brings letters and parcels to our homes?",
+          "options": [
+            "The postman",
+            "The baker",
+            "The pilot",
+            "The librarian"
+          ],
+          "answer": 0,
+          "explanation": "The post office sorts letters and the postman delivers them.",
+          "hint": "He often rides a bicycle or scooter."
+        },
+        {
+          "code": "inv-tra-03",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🚂",
+          "hideBackdrop": true, "text": "Which vehicle, powered by coal and steam, ran on rails in the 1800s?",
+          "options": [
+            "A steam locomotive",
+            "A metro train",
+            "A hover train",
+            "A tram on electric wires"
+          ],
+          "answer": 0,
+          "explanation": "Burning coal boiled water to make steam, which pushed the pistons that turned the wheels.",
+          "hint": "Its chimney puffs smoke."
+        },
+        {
+          "code": "inv-tra-04",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🚗",
+          "text": "Which German engineer built the first practical petrol-powered automobile in the 1880s?",
+          "options": [
+            "Karl Benz",
+            "Henry Ford",
+            "Rudolf Diesel",
+            "Nikolaus Otto"
+          ],
+          "answer": 0,
+          "explanation": "Karl Benz's 'Motorwagen' of 1885 to 1886 is considered the first true car. The company Mercedes-Benz carries his name.",
+          "hint": "His name is on a luxury car brand."
+        },
+        {
+          "code": "inv-tra-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📟",
+          "text": "Samuel Morse invented a way of sending messages by electric wires using dots and dashes. What is it called?",
+          "options": [
+            "Morse code with the telegraph",
+            "Braille",
+            "Semaphore flags",
+            "Email"
+          ],
+          "answer": 0,
+          "explanation": "The telegraph and Morse code let messages cross countries in minutes, long before the telephone.",
+          "hint": "It is named after its inventor."
+        },
+        {
+          "code": "inv-tra-06",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🚇",
+          "text": "Which Indian city opened the country's first metro railway, in 1984?",
+          "options": [
+            "Kolkata",
+            "Delhi",
+            "Mumbai",
+            "Chennai"
+          ],
+          "answer": 0,
+          "explanation": "Kolkata Metro started in 1984. The Delhi Metro followed in 2002.",
+          "hint": "It is the City of Joy."
+        },
+        {
+          "code": "inv-tra-07",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🚉",
+          "text": "India's first passenger train ran in 1853 from Bombay to which town?",
+          "options": [
+            "Thane",
+            "Pune",
+            "Surat",
+            "Nashik"
+          ],
+          "answer": 0,
+          "explanation": "On 16 April 1853 a train with about 400 passengers travelled about 34 km from Bori Bunder in Bombay to Thane.",
+          "hint": "It is a town just north of Mumbai."
+        },
+        {
+          "code": "inv-tra-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🛰️",
+          "text": "What is the name of India's own regional satellite navigation system?",
+          "options": [
+            "NavIC",
+            "GPS",
+            "Galileo",
+            "Glonass"
+          ],
+          "answer": 0,
+          "explanation": "NavIC, 'Navigation with Indian Constellation', covers India and about 1,500 km around it. It is built and run by ISRO.",
+          "hint": "It starts with 'Nav'."
+        }
+      ]
+    }
+  ]
+}

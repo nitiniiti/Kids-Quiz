@@ -1,0 +1,762 @@
+{
+  "subject": {
+    "slug": "manners-values",
+    "name": "Good Manners & Values",
+    "emoji": "🤝",
+    "blurb": "Respect, kindness, honesty and understanding feelings",
+    "category": "habits",
+    "order": 2
+  },
+  "topics": [
+    {
+      "slug": "good-manners",
+      "name": "Good Manners",
+      "questions": [
+        {
+          "code": "man-mnr-01",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🙏",
+          "text": "Which magic word do we say when we ask for something?",
+          "options": [
+            "Please",
+            "Now",
+            "Mine",
+            "Give"
+          ],
+          "answer": 0,
+          "explanation": "'Please' shows respect when we ask.",
+          "hint": "It is a polite word."
+        },
+        {
+          "code": "man-mnr-02",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎁",
+          "text": "What do we say when someone gives us a gift or helps us?",
+          "options": [
+            "Thank you",
+            "Nothing",
+            "Go away",
+            "Give me more"
+          ],
+          "answer": 0,
+          "explanation": "Saying thank you shows we are grateful.",
+          "hint": "Show gratitude."
+        },
+        {
+          "code": "man-mnr-03",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🙇",
+          "text": "What do you say if you bump into someone by mistake?",
+          "options": [
+            "Sorry",
+            "Look out",
+            "Too bad",
+            "Whatever"
+          ],
+          "answer": 0,
+          "explanation": "Saying sorry shows you care about the other person.",
+          "hint": "An apology."
+        },
+        {
+          "code": "man-mnr-04",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👂",
+          "text": "What should you do when a teacher or elder is speaking to you?",
+          "options": [
+            "Listen politely and look at them",
+            "Talk over them",
+            "Walk away",
+            "Play with your toys"
+          ],
+          "answer": 0,
+          "explanation": "Listening shows respect.",
+          "hint": "Use your ears."
+        },
+        {
+          "code": "man-mnr-05",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🙋",
+          "text": "What is the polite way to get someone's attention when they are talking?",
+          "options": [
+            "Say 'Excuse me' and wait",
+            "Shout at them",
+            "Pull their clothes hard",
+            "Interrupt loudly"
+          ],
+          "answer": 0,
+          "explanation": "Excuse me is a gentle way to ask for a turn to speak.",
+          "hint": "Two polite words."
+        },
+        {
+          "code": "man-mnr-06",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍽️",
+          "text": "How should you behave at the dining table?",
+          "options": [
+            "Chew with your mouth closed",
+            "Talk with a full mouth",
+            "Throw food",
+            "Grab food from others' plates"
+          ],
+          "answer": 0,
+          "explanation": "Good table manners make meals pleasant for everyone.",
+          "hint": "Think of mouth and food."
+        },
+        {
+          "code": "man-mnr-07",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "✏️",
+          "text": "You want to borrow a friend's pencil. What is the most polite way?",
+          "options": [
+            "Ask 'May I borrow your pencil, please?'",
+            "Take it quietly",
+            "Demand it loudly",
+            "Snatch it and say thanks later"
+          ],
+          "answer": 0,
+          "explanation": "Always ask first and be ready to hear 'no'.",
+          "hint": "Ask first."
+        },
+        {
+          "code": "man-mnr-08",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎀",
+          "text": "You receive a gift you do not like much. What is the polite response?",
+          "options": [
+            "Say thank you for the thought",
+            "Make a face",
+            "Say it is ugly",
+            "Throw it away"
+          ],
+          "answer": 0,
+          "explanation": "A gift is a kind thought, so thank the giver.",
+          "hint": "Be grateful."
+        }
+      ]
+    },
+    {
+      "slug": "kindness-sharing",
+      "name": "Kindness and Sharing",
+      "questions": [
+        {
+          "code": "man-kin-01",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍪",
+          "text": "Your friend has no snack today. What is a kind thing to do?",
+          "options": [
+            "Share some of yours",
+            "Eat yours in front of them",
+            "Hide your snack",
+            "Laugh at them"
+          ],
+          "answer": 0,
+          "explanation": "Sharing makes others feel cared for.",
+          "hint": "Give a little."
+        },
+        {
+          "code": "man-kin-02",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎒",
+          "text": "Which of these is a kind act?",
+          "options": [
+            "Helping someone carry a heavy bag",
+            "Pushing in a line",
+            "Calling names",
+            "Breaking a toy"
+          ],
+          "answer": 0,
+          "explanation": "Helping others is a kind thing to do.",
+          "hint": "It helps someone."
+        },
+        {
+          "code": "man-kin-03",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧒",
+          "text": "A new child is alone at playtime. What should you do?",
+          "options": [
+            "Invite them to play",
+            "Ignore them",
+            "Make fun of them",
+            "Walk away"
+          ],
+          "answer": 0,
+          "explanation": "Inviting someone in helps them feel welcome.",
+          "hint": "Be a friend."
+        },
+        {
+          "code": "man-kin-04",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💞",
+          "text": "What does 'empathy' mean?",
+          "options": [
+            "Understanding how another person feels",
+            "Being very fast",
+            "Being the boss",
+            "Always winning"
+          ],
+          "answer": 0,
+          "explanation": "Empathy means putting yourself in someone else's shoes.",
+          "hint": "Feel with others."
+        },
+        {
+          "code": "man-kin-05",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🩹",
+          "text": "A classmate fell and is crying. What should you do first?",
+          "options": [
+            "Ask if they are okay and get help",
+            "Laugh",
+            "Take a video",
+            "Walk past"
+          ],
+          "answer": 0,
+          "explanation": "Caring and getting help is the kind thing to do.",
+          "hint": "Help them."
+        },
+        {
+          "code": "man-kin-06",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🛝",
+          "text": "Which is an example of sharing?",
+          "options": [
+            "Taking turns on the swing",
+            "Keeping all the toys",
+            "Hiding the ball",
+            "Refusing to lend anything"
+          ],
+          "answer": 0,
+          "explanation": "Taking turns gives everyone a chance.",
+          "hint": "Everyone gets a go."
+        },
+        {
+          "code": "man-kin-07",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌟",
+          "text": "Why is it good to be kind even when nobody is watching?",
+          "options": [
+            "Because kindness is part of who you are",
+            "Because you might win a prize",
+            "Because teachers are watching",
+            "Because it is a rule only for school"
+          ],
+          "answer": 0,
+          "explanation": "Real kindness comes from within, not from being seen.",
+          "hint": "It is about you."
+        },
+        {
+          "code": "man-kin-08",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🤲",
+          "text": "A friend makes a mistake. Which response is kind?",
+          "options": [
+            "Gently help them fix it",
+            "Tell everyone",
+            "Laugh at them",
+            "Say 'I told you so'"
+          ],
+          "answer": 0,
+          "explanation": "Kind people help others learn from mistakes.",
+          "hint": "Support, not blame."
+        }
+      ]
+    },
+    {
+      "slug": "honesty-respect",
+      "name": "Honesty and Respect",
+      "questions": [
+        {
+          "code": "man-hon-01",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "☕",
+          "text": "You broke a cup by accident. What should you do?",
+          "options": [
+            "Tell a grown-up the truth",
+            "Hide the pieces",
+            "Blame the cat",
+            "Run away"
+          ],
+          "answer": 0,
+          "explanation": "Telling the truth is always the best choice.",
+          "hint": "Be honest."
+        },
+        {
+          "code": "man-hon-02",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👛",
+          "text": "You find a wallet on the road. What is the right thing to do?",
+          "options": [
+            "Give it to a grown-up or the police",
+            "Keep the money",
+            "Throw it away",
+            "Spend it"
+          ],
+          "answer": 0,
+          "explanation": "The owner will be worried, so hand it in.",
+          "hint": "Return it."
+        },
+        {
+          "code": "man-hon-03",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🚫",
+          "text": "Is it right to take something that belongs to someone else without asking?",
+          "options": [
+            "No",
+            "Yes, always",
+            "Yes, if nobody sees",
+            "Yes, if it is small"
+          ],
+          "answer": 0,
+          "explanation": "Taking things without asking is stealing.",
+          "hint": "Ask first."
+        },
+        {
+          "code": "man-hon-04",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "✅",
+          "text": "What does being honest mean?",
+          "options": [
+            "Telling the truth",
+            "Telling jokes",
+            "Staying silent",
+            "Being quick"
+          ],
+          "answer": 0,
+          "explanation": "Honest people tell the truth and do not cheat.",
+          "hint": "No lies."
+        },
+        {
+          "code": "man-hon-05",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌍",
+          "text": "How should you treat people who look or speak differently from you?",
+          "options": [
+            "With respect and kindness",
+            "With teasing",
+            "By avoiding them",
+            "By copying them"
+          ],
+          "answer": 0,
+          "explanation": "Everyone deserves respect.",
+          "hint": "Treat everyone well."
+        },
+        {
+          "code": "man-hon-06",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💵",
+          "text": "A shopkeeper gives you extra change by mistake. What should you do?",
+          "options": [
+            "Return the extra money",
+            "Keep it quietly",
+            "Spend it fast",
+            "Brag about it"
+          ],
+          "answer": 0,
+          "explanation": "Returning it is honest and fair.",
+          "hint": "It is not yours."
+        },
+        {
+          "code": "man-hon-07",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🤝",
+          "text": "Why is telling the truth important, even when you might get into trouble?",
+          "options": [
+            "Trust is hard to win back once a lie is found",
+            "It always avoids trouble",
+            "It makes you popular overnight",
+            "It does not matter"
+          ],
+          "answer": 0,
+          "explanation": "People trust honest people more.",
+          "hint": "Trust matters."
+        },
+        {
+          "code": "man-hon-08",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📚",
+          "text": "A friend wants to copy your homework. What is the best answer?",
+          "options": [
+            "Offer to help them understand it instead",
+            "Let them copy it",
+            "Sell it to them",
+            "Give them wrong answers secretly"
+          ],
+          "answer": 0,
+          "explanation": "Helping them learn is better than letting them copy.",
+          "hint": "Teach, don't copy."
+        }
+      ]
+    },
+    {
+      "slug": "understanding-feelings",
+      "name": "Understanding Feelings",
+      "questions": [
+        {
+          "code": "man-emo-01",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "😊",
+          "text": "Which of these is a feeling?",
+          "options": [
+            "Happy",
+            "Table",
+            "Chair",
+            "Pencil"
+          ],
+          "answer": 0,
+          "explanation": "Happy, sad, angry and scared are all feelings.",
+          "hint": "It is inside you."
+        },
+        {
+          "code": "man-emo-02",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "😄",
+          "text": "Someone smiles and laughs. How are they probably feeling?",
+          "options": [
+            "Happy",
+            "Sad",
+            "Scared",
+            "Angry"
+          ],
+          "answer": 0,
+          "explanation": "Smiling and laughing usually show happiness.",
+          "hint": "Look at the face."
+        },
+        {
+          "code": "man-emo-03",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "😢",
+          "text": "Is it okay to feel sad sometimes?",
+          "options": [
+            "Yes, all feelings are normal",
+            "No, never",
+            "Only babies feel sad",
+            "Only at night"
+          ],
+          "answer": 0,
+          "explanation": "Everyone feels sad sometimes, and that is okay.",
+          "hint": "Everyone does."
+        },
+        {
+          "code": "man-emo-04",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "😤",
+          "text": "What can you do when you feel angry?",
+          "options": [
+            "Take deep breaths and count to ten",
+            "Hit something",
+            "Shout at everyone",
+            "Break your toys"
+          ],
+          "answer": 0,
+          "explanation": "Calming down first helps you think clearly.",
+          "hint": "Breathe."
+        },
+        {
+          "code": "man-emo-05",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🗣️",
+          "text": "Which is a good way to tell others how you feel?",
+          "options": [
+            "Use words like 'I feel upset because...'",
+            "Slam doors",
+            "Stay silent forever",
+            "Throw things"
+          ],
+          "answer": 0,
+          "explanation": "Using words helps others understand you.",
+          "hint": "Use your words."
+        },
+        {
+          "code": "man-emo-06",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "😔",
+          "text": "Your friend is quiet and looks down. What might they be feeling?",
+          "options": [
+            "Sad",
+            "Excited",
+            "Proud",
+            "Silly"
+          ],
+          "answer": 0,
+          "explanation": "Looking down and being quiet can show sadness.",
+          "hint": "Notice the face."
+        },
+        {
+          "code": "man-emo-07",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "😣",
+          "text": "What is 'frustration'?",
+          "options": [
+            "Feeling upset when something does not go as planned",
+            "Feeling full after food",
+            "Feeling very sleepy",
+            "Feeling cold"
+          ],
+          "answer": 0,
+          "explanation": "Frustration is the upset feeling when things get hard.",
+          "hint": "Things are not working."
+        },
+        {
+          "code": "man-emo-08",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📝",
+          "text": "You feel nervous before a test. What helps most?",
+          "options": [
+            "Breathe slowly and tell yourself 'I can try my best'",
+            "Panic and skip it",
+            "Blame the teacher",
+            "Hide the test paper"
+          ],
+          "answer": 0,
+          "explanation": "Calm breathing and positive thoughts help nerves.",
+          "hint": "Calm your body."
+        }
+      ]
+    },
+    {
+      "slug": "patience-calm",
+      "name": "Patience and Staying Calm",
+      "questions": [
+        {
+          "code": "man-pat-01",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🚶",
+          "text": "Why do we wait in a queue?",
+          "options": [
+            "So everyone gets a fair turn",
+            "To be slow",
+            "To block the way",
+            "To skip ahead"
+          ],
+          "answer": 0,
+          "explanation": "Queues are fair because the first person gets served first.",
+          "hint": "Fair turns."
+        },
+        {
+          "code": "man-pat-02",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🛝",
+          "text": "What should you do while waiting for your turn on the slide?",
+          "options": [
+            "Wait patiently",
+            "Push others",
+            "Cut in",
+            "Shout"
+          ],
+          "answer": 0,
+          "explanation": "Patience means waiting calmly for your turn.",
+          "hint": "Calm waiting."
+        },
+        {
+          "code": "man-pat-03",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⏳",
+          "text": "What does being patient mean?",
+          "options": [
+            "Waiting calmly",
+            "Being fast",
+            "Being loud",
+            "Being angry"
+          ],
+          "answer": 0,
+          "explanation": "A patient person can wait without getting upset.",
+          "hint": "Stay calm."
+        },
+        {
+          "code": "man-pat-04",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧱",
+          "text": "Your tower of blocks falls down. What is a good response?",
+          "options": [
+            "Take a breath and try again",
+            "Kick the blocks",
+            "Cry and quit",
+            "Blame your sister"
+          ],
+          "answer": 0,
+          "explanation": "Trying again helps you learn and improve.",
+          "hint": "Try again."
+        },
+        {
+          "code": "man-pat-05",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏆",
+          "text": "You lose a game. How should you behave?",
+          "options": [
+            "Congratulate the winner and try again",
+            "Throw the game",
+            "Say it was cheating",
+            "Quit"
+          ],
+          "answer": 0,
+          "explanation": "Good sports are kind in both winning and losing.",
+          "hint": "Be a good sport."
+        },
+        {
+          "code": "man-pat-06",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌬️",
+          "text": "Which calms you down when you are upset?",
+          "options": [
+            "Slow deep breaths",
+            "Shouting louder",
+            "Throwing things",
+            "Slamming doors"
+          ],
+          "answer": 0,
+          "explanation": "Slow breaths calm your body and mind.",
+          "hint": "Breathe in and out."
+        },
+        {
+          "code": "man-pat-07",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🚸",
+          "text": "Someone keeps teasing you. What is a smart, calm response?",
+          "options": [
+            "Walk away and tell a trusted adult",
+            "Tease them back louder",
+            "Hit them",
+            "Keep it inside forever"
+          ],
+          "answer": 0,
+          "explanation": "Walking away and telling an adult keeps you safe.",
+          "hint": "Get help."
+        },
+        {
+          "code": "man-pat-08",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧘",
+          "text": "What is 'self-control'?",
+          "options": [
+            "Choosing how you act even when feelings are strong",
+            "Controlling other people",
+            "Never having feelings",
+            "Being bossy"
+          ],
+          "answer": 0,
+          "explanation": "Self-control lets you pause before you act.",
+          "hint": "Control yourself."
+        }
+      ]
+    }
+  ]
+}

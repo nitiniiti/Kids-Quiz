@@ -250,6 +250,226 @@
     "art-creativity/design-creativity": {
       "search": "colored pencils",
       "alt": "Coloured pencils"
+    },
+    "space-astronomy/planets-moons": {
+      "search": "Saturn Cassini",
+      "alt": "The planet Saturn"
+    },
+    "space-astronomy/stars-galaxies": {
+      "search": "Milky Way galaxy",
+      "alt": "The Milky Way in the night sky"
+    },
+    "space-astronomy/space-exploration": {
+      "search": "Space Shuttle launch",
+      "alt": "A space shuttle lifting off"
+    },
+    "space-astronomy/astronauts-space-life": {
+      "search": "astronaut spacewalk",
+      "alt": "An astronaut on a spacewalk"
+    },
+    "space-astronomy/sky-watching": {
+      "search": "total solar eclipse",
+      "alt": "A total solar eclipse"
+    },
+    "environment/climate-weather": {
+      "search": "glacier",
+      "alt": "A glacier"
+    },
+    "environment/pollution": {
+      "search": "smog city",
+      "alt": "Smog over a city"
+    },
+    "environment/recycling-waste": {
+      "search": "recycling bins",
+      "alt": "Recycling bins"
+    },
+    "environment/water-energy": {
+      "search": "solar panels",
+      "alt": "Solar panels"
+    },
+    "environment/protecting-nature": {
+      "search": "tree planting",
+      "alt": "Planting a young tree"
+    },
+    "inventions-discoveries/famous-inventors": {
+      "search": "Tesla coil",
+      "alt": "A Tesla coil making sparks"
+    },
+    "inventions-discoveries/modern-technology": {
+      "search": "quadcopter drone",
+      "alt": "A drone in flight"
+    },
+    "inventions-discoveries/scientific-discoveries": {
+      "search": "telescope",
+      "alt": "A telescope"
+    },
+    "inventions-discoveries/everyday-inventions": {
+      "search": "clock gears",
+      "alt": "The gears inside a clock"
+    },
+    "inventions-discoveries/transport-communication": {
+      "search": "steam locomotive",
+      "alt": "A steam train"
+    },
+    "india-culture/festivals": {
+      "search": "Diwali diyas",
+      "alt": "Lit oil lamps for Diwali"
+    },
+    "india-culture/monuments-heritage": {
+      "search": "Red Fort Delhi",
+      "alt": "The Red Fort in Delhi"
+    },
+    "india-culture/food-clothing": {
+      "search": "Indian thali",
+      "alt": "An Indian thali meal"
+    },
+    "india-culture/languages-traditions": {
+      "search": "Devanagari script",
+      "alt": "Hindi writing in the Devanagari script"
+    },
+    "india-culture/national-symbols": {
+      "search": "Indian flag",
+      "alt": "The Indian national flag"
+    },
+    "general-knowledge/world-records": {
+      "search": "Burj Khalifa",
+      "alt": "The Burj Khalifa tower"
+    },
+    "general-knowledge/famous-landmarks": {
+      "search": "Machu Picchu",
+      "alt": "Machu Picchu in Peru"
+    },
+    "general-knowledge/everyday-knowledge": {
+      "search": "world globe",
+      "alt": "A globe of the world"
+    },
+    "general-knowledge/fun-facts": {
+      "file": "File:Cappadocia Balloon Inflating Wikimedia Commons.JPG",
+      "alt": "Colourful hot air balloons"
+    },
+    "general-knowledge/firsts-awards": {
+      "search": "Olympic medals",
+      "alt": "Gold, silver and bronze medals"
+    },
+    "money-finance/earning-saving": {
+      "search": "piggy bank coins savings",
+      "alt": "A piggy bank"
+    },
+    "money-finance/spending-budgeting": {
+      "search": "vegetable market India",
+      "alt": "An Indian market stall"
+    },
+    "money-finance/banks-payments": {
+      "search": "ATM machine",
+      "alt": "A cash machine"
+    },
+    "money-finance/needs-wants": {
+      "search": "grocery shopping",
+      "alt": "Shopping for groceries"
+    },
+    "money-finance/smart-money": {
+      "search": "Indian coins",
+      "alt": "Indian coins"
+    },
+    "music-entertainment/instruments-world": {
+      "search": "musical instruments",
+      "alt": "Different musical instruments"
+    },
+    "music-entertainment/music-basics": {
+      "search": "musical notation score",
+      "alt": "A page of sheet music"
+    },
+    "music-entertainment/indian-music": {
+      "search": "Indian classical music concert",
+      "alt": "Musicians at an Indian concert"
+    },
+    "music-entertainment/composers-songs": {
+      "search": "piano keys",
+      "alt": "Piano keys"
+    },
+    "music-entertainment/entertainment-fun": {
+      "search": "funfair ferris wheel",
+      "alt": "A ferris wheel at a fun fair"
+    },
+    "health-hygiene/handwashing-cleanliness": {
+      "search": "washing hands soap",
+      "alt": "Washing hands with soap"
+    },
+    "health-hygiene/teeth-body-care": {
+      "search": "toothbrush toothpaste",
+      "alt": "A toothbrush with toothpaste"
+    },
+    "health-hygiene/healthy-eating": {
+      "search": "fruits and vegetables",
+      "alt": "Fresh fruits and vegetables"
+    },
+    "health-hygiene/exercise-fitness": {
+      "search": "children playing football",
+      "alt": "Children running"
+    },
+    "health-hygiene/sleep-daily-routine": {
+      "search": "alarm clock",
+      "alt": "An alarm clock"
+    },
+    "manners-values/good-manners": {
+      "search": "Namaste greeting",
+      "alt": "A polite greeting"
+    },
+    "manners-values/kindness-sharing": {
+      "search": "helping hands",
+      "alt": "Helping hands"
+    },
+    "manners-values/honesty-respect": {
+      "search": "scales of justice",
+      "alt": "A handshake"
+    },
+    "manners-values/understanding-feelings": {
+      "search": "smiley emoticons",
+      "alt": "Smiley faces showing feelings"
+    },
+    "manners-values/patience-calm": {
+      "search": "calm lake sunrise",
+      "alt": "A calm lake"
+    },
+    "responsibility-time/helping-at-home": {
+      "search": "watering plants garden",
+      "alt": "Watering plants"
+    },
+    "responsibility-time/organising-belongings": {
+      "search": "school bag books",
+      "alt": "School bag and books"
+    },
+    "responsibility-time/planning-time": {
+      "search": "calendar planner",
+      "alt": "A calendar and planner"
+    },
+    "responsibility-time/punctuality-focus": {
+      "search": "wall clock",
+      "alt": "A wall clock"
+    },
+    "responsibility-time/independence-self-care": {
+      "search": "tying shoelaces",
+      "alt": "Tying shoelaces"
+    },
+    "digital-safety/passwords": {
+      "search": "padlock",
+      "alt": "A padlock on a keyboard"
+    },
+    "digital-safety/online-privacy": {
+      "search": "password login",
+      "alt": "A laptop webcam"
+    },
+    "digital-safety/screen-time-balance": {
+      "search": "smartphone screen",
+      "alt": "A smartphone"
+    },
+    "digital-safety/safe-browsing": {
+      "search": "laptop internet",
+      "alt": "A web browser"
+    },
+    "digital-safety/kind-smart-online": {
+      "search": "social media icons",
+      "alt": "Social media icons"
     }
   },
   "questions": {

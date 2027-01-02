@@ -1,0 +1,762 @@
+{
+  "subject": {
+    "slug": "india-culture",
+    "name": "India & Culture",
+    "emoji": "🇮🇳",
+    "blurb": "Festivals, monuments, traditions and heritage",
+    "category": "learn",
+    "order": 8
+  },
+  "topics": [
+    {
+      "slug": "festivals",
+      "name": "Festivals",
+      "questions": [
+        {
+          "code": "cul-fes-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🪔",
+          "text": "Which festival is known as the Festival of Lights?",
+          "options": [
+            "Diwali",
+            "Holi",
+            "Eid",
+            "Lohri"
+          ],
+          "answer": 0,
+          "explanation": "On Diwali people light diyas, share sweets and celebrate the triumph of good over evil.",
+          "hint": "Homes are filled with lamps."
+        },
+        {
+          "code": "cul-fes-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎄",
+          "text": "Which festival is celebrated on 25 December with Christmas trees and Santa Claus?",
+          "options": [
+            "Christmas",
+            "Easter",
+            "Baisakhi",
+            "Dussehra"
+          ],
+          "answer": 0,
+          "explanation": "Christmas marks the birth of Jesus Christ and is celebrated all over India.",
+          "hint": "Santa visits."
+        },
+        {
+          "code": "cul-fes-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌙",
+          "text": "Which festival comes at the end of the month of Ramadan?",
+          "options": [
+            "Eid-ul-Fitr",
+            "Baisakhi",
+            "Onam",
+            "Navratri"
+          ],
+          "answer": 0,
+          "explanation": "After a month of fasting, families meet, wear new clothes and share sweet seviyan on Eid-ul-Fitr.",
+          "hint": "It begins when the new moon is seen."
+        },
+        {
+          "code": "cul-fes-04",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐘",
+          "text": "Which festival honours Lord Ganesha with big clay idols?",
+          "options": [
+            "Ganesh Chaturthi",
+            "Raksha Bandhan",
+            "Lohri",
+            "Guru Nanak Jayanti"
+          ],
+          "answer": 0,
+          "explanation": "Ganesh Chaturthi is very popular in Maharashtra. The idols are immersed in water on the last day.",
+          "hint": "The god with an elephant head."
+        },
+        {
+          "code": "cul-fes-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌸",
+          "text": "Onam, with its flower carpets (pookalam), is the harvest festival of which state?",
+          "options": [
+            "Kerala",
+            "Punjab",
+            "Gujarat",
+            "Assam"
+          ],
+          "answer": 0,
+          "explanation": "Onam is celebrated in Kerala with a feast called Onasadya and boat races.",
+          "hint": "It is in the far south-west."
+        },
+        {
+          "code": "cul-fes-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍚",
+          "text": "Pongal, the harvest festival where rice is boiled until it overflows, is mainly celebrated in which state?",
+          "options": [
+            "Tamil Nadu",
+            "Rajasthan",
+            "Bihar",
+            "Goa"
+          ],
+          "answer": 0,
+          "explanation": "Pongal thanks the Sun and farmers for the harvest. The word means 'to boil over'.",
+          "hint": "The state capital is Chennai."
+        },
+        {
+          "code": "cul-fes-07",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏺",
+          "text": "Which festival celebrates the birth of Lord Krishna, with Dahi Handi, a game of breaking a pot of curd?",
+          "options": [
+            "Janmashtami",
+            "Dussehra",
+            "Makar Sankranti",
+            "Vasant Panchami"
+          ],
+          "answer": 0,
+          "explanation": "On Janmashtami, teams of young people form human pyramids to reach a pot of curd hung high above.",
+          "hint": "The word means 'the eighth day of birth'."
+        },
+        {
+          "code": "cul-fes-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💃",
+          "text": "Bihu, with its joyful folk dance, is the famous festival of which state?",
+          "options": [
+            "Assam",
+            "Karnataka",
+            "Himachal Pradesh",
+            "Haryana"
+          ],
+          "answer": 0,
+          "explanation": "Assam celebrates Bihu three times a year. The Rongali Bihu in April marks the new year.",
+          "hint": "It is in the northeast."
+        }
+      ]
+    },
+    {
+      "slug": "monuments-heritage",
+      "name": "Monuments and Heritage",
+      "questions": [
+        {
+          "code": "cul-mon-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏛️",
+          "text": "Which gate in Delhi is a war memorial with names of soldiers carved on it?",
+          "options": [
+            "India Gate",
+            "Gateway of India",
+            "Buland Darwaza",
+            "Lotus Gate"
+          ],
+          "answer": 0,
+          "explanation": "India Gate was built to remember the Indian soldiers who died in the First World War.",
+          "hint": "It is named after the whole country."
+        },
+        {
+          "code": "cul-mon-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⛵",
+          "text": "The Gateway of India, an arch facing the Arabian Sea, is in which city?",
+          "options": [
+            "Mumbai",
+            "Kolkata",
+            "Chennai",
+            "Jaipur"
+          ],
+          "answer": 0,
+          "explanation": "The Gateway of India was built in 1924 in Mumbai, near the Taj Mahal Palace hotel.",
+          "hint": "It is the City of Dreams."
+        },
+        {
+          "code": "cul-mon-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🗼",
+          "text": "The Qutub Minar, a very tall tower of red sandstone, stands in which city?",
+          "options": [
+            "Delhi",
+            "Lucknow",
+            "Bhopal",
+            "Patna"
+          ],
+          "answer": 0,
+          "explanation": "The Qutub Minar is about 73 metres tall and is a UNESCO World Heritage Site.",
+          "hint": "It is in the capital."
+        },
+        {
+          "code": "cul-mon-04",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌬️",
+          "text": "Hawa Mahal, the 'Palace of Winds' with hundreds of small windows, is in which city?",
+          "options": [
+            "Jaipur",
+            "Jodhpur",
+            "Udaipur",
+            "Jaisalmer"
+          ],
+          "answer": 0,
+          "explanation": "Hawa Mahal was built in 1799 in the Pink City of Jaipur. Its windows let cool air flow in.",
+          "hint": "It is the Pink City."
+        },
+        {
+          "code": "cul-mon-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🕌",
+          "text": "The Charminar, a monument with four minarets, is in which city?",
+          "options": [
+            "Hyderabad",
+            "Bengaluru",
+            "Kochi",
+            "Ahmedabad"
+          ],
+          "answer": 0,
+          "explanation": "Charminar means 'four towers'. It was built in 1591 in Hyderabad.",
+          "hint": "The city is famous for biryani and pearls."
+        },
+        {
+          "code": "cul-mon-06",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "☀️",
+          "text": "The Sun Temple at Konark, built like a giant chariot with stone wheels, is in which state?",
+          "options": [
+            "Odisha",
+            "Karnataka",
+            "Madhya Pradesh",
+            "Telangana"
+          ],
+          "answer": 0,
+          "explanation": "The Konark Sun Temple was built in the 13th century and is a UNESCO World Heritage Site.",
+          "hint": "Puri is nearby."
+        },
+        {
+          "code": "cul-mon-07",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎨",
+          "text": "The Ajanta and Ellora cave temples, with carvings and paintings, are in which state?",
+          "options": [
+            "Maharashtra",
+            "Uttar Pradesh",
+            "Kerala",
+            "Haryana"
+          ],
+          "answer": 0,
+          "explanation": "The caves near Aurangabad (Chhatrapati Sambhajinagar) are cut into rock and are many centuries old.",
+          "hint": "Mumbai is in this state."
+        },
+        {
+          "code": "cul-mon-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌟",
+          "text": "Which city is home to the Golden Temple (Harmandir Sahib)?",
+          "options": [
+            "Amritsar",
+            "Ludhiana",
+            "Shimla",
+            "Jammu"
+          ],
+          "answer": 0,
+          "explanation": "The Golden Temple in Amritsar is the holiest shrine of Sikhs. It serves free meals to thousands every day.",
+          "hint": "It is in Punjab."
+        }
+      ]
+    },
+    {
+      "slug": "food-clothing",
+      "name": "Food and Clothing",
+      "questions": [
+        {
+          "code": "cul-foo-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🫓",
+          "text": "Which Indian flatbread is made by rolling wheat flour dough and cooking it on a tawa?",
+          "options": [
+            "Roti (chapati)",
+            "Idli",
+            "Dosa",
+            "Rasgulla"
+          ],
+          "answer": 0,
+          "explanation": "Roti is eaten with dal and vegetables in many parts of India.",
+          "hint": "It is round and flat."
+        },
+        {
+          "code": "cul-foo-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👘",
+          "text": "Which traditional dress is a long cloth that many Indian women wrap around the body?",
+          "options": [
+            "Saree",
+            "Kilt",
+            "Poncho",
+            "Kimono"
+          ],
+          "answer": 0,
+          "explanation": "A saree is usually five to nine metres long and can be draped in many styles.",
+          "hint": "It is often worn with a blouse."
+        },
+        {
+          "code": "cul-foo-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍯",
+          "text": "Which sweet is made of milk solids, fried and dipped in sugar syrup?",
+          "options": [
+            "Gulab jamun",
+            "Samosa",
+            "Papad",
+            "Pakora"
+          ],
+          "answer": 0,
+          "explanation": "Gulab jamun is a favourite dessert at festivals and weddings.",
+          "hint": "It is soft, round and sweet."
+        },
+        {
+          "code": "cul-foo-04",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🥞",
+          "text": "Which South Indian dish is a thin crispy pancake made from fermented rice and lentil batter?",
+          "options": [
+            "Dosa",
+            "Poha",
+            "Paratha",
+            "Dhokla"
+          ],
+          "answer": 0,
+          "explanation": "Dosa is served with sambar and chutney.",
+          "hint": "It is eaten with sambar."
+        },
+        {
+          "code": "cul-foo-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧺",
+          "text": "Which traditional garment is a long piece of cloth wrapped around the waist and legs by men?",
+          "options": [
+            "Dhoti",
+            "Sherwani",
+            "Lehenga",
+            "Poncho"
+          ],
+          "answer": 0,
+          "explanation": "The dhoti is worn in many parts of India, for example in Tamil Nadu, Bengal and Kerala.",
+          "hint": "It has no stitching."
+        },
+        {
+          "code": "cul-foo-06",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🟡",
+          "text": "Dhokla, a soft steamed snack made from gram flour, comes from which state?",
+          "options": [
+            "Gujarat",
+            "Kerala",
+            "Odisha",
+            "Tripura"
+          ],
+          "answer": 0,
+          "explanation": "Dhokla is a popular Gujarati snack, often eaten with green chutney.",
+          "hint": "Ahmedabad is in this state."
+        },
+        {
+          "code": "cul-foo-07",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌶️",
+          "text": "Which spice is often called the 'king of spices' in India?",
+          "options": [
+            "Black pepper",
+            "Turmeric",
+            "Cumin",
+            "Saffron"
+          ],
+          "answer": 0,
+          "explanation": "Black pepper from Kerala was so prized that it was once traded like gold. Cardamom is called the queen of spices.",
+          "hint": "It is sometimes called 'black gold'."
+        },
+        {
+          "code": "cul-foo-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧥",
+          "text": "The pheran, a long loose woollen tunic, is the traditional dress of which region?",
+          "options": [
+            "Kashmir",
+            "Goa",
+            "Rajasthan",
+            "Tamil Nadu"
+          ],
+          "answer": 0,
+          "explanation": "People in Kashmir wear a pheran to keep warm in the cold winter.",
+          "hint": "It is a very cold region in the north."
+        }
+      ]
+    },
+    {
+      "slug": "languages-traditions",
+      "name": "Languages and Traditions",
+      "questions": [
+        {
+          "code": "cul-lan-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🙏",
+          "text": "What is the traditional Indian greeting made with folded hands?",
+          "options": [
+            "Namaste",
+            "Handshake",
+            "Bow",
+            "Salute"
+          ],
+          "answer": 0,
+          "explanation": "Namaste means 'I bow to you' and is a polite greeting.",
+          "hint": "It starts with N."
+        },
+        {
+          "code": "cul-lan-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🗣️",
+          "text": "Which language is spoken by the largest number of people in India?",
+          "options": [
+            "Hindi",
+            "Tamil",
+            "Bengali",
+            "Telugu"
+          ],
+          "answer": 0,
+          "explanation": "Hindi is spoken by more people than any other language in India, but India has hundreds of languages.",
+          "hint": "It is the language of most Bollywood films."
+        },
+        {
+          "code": "cul-lan-03",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🖐️",
+          "text": "Mehndi (henna) is applied to which body part at weddings and festivals?",
+          "options": [
+            "Hands",
+            "Hair",
+            "Feet only",
+            "Face"
+          ],
+          "answer": 0,
+          "explanation": "Brides and guests decorate their hands with beautiful patterns made of henna paste.",
+          "hint": "It is done on palms."
+        },
+        {
+          "code": "cul-lan-04",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📖",
+          "text": "How many languages are listed in the Eighth Schedule of the Indian Constitution?",
+          "options": [
+            "22",
+            "10",
+            "5",
+            "100"
+          ],
+          "answer": 0,
+          "explanation": "The Constitution recognises 22 scheduled languages, such as Hindi, Bengali, Tamil and Sanskrit.",
+          "hint": "More than twenty."
+        },
+        {
+          "code": "cul-lan-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "✍️",
+          "text": "In which script is Hindi written?",
+          "options": [
+            "Devanagari",
+            "Roman",
+            "Gurmukhi",
+            "Tamil script"
+          ],
+          "answer": 0,
+          "explanation": "Hindi, Marathi, Nepali and Sanskrit are all written in the Devanagari script.",
+          "hint": "It has a line on top of letters."
+        },
+        {
+          "code": "cul-lan-06",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📜",
+          "text": "In which language was the original Ramayana by Valmiki composed?",
+          "options": [
+            "Sanskrit",
+            "Hindi",
+            "Tamil",
+            "Persian"
+          ],
+          "answer": 0,
+          "explanation": "Valmiki wrote the Ramayana in Sanskrit, an ancient language of India.",
+          "hint": "It is an ancient language."
+        },
+        {
+          "code": "cul-lan-07",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌴",
+          "text": "Malayalam is the main language of which state?",
+          "options": [
+            "Kerala",
+            "Karnataka",
+            "Andhra Pradesh",
+            "Odisha"
+          ],
+          "answer": 0,
+          "explanation": "Malayalam is spoken by about 35 million people, mostly in Kerala.",
+          "hint": "Its capital is Thiruvananthapuram."
+        },
+        {
+          "code": "cul-lan-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧵",
+          "text": "Raksha Bandhan celebrates the bond between whom?",
+          "options": [
+            "Brothers and sisters",
+            "Teachers and students",
+            "Neighbours",
+            "Grandparents and friends"
+          ],
+          "answer": 0,
+          "explanation": "Sisters tie a rakhi on their brothers' wrists, and brothers promise to protect them.",
+          "hint": "A sister ties a thread."
+        }
+      ]
+    },
+    {
+      "slug": "national-symbols",
+      "name": "National Symbols and Heritage",
+      "questions": [
+        {
+          "code": "cul-sym-01",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🪷",
+          "text": "What is India's national flower?",
+          "options": [
+            "Lotus",
+            "Rose",
+            "Marigold",
+            "Jasmine"
+          ],
+          "answer": 0,
+          "explanation": "The lotus grows in muddy water but stays beautiful and clean. It is a symbol of purity.",
+          "hint": "It grows in ponds."
+        },
+        {
+          "code": "cul-sym-02",
+          "difficulty": "easy",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🇮🇳",
+          "hideBackdrop": true, "text": "What are the three colours on India's national flag, from top to bottom?",
+          "options": [
+            "Saffron, white, green",
+            "Green, white, saffron",
+            "White, saffron, green",
+            "Blue, white, red"
+          ],
+          "answer": 0,
+          "explanation": "The flag has saffron at the top, white in the middle with the Ashoka Chakra, and green at the bottom.",
+          "hint": "The top stripe is the colour of a sunrise."
+        },
+        {
+          "code": "cul-sym-03",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "☸️",
+          "hideBackdrop": true, "text": "How many spokes does the Ashoka Chakra on India's flag have?",
+          "options": [
+            "24",
+            "12",
+            "8",
+            "36"
+          ],
+          "answer": 0,
+          "explanation": "The 24 spokes stand for the 24 hours of the day, showing that life keeps moving forward.",
+          "hint": "It equals the hours in a day."
+        },
+        {
+          "code": "cul-sym-04",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🥭",
+          "text": "Which is India's national fruit?",
+          "options": [
+            "Mango",
+            "Banana",
+            "Apple",
+            "Guava"
+          ],
+          "answer": 0,
+          "explanation": "India is the largest producer of mangoes in the world.",
+          "hint": "It is known as the 'king of fruits'."
+        },
+        {
+          "code": "cul-sym-05",
+          "difficulty": "medium",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏞️",
+          "text": "Which river was declared India's national river in 2008?",
+          "options": [
+            "The Ganga",
+            "The Yamuna",
+            "The Brahmaputra",
+            "The Indus"
+          ],
+          "answer": 0,
+          "explanation": "The Ganga is sacred to millions of people and is central to many festivals.",
+          "hint": "It flows through Varanasi."
+        },
+        {
+          "code": "cul-sym-06",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌳",
+          "text": "Which tree is India's national tree, known for its many aerial roots?",
+          "options": [
+            "Banyan",
+            "Neem",
+            "Peepal",
+            "Teak"
+          ],
+          "answer": 0,
+          "explanation": "The banyan spreads by dropping roots from its branches. The Great Banyan in Kolkata is over 250 years old.",
+          "hint": "Its branches grow roots that hang down."
+        },
+        {
+          "code": "cul-sym-07",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🐬",
+          "text": "Which is India's national aquatic animal?",
+          "options": [
+            "The Ganges river dolphin",
+            "The blue whale",
+            "The sea turtle",
+            "The crocodile"
+          ],
+          "answer": 0,
+          "explanation": "The Ganges river dolphin is almost blind and finds its way with sound. It is endangered.",
+          "hint": "It lives in a freshwater river."
+        },
+        {
+          "code": "cul-sym-08",
+          "difficulty": "hard",
+          "ageMin": 8,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🕊️",
+          "hideBackdrop": true, "text": "Which colour in the national flag stands for peace and truth?",
+          "options": [
+            "White",
+            "Saffron",
+            "Green",
+            "Blue"
+          ],
+          "answer": 0,
+          "explanation": "Saffron stands for courage, white for peace and truth, and green for faith and growth.",
+          "hint": "It is the colour of a dove."
+        }
+      ]
+    }
+  ]
+}

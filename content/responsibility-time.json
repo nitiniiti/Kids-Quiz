@@ -1,0 +1,763 @@
+{
+  "subject": {
+    "slug": "responsibility-time",
+    "name": "Responsibility & Time",
+    "emoji": "⏰",
+    "blurb": "Helping at home, being organised and using time well",
+    "category": "habits",
+    "order": 3
+  },
+  "topics": [
+    {
+      "slug": "helping-at-home",
+      "name": "Helping at Home",
+      "questions": [
+        {
+          "code": "res-hom-01",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🛏️",
+          "text": "Which of these helps at home?",
+          "options": [
+            "Making your bed",
+            "Throwing your clothes around",
+            "Scribbling on walls",
+            "Hiding the dishes"
+          ],
+          "answer": 0,
+          "explanation": "Small jobs like making your bed help the whole family.",
+          "hint": "Tidy up."
+        },
+        {
+          "code": "res-hom-02",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧺",
+          "text": "Where do dirty clothes go?",
+          "options": [
+            "In the laundry basket",
+            "On the floor",
+            "Under the bed",
+            "In the fridge"
+          ],
+          "answer": 0,
+          "explanation": "A laundry basket keeps the room tidy.",
+          "hint": "It is a basket."
+        },
+        {
+          "code": "res-hom-03",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧸",
+          "text": "After playing, what should you do with your toys?",
+          "options": [
+            "Put them back in their place",
+            "Leave them on the stairs",
+            "Throw them away",
+            "Bury them"
+          ],
+          "answer": 0,
+          "explanation": "Putting toys away keeps them safe and the house tidy.",
+          "hint": "Clean up."
+        },
+        {
+          "code": "res-hom-04",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🪴",
+          "text": "Which job can a 10-year-old do safely at home?",
+          "options": [
+            "Watering the plants",
+            "Using a sharp knife alone",
+            "Turning on the gas stove alone",
+            "Climbing on the roof"
+          ],
+          "answer": 0,
+          "explanation": "Choose jobs that are safe, like watering plants.",
+          "hint": "Safe and simple."
+        },
+        {
+          "code": "res-hom-05",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👨‍👩‍👧",
+          "text": "Why should everyone in a family help at home?",
+          "options": [
+            "It shares the work and shows care",
+            "It is a punishment",
+            "So adults can do nothing",
+            "Because it is boring"
+          ],
+          "answer": 0,
+          "explanation": "Teamwork makes home life easier for everyone.",
+          "hint": "Teamwork."
+        },
+        {
+          "code": "res-hom-06",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧃",
+          "text": "You spill juice on the floor. What is the responsible thing to do?",
+          "options": [
+            "Tell a grown-up and help wipe it up",
+            "Leave it",
+            "Blame your brother",
+            "Hide it under a rug"
+          ],
+          "answer": 0,
+          "explanation": "Fixing your own mess is responsible.",
+          "hint": "Clean it up."
+        },
+        {
+          "code": "res-hom-07",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎯",
+          "text": "What does 'responsibility' mean?",
+          "options": [
+            "Doing your duties and owning your choices",
+            "Getting rewards",
+            "Doing nothing",
+            "Blaming others"
+          ],
+          "answer": 0,
+          "explanation": "Responsible people do what they should and admit their mistakes.",
+          "hint": "Own your actions."
+        },
+        {
+          "code": "res-hom-08",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧹",
+          "text": "What is the best way to handle a chore you do not like?",
+          "options": [
+            "Do it properly and finish it",
+            "Do it badly on purpose",
+            "Pretend to be sick",
+            "Secretly ask a friend to do it"
+          ],
+          "answer": 0,
+          "explanation": "Finishing chores well builds good habits.",
+          "hint": "Just do it well."
+        }
+      ]
+    },
+    {
+      "slug": "organising-belongings",
+      "name": "Organising Belongings",
+      "questions": [
+        {
+          "code": "res-org-01",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎒",
+          "text": "Where should you keep your school books?",
+          "options": [
+            "In your school bag",
+            "On the road",
+            "In the sink",
+            "In the dustbin"
+          ],
+          "answer": 0,
+          "explanation": "A school bag keeps books together and safe.",
+          "hint": "You carry it on your back."
+        },
+        {
+          "code": "res-org-02",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍱",
+          "text": "What should you pack for school the night before?",
+          "options": [
+            "Your bag and lunch",
+            "Your bed",
+            "The television",
+            "A sofa"
+          ],
+          "answer": 0,
+          "explanation": "Packing early avoids a rush in the morning.",
+          "hint": "Get ready early."
+        },
+        {
+          "code": "res-org-03",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🗂️",
+          "text": "What do we call a tidy, well-arranged room?",
+          "options": [
+            "Organised",
+            "Messy",
+            "Noisy",
+            "Broken"
+          ],
+          "answer": 0,
+          "explanation": "Organised means everything has a place.",
+          "hint": "A place for everything."
+        },
+        {
+          "code": "res-org-04",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔍",
+          "text": "Why is it smart to keep things in the same place every day?",
+          "options": [
+            "You can find them quickly",
+            "So you lose them",
+            "So you can hide them",
+            "So nobody can use them"
+          ],
+          "answer": 0,
+          "explanation": "A fixed place saves time looking.",
+          "hint": "No more searching."
+        },
+        {
+          "code": "res-org-05",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "✏️",
+          "text": "Some things are missing from your pencil box. What is a good habit?",
+          "options": [
+            "Check your bag and keep a list",
+            "Borrow from everyone every day",
+            "Ignore it",
+            "Blame your friends"
+          ],
+          "answer": 0,
+          "explanation": "Checking and listing helps you keep track.",
+          "hint": "Count your things."
+        },
+        {
+          "code": "res-org-06",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎁",
+          "text": "What should you do with a toy you no longer use?",
+          "options": [
+            "Give it to someone who can enjoy it",
+            "Break it",
+            "Bury it",
+            "Hide it"
+          ],
+          "answer": 0,
+          "explanation": "Sharing old toys is kind and helps the planet.",
+          "hint": "Pass it on."
+        },
+        {
+          "code": "res-org-07",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📚",
+          "text": "Which habit keeps a school bag neat?",
+          "options": [
+            "Sorting books by subject",
+            "Stuffing everything in",
+            "Carrying only snacks",
+            "Never opening it"
+          ],
+          "answer": 0,
+          "explanation": "Sorting keeps things easy to find.",
+          "hint": "Sort it."
+        },
+        {
+          "code": "res-org-08",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📖",
+          "text": "You borrowed a friend's book. What is the responsible thing to do?",
+          "options": [
+            "Take care of it and return it on time",
+            "Lose it",
+            "Write in it",
+            "Keep it forever"
+          ],
+          "answer": 0,
+          "explanation": "Respecting other people's things builds trust.",
+          "hint": "Give it back."
+        }
+      ]
+    },
+    {
+      "slug": "planning-time",
+      "name": "Planning and Time Management",
+      "questions": [
+        {
+          "code": "res-pln-01",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🕐",
+          "text": "Which tool tells us the time?",
+          "options": [
+            "A clock",
+            "A spoon",
+            "A shoe",
+            "A book"
+          ],
+          "answer": 0,
+          "explanation": "Clocks and watches show the time.",
+          "hint": "Tick tock.",
+          "hideBackdrop": true
+        },
+        {
+          "code": "res-pln-02",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⌛",
+          "text": "How many minutes are in one hour?",
+          "options": [
+            "60",
+            "10",
+            "100",
+            "24"
+          ],
+          "answer": 0,
+          "explanation": "One hour has 60 minutes.",
+          "hint": "Count by minutes."
+        },
+        {
+          "code": "res-pln-03",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌅",
+          "text": "Which comes first in the morning?",
+          "options": [
+            "Waking up",
+            "Going to bed",
+            "Dinner",
+            "Moonrise"
+          ],
+          "answer": 0,
+          "explanation": "You wake up before you start your day.",
+          "hint": "You open your eyes."
+        },
+        {
+          "code": "res-pln-04",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📝",
+          "text": "What is a 'to-do list'?",
+          "options": [
+            "A list of things you plan to do",
+            "A list of toys",
+            "A list of presents",
+            "A list of friends"
+          ],
+          "answer": 0,
+          "explanation": "A to-do list helps you remember tasks.",
+          "hint": "Things to do."
+        },
+        {
+          "code": "res-pln-05",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📅",
+          "text": "A daily timetable helps you to...",
+          "options": [
+            "Plan what to do and when",
+            "Grow taller",
+            "Cook faster",
+            "Paint walls"
+          ],
+          "answer": 0,
+          "explanation": "A timetable gives your day a plan.",
+          "hint": "It sets a plan."
+        },
+        {
+          "code": "res-pln-06",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎮",
+          "text": "You have homework due tomorrow and a game you love. What is a good plan?",
+          "options": [
+            "Finish homework first, then play",
+            "Play all day and do homework at midnight",
+            "Skip the homework",
+            "Ask someone else to do it"
+          ],
+          "answer": 0,
+          "explanation": "Doing important work first leaves time for fun.",
+          "hint": "Work first."
+        },
+        {
+          "code": "res-pln-07",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🥇",
+          "text": "What does 'prioritising' mean?",
+          "options": [
+            "Deciding what is most important to do first",
+            "Doing everything at once",
+            "Doing nothing",
+            "Choosing only the easiest task"
+          ],
+          "answer": 0,
+          "explanation": "Prioritising helps you use time wisely.",
+          "hint": "Most important first."
+        },
+        {
+          "code": "res-pln-08",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧩",
+          "text": "A big project is due in a week. What is the best plan?",
+          "options": [
+            "Split it into small parts and do one each day",
+            "Do it all the night before",
+            "Wait and hope",
+            "Ignore it"
+          ],
+          "answer": 0,
+          "explanation": "Small steps make big tasks easy.",
+          "hint": "Little by little."
+        }
+      ]
+    },
+    {
+      "slug": "punctuality-focus",
+      "name": "Punctuality and Focus",
+      "questions": [
+        {
+          "code": "res-pun-01",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⏰",
+          "text": "What does being 'on time' mean?",
+          "options": [
+            "Arriving when you are expected",
+            "Arriving very late",
+            "Not coming",
+            "Leaving early"
+          ],
+          "answer": 0,
+          "explanation": "On time means not late.",
+          "hint": "Not late."
+        },
+        {
+          "code": "res-pun-02",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏫",
+          "text": "What should you do to reach school on time?",
+          "options": [
+            "Wake up on time and get ready",
+            "Sleep in",
+            "Walk very slowly",
+            "Skip breakfast"
+          ],
+          "answer": 0,
+          "explanation": "Waking up on time gives you enough time to get ready.",
+          "hint": "Start early."
+        },
+        {
+          "code": "res-pun-03",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🕘",
+          "text": "What do we call someone who is never late?",
+          "options": [
+            "Punctual",
+            "Lazy",
+            "Sleepy",
+            "Slow"
+          ],
+          "answer": 0,
+          "explanation": "A punctual person is always on time.",
+          "hint": "It starts with P."
+        },
+        {
+          "code": "res-pun-04",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🚪",
+          "text": "Why is arriving late to class not good?",
+          "options": [
+            "You miss lessons and disturb others",
+            "It is fun",
+            "It saves time",
+            "It helps the teacher"
+          ],
+          "answer": 0,
+          "explanation": "Being late makes you miss things and disturbs the class.",
+          "hint": "Think of the lesson."
+        },
+        {
+          "code": "res-pun-05",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👕",
+          "text": "How can you avoid a morning rush?",
+          "options": [
+            "Prepare your bag and uniform the night before",
+            "Do everything in the morning",
+            "Wake up at the last minute",
+            "Skip school"
+          ],
+          "answer": 0,
+          "explanation": "Planning ahead makes mornings calm.",
+          "hint": "Get ready the night before."
+        },
+        {
+          "code": "res-pun-06",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📱",
+          "text": "What distracts you most while studying?",
+          "options": [
+            "A phone or TV nearby",
+            "A quiet desk",
+            "A glass of water",
+            "Good light"
+          ],
+          "answer": 0,
+          "explanation": "Phones and TV pull your attention away.",
+          "hint": "It has a screen."
+        },
+        {
+          "code": "res-pun-07",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🤝",
+          "text": "You promise to meet a friend at 4 pm. What does being punctual show?",
+          "options": [
+            "You respect their time",
+            "You do not care",
+            "You are bossy",
+            "You are sleepy"
+          ],
+          "answer": 0,
+          "explanation": "Being on time shows respect.",
+          "hint": "Respect."
+        },
+        {
+          "code": "res-pun-08",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎯",
+          "text": "What is a good way to stay focused for 25 minutes?",
+          "options": [
+            "Work without distractions, then take a short break",
+            "Check your phone every minute",
+            "Chat with friends",
+            "Change task every minute"
+          ],
+          "answer": 0,
+          "explanation": "Short focused work and breaks help you concentrate.",
+          "hint": "Focus, then rest."
+        }
+      ]
+    },
+    {
+      "slug": "independence-self-care",
+      "name": "Independence and Self-care",
+      "questions": [
+        {
+          "code": "res-ind-01",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👕",
+          "text": "Which of these can you learn to do by yourself?",
+          "options": [
+            "Dressing yourself",
+            "Driving a car",
+            "Flying a plane",
+            "Running a bank"
+          ],
+          "answer": 0,
+          "explanation": "Learning to dress yourself is a step to independence.",
+          "hint": "Something you wear."
+        },
+        {
+          "code": "res-ind-02",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍽️",
+          "text": "What should you do after you finish eating?",
+          "options": [
+            "Put your plate in the sink",
+            "Leave it on the floor",
+            "Throw it away",
+            "Hide it"
+          ],
+          "answer": 0,
+          "explanation": "Clearing up after yourself is a good habit.",
+          "hint": "Be tidy."
+        },
+        {
+          "code": "res-ind-03",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🤔",
+          "text": "You need help with a hard homework question. What is a good first step?",
+          "options": [
+            "Try on your own, then ask for help if stuck",
+            "Give up",
+            "Copy from someone",
+            "Cry"
+          ],
+          "answer": 0,
+          "explanation": "Trying first and asking for help when needed is smart.",
+          "hint": "Try, then ask."
+        },
+        {
+          "code": "res-ind-04",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌱",
+          "text": "Which shows independence?",
+          "options": [
+            "Getting ready for school on your own",
+            "Waiting for someone to do everything",
+            "Refusing to try",
+            "Blaming everyone"
+          ],
+          "answer": 0,
+          "explanation": "Doing things yourself shows independence.",
+          "hint": "Do it yourself."
+        },
+        {
+          "code": "res-ind-05",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🙋",
+          "text": "Why is it okay to ask for help?",
+          "options": [
+            "Everyone needs help sometimes",
+            "It means you are weak",
+            "It is always cheating",
+            "It wastes time"
+          ],
+          "answer": 0,
+          "explanation": "Asking for help is a smart way to learn.",
+          "hint": "Everybody does."
+        },
+        {
+          "code": "res-ind-06",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔁",
+          "text": "What should you do if you make a mistake?",
+          "options": [
+            "Learn from it and try again",
+            "Hide it",
+            "Blame someone",
+            "Quit forever"
+          ],
+          "answer": 0,
+          "explanation": "Mistakes help us learn.",
+          "hint": "Learn and retry."
+        },
+        {
+          "code": "res-ind-07",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🙌",
+          "text": "What does 'taking ownership' of a mistake mean?",
+          "options": [
+            "Admitting it and fixing it",
+            "Denying it",
+            "Ignoring it",
+            "Blaming others"
+          ],
+          "answer": 0,
+          "explanation": "Owning a mistake means saying so and putting it right.",
+          "hint": "Own it."
+        },
+        {
+          "code": "res-ind-08",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💪",
+          "text": "Which choice shows self-discipline?",
+          "options": [
+            "Finishing homework before playing",
+            "Always playing first",
+            "Skipping homework",
+            "Doing homework carelessly"
+          ],
+          "answer": 0,
+          "explanation": "Self-discipline is doing what matters first.",
+          "hint": "Do hard things first."
+        }
+      ]
+    }
+  ]
+}

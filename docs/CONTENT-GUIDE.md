@@ -36,7 +36,7 @@ Because choices are shuffled, never write options such as "All of the above" or 
 ## What to aim for
 
 - At least 10 questions per level per subject, or no quiz can be built. The setup script warns below that.
-- More is better. A quiz uses 10, so 15 to 20 per level gives a second attempt that is mostly new. The current bank has 20 Low, 15 Medium and 15 High per subject.
+- More is better. A quiz uses 10, so 15 to 20 per level gives a second attempt that is mostly new. The first 12 subjects have 20 Low, 15 Medium and 15 High. The newer 7 have 14, 13 and 13.
 - Per topic, aim for 4 Low, 3 Medium and 3 High so every topic appears at every level.
 
 ## Levels
@@ -61,6 +61,13 @@ Because choices are shuffled, never write options such as "All of the above" or 
 | Logical Reasoning | Number Patterns, Shapes and Visual Patterns, Riddles, Logic Puzzles, Odd One Out and Analogies |
 | Animals & Nature | Mammals, Birds and Insects, Oceans and Sea Life, Habitats and Nature, Amazing Animal Facts |
 | Art & Creativity | Colours and Drawing, Famous Artists and Paintings, Music and Instruments, Dance and Crafts, Design and Creativity |
+| Space & Astronomy | Planets and Moons, Stars Sun and Galaxies, Space Exploration, Astronauts and Life in Space, Sky Watching |
+| Environment | Climate and Weather, Pollution, Recycling and Waste, Water and Energy, Protecting Nature |
+| Inventions & Discoveries | Famous Inventors, Modern Technology, Scientific Discoveries, Everyday Inventions, Transport and Communication |
+| India & Culture | Festivals, Monuments and Heritage, Food and Clothing, Languages and Traditions, National Symbols and Heritage |
+| General Knowledge | World Records, Famous Landmarks, Everyday Knowledge, Fun Facts, Firsts and Awards |
+| Money & Finance | Earning and Saving, Spending and Budgeting, Banks and Payments, Needs and Wants, Smart Money |
+| Music & Entertainment | Instruments of the World, Music Basics, Indian Music, Composers and Songs, Entertainment and Fun |
 | Super Heroes | Marvel Heroes, DC Heroes, Powers and Gadgets, Indian Superheroes, Villains and Sidekicks |
 | Sports | Cricket, Football, Olympics, Indian Sports Stars, Games and Rules |
 
@@ -80,7 +87,7 @@ Changing the text, options, answer or explanation raises the question's `version
 
 ## Review status
 
-The 600 questions were drafted by the development assistant and have not had an independent fact check. Review them before real use, especially Movies, Super Heroes, Sports, History and Art, where facts and names are easy to get wrong.
+The 1,040 questions were drafted by the development assistant and have not had an independent fact check. Review them before real use, especially Movies, Super Heroes, Sports, History and Art, where facts and names are easy to get wrong.
 
 ## Photos
 

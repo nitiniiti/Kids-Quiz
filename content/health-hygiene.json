@@ -1,0 +1,763 @@
+{
+  "subject": {
+    "slug": "health-hygiene",
+    "name": "Health & Hygiene",
+    "emoji": "🪥",
+    "blurb": "Clean habits, healthy food, exercise and sleep",
+    "category": "habits",
+    "order": 1
+  },
+  "topics": [
+    {
+      "slug": "handwashing-cleanliness",
+      "name": "Handwashing and Cleanliness",
+      "questions": [
+        {
+          "code": "hea-cln-01",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧼",
+          "text": "What do we use with clean water to wash our hands properly?",
+          "options": [
+            "Soap",
+            "Sand",
+            "Juice",
+            "Oil"
+          ],
+          "answer": 0,
+          "explanation": "Soap lifts germs and dirt off your skin so the water can rinse them away.",
+          "hint": "It makes bubbles."
+        },
+        {
+          "code": "hea-cln-02",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍽️",
+          "text": "When should you always wash your hands?",
+          "options": [
+            "Before you eat",
+            "Never",
+            "Only once a week",
+            "Only on holidays"
+          ],
+          "answer": 0,
+          "explanation": "Hands touch many things, so wash them before eating and after using the toilet.",
+          "hint": "Think of mealtime."
+        },
+        {
+          "code": "hea-cln-03",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🚿",
+          "text": "How often should you take a bath or shower?",
+          "options": [
+            "Every day",
+            "Once a year",
+            "Only when it rains",
+            "Never"
+          ],
+          "answer": 0,
+          "explanation": "A daily wash keeps your skin clean and fresh.",
+          "hint": "Every single day."
+        },
+        {
+          "code": "hea-cln-04",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⏱️",
+          "text": "About how long should you scrub your hands with soap?",
+          "options": [
+            "About 20 seconds",
+            "1 second",
+            "2 seconds",
+            "10 minutes"
+          ],
+          "answer": 0,
+          "explanation": "Singing 'Happy Birthday' twice takes about 20 seconds.",
+          "hint": "Sing a song twice."
+        },
+        {
+          "code": "hea-cln-05",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🤧",
+          "text": "What is the best way to sneeze or cough?",
+          "options": [
+            "Into your elbow or a tissue",
+            "Into your bare hands",
+            "Straight at a friend",
+            "With your mouth wide open"
+          ],
+          "answer": 0,
+          "explanation": "Covering with your elbow or a tissue stops germs from spreading.",
+          "hint": "Not your hands."
+        },
+        {
+          "code": "hea-cln-06",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🫧",
+          "text": "Why does soap clean better than plain water?",
+          "options": [
+            "It helps lift germs and dirt off your skin",
+            "It makes your hands hot",
+            "It adds colour to your skin",
+            "It makes germs stronger"
+          ],
+          "answer": 0,
+          "explanation": "Soap breaks up oil and dirt so the water can wash them away.",
+          "hint": "Think of lifting dirt away."
+        },
+        {
+          "code": "hea-cln-07",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔬",
+          "text": "Germs are too small to see with our eyes. What do we need to see them?",
+          "options": [
+            "A microscope",
+            "A ruler",
+            "A torch",
+            "A mirror"
+          ],
+          "answer": 0,
+          "explanation": "A microscope makes tiny things look big.",
+          "hint": "It magnifies."
+        },
+        {
+          "code": "hea-cln-08",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🗑️",
+          "text": "You used a tissue for your runny nose. What is the best next step?",
+          "options": [
+            "Put it in the bin and wash your hands",
+            "Keep it in your pocket",
+            "Give it to a friend",
+            "Leave it on the desk"
+          ],
+          "answer": 0,
+          "explanation": "Used tissues carry germs, so bin them and wash your hands.",
+          "hint": "Germs stay on it."
+        }
+      ]
+    },
+    {
+      "slug": "teeth-body-care",
+      "name": "Teeth and Body Care",
+      "questions": [
+        {
+          "code": "hea-bdy-01",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🪥",
+          "text": "How many times a day should you brush your teeth?",
+          "options": [
+            "Twice",
+            "Never",
+            "Once a week",
+            "Ten times"
+          ],
+          "answer": 0,
+          "explanation": "Brush in the morning and again before bed.",
+          "hint": "Morning and night."
+        },
+        {
+          "code": "hea-bdy-02",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🦷",
+          "text": "What do we put on a toothbrush?",
+          "options": [
+            "Toothpaste",
+            "Soap",
+            "Butter",
+            "Sand"
+          ],
+          "answer": 0,
+          "explanation": "Toothpaste cleans teeth and helps protect them.",
+          "hint": "It is minty.",
+          "hideBackdrop": true
+        },
+        {
+          "code": "hea-bdy-03",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "✂️",
+          "text": "What is a good way to keep your nails clean and safe?",
+          "options": [
+            "Trim them regularly",
+            "Bite them",
+            "Let them grow very long",
+            "Use them to open bottles"
+          ],
+          "answer": 0,
+          "explanation": "Short, clean nails hold less dirt and germs.",
+          "hint": "Use a nail clipper."
+        },
+        {
+          "code": "hea-bdy-04",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍬",
+          "text": "Which food or drink is worst for your teeth if you have it often?",
+          "options": [
+            "Sugary sweets and fizzy drinks",
+            "Milk",
+            "Water",
+            "Carrots"
+          ],
+          "answer": 0,
+          "explanation": "Sugar feeds the germs in your mouth, which can cause holes called cavities.",
+          "hint": "Sugar is the enemy."
+        },
+        {
+          "code": "hea-bdy-05",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔄",
+          "text": "How often should you change your toothbrush?",
+          "options": [
+            "About every three months",
+            "Every ten years",
+            "Never",
+            "Every day"
+          ],
+          "answer": 0,
+          "explanation": "Old bristles wear out and clean less well.",
+          "hint": "About four times a year."
+        },
+        {
+          "code": "hea-bdy-06",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💆",
+          "text": "Why should you wash your hair with shampoo regularly?",
+          "options": [
+            "To remove dirt and oil from your scalp",
+            "To make it smell of mud",
+            "To change its colour",
+            "To make it shorter"
+          ],
+          "answer": 0,
+          "explanation": "A clean scalp keeps hair healthy and itch-free.",
+          "hint": "Think clean."
+        },
+        {
+          "code": "hea-bdy-07",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🦷",
+          "text": "What is the sticky film on teeth that brushing removes?",
+          "options": [
+            "Plaque",
+            "Powder",
+            "Paste",
+            "Pepper"
+          ],
+          "answer": 0,
+          "explanation": "Plaque is a sticky layer of germs that can cause cavities.",
+          "hint": "It starts with P."
+        },
+        {
+          "code": "hea-bdy-08",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👀",
+          "text": "What helps protect your eyes when you read or use a screen?",
+          "options": [
+            "Taking breaks and looking far away",
+            "Staring without blinking",
+            "Reading in the dark",
+            "Rubbing them with dirty hands"
+          ],
+          "answer": 0,
+          "explanation": "Breaks let your eye muscles rest.",
+          "hint": "Rest your eyes."
+        }
+      ]
+    },
+    {
+      "slug": "healthy-eating",
+      "name": "Healthy Eating",
+      "questions": [
+        {
+          "code": "hea-eat-01",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍌",
+          "text": "Which of these is a fruit?",
+          "options": [
+            "Banana",
+            "Carrot",
+            "Spinach",
+            "Rice"
+          ],
+          "answer": 0,
+          "explanation": "A banana is a sweet fruit that grows on a plant.",
+          "hint": "It is yellow."
+        },
+        {
+          "code": "hea-eat-02",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💧",
+          "text": "What should we drink plenty of every day?",
+          "options": [
+            "Water",
+            "Soda",
+            "Energy drinks",
+            "Syrup"
+          ],
+          "answer": 0,
+          "explanation": "Water keeps our body working well.",
+          "hint": "It is clear."
+        },
+        {
+          "code": "hea-eat-03",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🥕",
+          "text": "Which of these is a vegetable?",
+          "options": [
+            "Carrot",
+            "Apple",
+            "Mango",
+            "Grapes"
+          ],
+          "answer": 0,
+          "explanation": "Carrots grow under the soil and are crunchy and healthy.",
+          "hint": "It grows under the ground."
+        },
+        {
+          "code": "hea-eat-04",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🥗",
+          "text": "What is a balanced diet?",
+          "options": [
+            "Eating a mix of different healthy foods",
+            "Eating only sweets",
+            "Eating only one food",
+            "Skipping meals"
+          ],
+          "answer": 0,
+          "explanation": "A balanced diet has grains, vegetables, fruit, protein and dairy.",
+          "hint": "Variety is key."
+        },
+        {
+          "code": "hea-eat-05",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🥛",
+          "text": "Which food helps build strong bones?",
+          "options": [
+            "Milk and curd",
+            "Candy",
+            "Chips",
+            "Soda"
+          ],
+          "answer": 0,
+          "explanation": "Milk and curd contain calcium, which makes bones strong.",
+          "hint": "It has calcium."
+        },
+        {
+          "code": "hea-eat-06",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍎",
+          "text": "Which is the healthier snack?",
+          "options": [
+            "A bowl of fruit",
+            "A bag of chips",
+            "A chocolate bar",
+            "A fizzy drink"
+          ],
+          "answer": 0,
+          "explanation": "Fruit has vitamins and fibre, and much less sugar and salt.",
+          "hint": "It grows on trees or plants."
+        },
+        {
+          "code": "hea-eat-07",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🥚",
+          "text": "Which nutrient in eggs, beans and lentils helps our muscles grow?",
+          "options": [
+            "Protein",
+            "Sugar",
+            "Salt",
+            "Caffeine"
+          ],
+          "answer": 0,
+          "explanation": "Protein helps the body build and repair muscles.",
+          "hint": "Starts with P."
+        },
+        {
+          "code": "hea-eat-08",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌈",
+          "text": "Why is it good to eat fruits and vegetables of many different colours?",
+          "options": [
+            "They give our body different vitamins and minerals",
+            "They all contain exactly the same nutrients",
+            "Colours are only for decoration",
+            "They make us taller overnight"
+          ],
+          "answer": 0,
+          "explanation": "Each colour tends to bring different nutrients.",
+          "hint": "Eat the rainbow."
+        }
+      ]
+    },
+    {
+      "slug": "exercise-fitness",
+      "name": "Exercise and Fitness",
+      "questions": [
+        {
+          "code": "hea-fit-01",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏃",
+          "text": "Which is a good way to be active outdoors?",
+          "options": [
+            "Playing tag",
+            "Lying on the sofa all day",
+            "Watching TV all day",
+            "Sleeping in the park"
+          ],
+          "answer": 0,
+          "explanation": "Running and playing keep your body strong.",
+          "hint": "You run around."
+        },
+        {
+          "code": "hea-fit-02",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "❤️",
+          "text": "What happens to your heart when you run?",
+          "options": [
+            "It beats faster",
+            "It stops",
+            "It goes to sleep",
+            "It turns off"
+          ],
+          "answer": 0,
+          "explanation": "Your heart pumps faster to send more blood to your muscles.",
+          "hint": "Put a hand on your chest."
+        },
+        {
+          "code": "hea-fit-03",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⚽",
+          "text": "How much active play should children get every day?",
+          "options": [
+            "About one hour",
+            "Zero minutes",
+            "One minute",
+            "Only on birthdays"
+          ],
+          "answer": 0,
+          "explanation": "Children need about an hour of active play a day.",
+          "hint": "Sixty minutes."
+        },
+        {
+          "code": "hea-fit-04",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🤸",
+          "text": "Why should you warm up before playing sports?",
+          "options": [
+            "To get your muscles ready and avoid injury",
+            "To make you tired",
+            "To make the game longer",
+            "To skip the game"
+          ],
+          "answer": 0,
+          "explanation": "Warming up prepares your muscles and joints.",
+          "hint": "Get ready first."
+        },
+        {
+          "code": "hea-fit-05",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🪢",
+          "text": "Which is a fun way to exercise with friends?",
+          "options": [
+            "Playing football or skipping rope",
+            "Sitting still in a chair",
+            "Lying down all day",
+            "Staring at a wall"
+          ],
+          "answer": 0,
+          "explanation": "Games with friends make exercise fun.",
+          "hint": "You move a lot."
+        },
+        {
+          "code": "hea-fit-06",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🚰",
+          "text": "What should you do after hard exercise?",
+          "options": [
+            "Drink water and rest",
+            "Skip water",
+            "Eat only sweets",
+            "Stand in the sun for hours"
+          ],
+          "answer": 0,
+          "explanation": "Your body loses water when you sweat, so drink and rest.",
+          "hint": "You are thirsty."
+        },
+        {
+          "code": "hea-fit-07",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💪",
+          "text": "Which muscle gets stronger every time you exercise, even though you cannot see it?",
+          "options": [
+            "Your heart",
+            "Your hair",
+            "Your nails",
+            "Your eyelashes"
+          ],
+          "answer": 0,
+          "explanation": "The heart is a muscle, and exercise makes it stronger.",
+          "hint": "It beats all day."
+        },
+        {
+          "code": "hea-fit-08",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📅",
+          "text": "What is the best way to make exercise a habit?",
+          "options": [
+            "Do a little every day at about the same time",
+            "Do five hours once a month",
+            "Only when you feel like it",
+            "Never plan it"
+          ],
+          "answer": 0,
+          "explanation": "Small, regular activity becomes a habit more easily.",
+          "hint": "Little and often."
+        }
+      ]
+    },
+    {
+      "slug": "sleep-daily-routine",
+      "name": "Sleep and Daily Routine",
+      "questions": [
+        {
+          "code": "hea-slp-01",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌙",
+          "text": "When do we usually sleep?",
+          "options": [
+            "At night",
+            "During lunch",
+            "During assembly",
+            "While eating"
+          ],
+          "answer": 0,
+          "explanation": "Our bodies rest best at night when it is dark.",
+          "hint": "When the moon is out."
+        },
+        {
+          "code": "hea-slp-02",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🛏️",
+          "text": "Which helps you fall asleep at bedtime?",
+          "options": [
+            "A quiet, dark room",
+            "Loud music",
+            "Bright lights",
+            "Running around"
+          ],
+          "answer": 0,
+          "explanation": "Calm and dark tells your body it is time to sleep.",
+          "hint": "Quiet and dark."
+        },
+        {
+          "code": "hea-slp-03",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "☀️",
+          "text": "What should you do first thing in the morning?",
+          "options": [
+            "Brush your teeth",
+            "Skip breakfast",
+            "Stay in pyjamas all day",
+            "Go back to sleep"
+          ],
+          "answer": 0,
+          "explanation": "Brushing teeth is a healthy start to the day.",
+          "hint": "Use a toothbrush."
+        },
+        {
+          "code": "hea-slp-04",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "😴",
+          "text": "About how many hours of sleep do children aged 6 to 12 need each night?",
+          "options": [
+            "9 to 11 hours",
+            "2 hours",
+            "4 hours",
+            "15 hours"
+          ],
+          "answer": 0,
+          "explanation": "Sleep helps you grow, learn and stay healthy.",
+          "hint": "More than 8."
+        },
+        {
+          "code": "hea-slp-05",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📖",
+          "text": "Which is a good bedtime routine?",
+          "options": [
+            "Brush teeth, read a book, lights out",
+            "Eat sweets and play games",
+            "Watch a scary film",
+            "Drink a fizzy drink"
+          ],
+          "answer": 0,
+          "explanation": "A calm routine helps your body get ready to sleep.",
+          "hint": "Calm things."
+        },
+        {
+          "code": "hea-slp-06",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⏰",
+          "text": "Why is a regular wake-up time helpful?",
+          "options": [
+            "Your body gets used to it and feels rested",
+            "It makes you sleepy all day",
+            "It wastes time",
+            "It has no effect"
+          ],
+          "answer": 0,
+          "explanation": "A steady routine keeps your body clock working well.",
+          "hint": "Same time every day."
+        },
+        {
+          "code": "hea-slp-07",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🥱",
+          "text": "What can happen if you do not get enough sleep?",
+          "options": [
+            "You feel grumpy and find it hard to learn",
+            "You grow wings",
+            "You become stronger overnight",
+            "You never feel tired"
+          ],
+          "answer": 0,
+          "explanation": "Sleep helps your brain and mood.",
+          "hint": "Think of a sleepy morning."
+        },
+        {
+          "code": "hea-slp-08",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📵",
+          "text": "Why should screens be switched off before bed?",
+          "options": [
+            "Their light can make it harder to fall asleep",
+            "Screens get tired",
+            "Screens eat dreams",
+            "It saves paper"
+          ],
+          "answer": 0,
+          "explanation": "Bright screen light tells your brain it is still daytime.",
+          "hint": "It is about light."
+        }
+      ]
+    }
+  ]
+}

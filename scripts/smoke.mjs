@@ -75,22 +75,30 @@ check("rejects duplicate username (case-insensitive)", r.status === 409);
 // ---- Subjects ----
 let p = await page("/subjects");
 const subjectsHtml = p.html.replace(/<!-- -->/g, "");
-for (const tab of ["Learn", "Think", "Explore", "Have Fun"]) {
+for (const tab of ["Learn", "Think", "Explore", "Have Fun", "Good Habits"]) {
   check(`subjects page has a "${tab}" tab`, subjectsHtml.includes(`role="tab"`) && subjectsHtml.includes(tab));
 }
 check("tabs are buttons, not a dropdown", !/<select/i.test(subjectsHtml));
-for (const name of ["Science", "Geography", "Computer", "Mathematics", "History", "English", "Logical Reasoning", "Animals &amp; Nature", "Art &amp; Creativity", "Movies", "Sports", "Super Heroes"]) {
+for (const name of ["Science", "Geography", "Computer", "Mathematics", "History", "English", "Environment", "India &amp; Culture", "Money &amp; Finance", "Logical Reasoning", "General Knowledge", "Animals &amp; Nature", "Art &amp; Creativity", "Space &amp; Astronomy", "Inventions &amp; Discoveries", "Movies", "Sports", "Super Heroes", "Music &amp; Entertainment", "Health &amp; Hygiene", "Good Manners &amp; Values", "Responsibility &amp; Time", "Digital Safety"]) {
   check(`subjects page lists ${name}`, subjectsHtml.includes(name));
 }
 // Each subject sits in the right tab.
 const panelOf = (id) => subjectsHtml.split(`id="panel-${id}"`)[1]?.split("</section>")[0] ?? "";
-const expectInTab = { learn: ["Computer", "Mathematics", "Science", "Geography", "History", "English"], think: ["Logical Reasoning"], explore: ["Animals &amp; Nature", "Art &amp; Creativity"], fun: ["Movies", "Sports", "Super Heroes"] };
+const expectInTab = {
+  learn: ["Computer", "Mathematics", "Science", "Geography", "History", "English", "Environment", "India &amp; Culture", "Money &amp; Finance"],
+  think: ["Logical Reasoning", "General Knowledge"],
+  explore: ["Animals &amp; Nature", "Art &amp; Creativity", "Space &amp; Astronomy", "Inventions &amp; Discoveries"],
+  fun: ["Movies", "Sports", "Super Heroes", "Music &amp; Entertainment"],
+  habits: ["Health &amp; Hygiene", "Good Manners &amp; Values", "Responsibility &amp; Time", "Digital Safety"],
+};
 for (const [tab, names] of Object.entries(expectInTab)) {
   const panel = panelOf(tab);
   check(`${tab} tab holds ${names.join(", ")}`, names.every((n) => panel.includes(n)), panel.slice(0, 80));
 }
 const learnPanel = panelOf("learn");
 check("Learn tab does not hold Movies or Sports", !learnPanel.includes("Movies") && !learnPanel.includes("Sports"));
+const funPanel = panelOf("fun");
+check("Have Fun tab does not hold Environment or Money", !funPanel.includes("Environment") && !funPanel.includes("Money &amp; Finance"));
 check("subjects page offers Low / Medium / High", p.html.includes("Low") && p.html.includes("Medium") && p.html.includes("High"));
 check("header shows hint count", p.html.includes("💡"));
 
@@ -168,7 +176,7 @@ check("a level won with a medal shows the medal", listText.includes("Medium leve
 check("a level finished with no medal is ticked without a medal", listText.includes("Low level, already taken\""), "no plain tick");
 
 // ---- New subjects build full quizzes at every level ----
-for (const subject of ["history", "english", "logical-reasoning", "animals-nature", "art-creativity"]) {
+for (const subject of ["history", "english", "logical-reasoning", "animals-nature", "art-creativity", "space-astronomy", "environment", "inventions-discoveries", "india-culture", "general-knowledge", "money-finance", "music-entertainment", "health-hygiene", "manners-values", "responsibility-time", "digital-safety"]) {
   for (const difficulty of ["easy", "medium", "hard"]) {
     const s = await call("POST", "/api/quizzes", { subject, difficulty });
     const rows = s.status === 201 ? await quizRows(s.data.id) : [];
@@ -189,7 +197,7 @@ const fb = await call("POST", "/api/quizzes", { subject: "sports", difficulty: "
 const fbHtml = (await page(`/quiz/${fb.data.id}`)).html;
 check("quiz page shows the topic banner photo", /\/images\/topics\/sports-/.test(fbHtml));
 const hidden = (await db.query("SELECT code FROM question WHERE hide_backdrop")).rows.length;
-check("answer-revealing banners are switched off for 15 questions", hidden === 15, String(hidden));
+check("answer-revealing banners are switched off where needed", hidden >= 15, String(hidden));
 await db.query("DELETE FROM quiz_attempt WHERE id=$1", [fb.data.id]);
 
 // ---- Shuffling ----

@@ -1,0 +1,762 @@
+{
+  "subject": {
+    "slug": "digital-safety",
+    "name": "Digital Safety",
+    "emoji": "📱",
+    "blurb": "Passwords, privacy, screen balance and safe browsing",
+    "category": "habits",
+    "order": 4
+  },
+  "topics": [
+    {
+      "slug": "passwords",
+      "name": "Passwords",
+      "questions": [
+        {
+          "code": "dig-pwd-01",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔑",
+          "text": "Who should you share your password with?",
+          "options": [
+            "Only a parent or trusted adult",
+            "Everyone",
+            "Classmates",
+            "Strangers"
+          ],
+          "answer": 0,
+          "explanation": "Passwords are secrets, shared only with a trusted grown-up.",
+          "hint": "A trusted adult."
+        },
+        {
+          "code": "dig-pwd-02",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🤫",
+          "text": "A password should be...",
+          "options": [
+            "Kept secret",
+            "Shouted out",
+            "Written on the wall",
+            "Told to all friends"
+          ],
+          "answer": 0,
+          "explanation": "A secret password keeps your account safe.",
+          "hint": "Secret."
+        },
+        {
+          "code": "dig-pwd-03",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔐",
+          "text": "Which is the strongest password?",
+          "options": [
+            "Blue7!Tiger$",
+            "123456",
+            "password",
+            "abc"
+          ],
+          "answer": 0,
+          "explanation": "Mixing letters, numbers and symbols makes it hard to guess.",
+          "hint": "Not simple."
+        },
+        {
+          "code": "dig-pwd-04",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "💪",
+          "text": "What makes a password strong?",
+          "options": [
+            "Long, with letters, numbers and symbols",
+            "Only your name",
+            "Only 1111",
+            "Your birthday"
+          ],
+          "answer": 0,
+          "explanation": "Long and mixed passwords are hard to guess.",
+          "hint": "Mix it up."
+        },
+        {
+          "code": "dig-pwd-05",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🗝️",
+          "text": "Should you use the same password everywhere?",
+          "options": [
+            "No, use different ones",
+            "Yes, always",
+            "Yes, for all games",
+            "Only on Sundays"
+          ],
+          "answer": 0,
+          "explanation": "If one is stolen, the others stay safe.",
+          "hint": "Use different ones."
+        },
+        {
+          "code": "dig-pwd-06",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎮",
+          "text": "A friend asks for your game password to 'help'. What should you do?",
+          "options": [
+            "Say no and keep it secret",
+            "Give it",
+            "Post it in chat",
+            "Write it on the game board"
+          ],
+          "answer": 0,
+          "explanation": "Never share your password, even with friends.",
+          "hint": "Keep it private."
+        },
+        {
+          "code": "dig-pwd-07",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧰",
+          "text": "Which is the safest way to handle many passwords?",
+          "options": [
+            "Ask a parent about a trusted password manager",
+            "Write them on a sticky note on the screen",
+            "Use 'password' for all",
+            "Share them with friends"
+          ],
+          "answer": 0,
+          "explanation": "A password manager stores passwords safely.",
+          "hint": "Ask an adult."
+        },
+        {
+          "code": "dig-pwd-08",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📲",
+          "text": "What is two-step verification?",
+          "options": [
+            "An extra check, like a code, after your password",
+            "Typing your password twice",
+            "Using two identical passwords",
+            "Logging in twice"
+          ],
+          "answer": 0,
+          "explanation": "It adds a second lock after the password.",
+          "hint": "A second check."
+        }
+      ]
+    },
+    {
+      "slug": "online-privacy",
+      "name": "Online Privacy",
+      "questions": [
+        {
+          "code": "dig-prv-01",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏠",
+          "text": "Which personal information should you NOT share online?",
+          "options": [
+            "Your home address",
+            "Your favourite colour",
+            "A cartoon you like",
+            "Your favourite fruit"
+          ],
+          "answer": 0,
+          "explanation": "Addresses can help strangers find you.",
+          "hint": "Where you live."
+        },
+        {
+          "code": "dig-prv-02",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧑‍🏫",
+          "text": "Who should you tell first if something online upsets you?",
+          "options": [
+            "A trusted adult",
+            "A stranger",
+            "Nobody",
+            "The whole internet"
+          ],
+          "answer": 0,
+          "explanation": "A trusted adult can help you stay safe.",
+          "hint": "Someone you trust."
+        },
+        {
+          "code": "dig-prv-03",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📞",
+          "text": "Is it safe to post your phone number on social media?",
+          "options": [
+            "No",
+            "Yes",
+            "Only at night",
+            "Yes, if it is a joke"
+          ],
+          "answer": 0,
+          "explanation": "Anyone can see what you post.",
+          "hint": "Keep it private."
+        },
+        {
+          "code": "dig-prv-04",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🏫",
+          "text": "A stranger online asks which school you go to. What should you do?",
+          "options": [
+            "Do not answer and tell an adult",
+            "Tell them",
+            "Tell them your bus number",
+            "Give a fake name only"
+          ],
+          "answer": 0,
+          "explanation": "Never share where you go with strangers.",
+          "hint": "Keep it to yourself."
+        },
+        {
+          "code": "dig-prv-05",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🕵️",
+          "text": "What is a safe username?",
+          "options": [
+            "One that does not show your real name or age",
+            "Your full name and birth year",
+            "Your home address",
+            "Your school name"
+          ],
+          "answer": 0,
+          "explanation": "A safe username hides your identity.",
+          "hint": "Hide your identity."
+        },
+        {
+          "code": "dig-prv-06",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📸",
+          "text": "Before you share a photo, what should you ask yourself?",
+          "options": [
+            "'Am I okay with everyone seeing this?'",
+            "'Will it get likes?'",
+            "'Is it blurry?'",
+            "'Will it annoy someone?'"
+          ],
+          "answer": 0,
+          "explanation": "Once shared, anyone may see a photo.",
+          "hint": "Think before you post."
+        },
+        {
+          "code": "dig-prv-07",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📍",
+          "text": "Why should you avoid sharing your location online?",
+          "options": [
+            "People could find out where you are",
+            "It uses battery",
+            "It makes photos blurry",
+            "It costs money"
+          ],
+          "answer": 0,
+          "explanation": "Location shows where you are right now.",
+          "hint": "Safety."
+        },
+        {
+          "code": "dig-prv-08",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⚙️",
+          "text": "What do 'privacy settings' do?",
+          "options": [
+            "Control who can see what you share",
+            "Speed up the internet",
+            "Print photos",
+            "Change screen colours"
+          ],
+          "answer": 0,
+          "explanation": "Privacy settings help you choose your audience.",
+          "hint": "Control the audience."
+        }
+      ]
+    },
+    {
+      "slug": "screen-time-balance",
+      "name": "Screen Time Balance",
+      "questions": [
+        {
+          "code": "dig-scr-01",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📺",
+          "text": "What is screen time?",
+          "options": [
+            "Time spent looking at TV, tablets and phones",
+            "Time at the sea",
+            "Time cooking",
+            "Time asleep"
+          ],
+          "answer": 0,
+          "explanation": "Screen time is how long we use screens.",
+          "hint": "Screens."
+        },
+        {
+          "code": "dig-scr-02",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌳",
+          "text": "What is a good thing to do instead of staring at a screen all day?",
+          "options": [
+            "Play outside",
+            "Watch more TV",
+            "Sleep all day",
+            "Stay in one spot"
+          ],
+          "answer": 0,
+          "explanation": "Playing outside keeps you active.",
+          "hint": "Go outside."
+        },
+        {
+          "code": "dig-scr-03",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "👀",
+          "text": "Which gives your eyes a rest?",
+          "options": [
+            "Looking away from the screen",
+            "Staring harder",
+            "Going closer",
+            "Turning brightness to maximum"
+          ],
+          "answer": 0,
+          "explanation": "Looking at something far away relaxes your eyes.",
+          "hint": "Look away."
+        },
+        {
+          "code": "dig-scr-04",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⚖️",
+          "text": "How can you balance screen time?",
+          "options": [
+            "Set limits and mix with outdoor play and reading",
+            "Use screens all day",
+            "Skip sleep",
+            "Use screens at meals"
+          ],
+          "answer": 0,
+          "explanation": "Balance keeps you healthy and happy.",
+          "hint": "Mix it up."
+        },
+        {
+          "code": "dig-scr-05",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🍽️",
+          "text": "Which is a good rule for mealtimes?",
+          "options": [
+            "No screens at the table",
+            "Phones on the plate",
+            "Watch loud TV",
+            "Play games"
+          ],
+          "answer": 0,
+          "explanation": "Meals are for eating and talking with family.",
+          "hint": "Family time."
+        },
+        {
+          "code": "dig-scr-06",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🧐",
+          "text": "What is the 20-20-20 rule?",
+          "options": [
+            "Every 20 minutes, look 20 feet away for 20 seconds",
+            "Play for 20 minutes, rest for 20",
+            "Use 20 screens",
+            "Sleep for 20 minutes"
+          ],
+          "answer": 0,
+          "explanation": "It gives your eyes regular breaks.",
+          "hint": "Three twenties."
+        },
+        {
+          "code": "dig-scr-07",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🛌",
+          "text": "Why should you avoid devices right before bed?",
+          "options": [
+            "Bright light can make it harder to fall asleep",
+            "Devices make you taller",
+            "Devices need sleep",
+            "The bed gets heavy"
+          ],
+          "answer": 0,
+          "explanation": "Screen light keeps your brain awake.",
+          "hint": "Think of light."
+        },
+        {
+          "code": "dig-scr-08",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🤕",
+          "text": "Which is a sign of too much screen time?",
+          "options": [
+            "Tired eyes, headaches or missing sleep and homework",
+            "Feeling refreshed",
+            "Lots of exercise",
+            "Reading more books"
+          ],
+          "answer": 0,
+          "explanation": "Too much screen time affects health and habits.",
+          "hint": "Think of your body."
+        }
+      ]
+    },
+    {
+      "slug": "safe-browsing",
+      "name": "Safe Browsing",
+      "questions": [
+        {
+          "code": "dig-brw-01",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⬇️",
+          "text": "Who should you ask before downloading an app?",
+          "options": [
+            "A parent or trusted adult",
+            "A stranger",
+            "Nobody",
+            "A pop-up ad"
+          ],
+          "answer": 0,
+          "explanation": "Some apps are unsafe, so ask first.",
+          "hint": "Ask a grown-up."
+        },
+        {
+          "code": "dig-brw-02",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎁",
+          "text": "A pop-up says 'You won a prize! Click here!' What should you do?",
+          "options": [
+            "Do not click and tell an adult",
+            "Click quickly",
+            "Enter your details",
+            "Share it with friends"
+          ],
+          "answer": 0,
+          "explanation": "Such pop-ups are often tricks.",
+          "hint": "Be suspicious."
+        },
+        {
+          "code": "dig-brw-03",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🌐",
+          "text": "Which sites are safer for kids to use?",
+          "options": [
+            "Ones your parent or teacher approved",
+            "Any link from a random ad",
+            "Sites with lots of pop-ups",
+            "Unknown sites"
+          ],
+          "answer": 0,
+          "explanation": "Approved sites are safer.",
+          "hint": "Approved by adults."
+        },
+        {
+          "code": "dig-brw-04",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎣",
+          "text": "What is a 'phishing' message?",
+          "options": [
+            "A fake message that tricks you into giving information",
+            "A message about fish",
+            "A polite message",
+            "A game invite"
+          ],
+          "answer": 0,
+          "explanation": "Phishing tries to steal your details.",
+          "hint": "Sounds like fishing."
+        },
+        {
+          "code": "dig-brw-05",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔒",
+          "text": "What does the padlock in a web address show?",
+          "options": [
+            "The connection is secure",
+            "The site is free",
+            "The site is fast",
+            "The site is for kids only"
+          ],
+          "answer": 0,
+          "explanation": "A padlock means data is sent securely.",
+          "hint": "A lock."
+        },
+        {
+          "code": "dig-brw-06",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📧",
+          "text": "You get an email with a link from someone you do not know. What should you do?",
+          "options": [
+            "Not open it and tell an adult",
+            "Click the link",
+            "Forward it",
+            "Reply with your name"
+          ],
+          "answer": 0,
+          "explanation": "Unknown links can be harmful.",
+          "hint": "Do not open."
+        },
+        {
+          "code": "dig-brw-07",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🦠",
+          "text": "What is 'malware'?",
+          "options": [
+            "Harmful software that can damage devices or steal information",
+            "A cleaning app",
+            "A video game",
+            "A font"
+          ],
+          "answer": 0,
+          "explanation": "Malware is made to cause harm.",
+          "hint": "Mal means bad."
+        },
+        {
+          "code": "dig-brw-08",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📶",
+          "text": "Which is safer on public Wi-Fi?",
+          "options": [
+            "Avoid typing passwords or personal details",
+            "Shop online",
+            "Enter bank details",
+            "Log in to everything"
+          ],
+          "answer": 0,
+          "explanation": "Public Wi-Fi can be watched by others.",
+          "hint": "Be careful."
+        }
+      ]
+    },
+    {
+      "slug": "kind-smart-online",
+      "name": "Kind and Smart Online",
+      "questions": [
+        {
+          "code": "dig-net-01",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "😊",
+          "text": "How should you behave online?",
+          "options": [
+            "Kind and polite",
+            "Rude",
+            "Mean",
+            "Loud"
+          ],
+          "answer": 0,
+          "explanation": "Be as kind online as you are in person.",
+          "hint": "Be nice."
+        },
+        {
+          "code": "dig-net-02",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🗣️",
+          "text": "Someone is mean to you online. What should you do?",
+          "options": [
+            "Tell a trusted adult",
+            "Be mean back",
+            "Hide it forever",
+            "Delete everything without telling"
+          ],
+          "answer": 0,
+          "explanation": "An adult can help you handle it.",
+          "hint": "Tell someone."
+        },
+        {
+          "code": "dig-net-03",
+          "difficulty": "easy",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🎮",
+          "text": "A stranger messages you in a game chat. What should you do?",
+          "options": [
+            "Do not reply and tell an adult",
+            "Share your secrets",
+            "Give your address",
+            "Keep chatting"
+          ],
+          "answer": 0,
+          "explanation": "Strangers online may not be who they say.",
+          "hint": "Tell a grown-up."
+        },
+        {
+          "code": "dig-net-04",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🛑",
+          "text": "What is 'cyberbullying'?",
+          "options": [
+            "Bullying using phones or the internet",
+            "A video game",
+            "A computer virus",
+            "A type of network"
+          ],
+          "answer": 0,
+          "explanation": "Cyberbullying is mean behaviour online.",
+          "hint": "Online bullying."
+        },
+        {
+          "code": "dig-net-05",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🦸",
+          "text": "You see someone being bullied online. What can you do?",
+          "options": [
+            "Support them and report it to an adult",
+            "Join in",
+            "Laugh",
+            "Share it"
+          ],
+          "answer": 0,
+          "explanation": "Helping and reporting make a difference.",
+          "hint": "Be an upstander."
+        },
+        {
+          "code": "dig-net-06",
+          "difficulty": "medium",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "🔍",
+          "text": "Before you share an exciting story online, what should you do?",
+          "options": [
+            "Check if it is true",
+            "Share it immediately",
+            "Add made-up details",
+            "Send it to everyone"
+          ],
+          "answer": 0,
+          "explanation": "Not everything online is true.",
+          "hint": "Check first."
+        },
+        {
+          "code": "dig-net-07",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "📰",
+          "text": "What is 'fake news'?",
+          "options": [
+            "False information that looks like real news",
+            "News on TV",
+            "A new kind of paper",
+            "Sports news"
+          ],
+          "answer": 0,
+          "explanation": "Fake news spreads wrong information.",
+          "hint": "Not true."
+        },
+        {
+          "code": "dig-net-08",
+          "difficulty": "hard",
+          "ageMin": 5,
+          "ageMax": 12,
+          "type": "single_choice",
+          "emoji": "⏳",
+          "text": "Once you post something online, what can happen?",
+          "options": [
+            "It can be copied and stay for a long time",
+            "It vanishes at once",
+            "Nobody can ever see it",
+            "It can never be copied"
+          ],
+          "answer": 0,
+          "explanation": "Posts can be saved and shared by others.",
+          "hint": "It can last."
+        }
+      ]
+    }
+  ]
+}

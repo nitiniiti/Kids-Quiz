@@ -1,4 +1,4 @@
-﻿-- Kids Quiz MVP schema. Idempotent: safe to run repeatedly.
+-- Kids Quiz MVP schema. Idempotent: safe to run repeatedly.
 CREATE EXTENSION IF NOT EXISTS pgcrypto;
 
 CREATE TABLE IF NOT EXISTS subject (
@@ -108,3 +108,7 @@ ALTER TABLE question ADD COLUMN IF NOT EXISTS hide_backdrop BOOLEAN NOT NULL DEF
 -- ---- Release 1.3: subject categories (Learn / Think / Explore / Have Fun) ----
 ALTER TABLE subject ADD COLUMN IF NOT EXISTS category TEXT NOT NULL DEFAULT 'learn' CHECK (category IN ('learn','think','explore','fun'));
 ALTER TABLE subject ADD COLUMN IF NOT EXISTS sort_order INT NOT NULL DEFAULT 0;
+
+-- ---- Release 1.4: Good Habits category ----
+ALTER TABLE subject DROP CONSTRAINT IF EXISTS subject_category_check;
+ALTER TABLE subject ADD CONSTRAINT subject_category_check CHECK (category IN ('learn','think','explore','fun','habits'));
